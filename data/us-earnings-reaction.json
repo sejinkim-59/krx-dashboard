@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T10:24:27.052Z",
+  "updated_at": "2026-11-30T23:40:35.112Z",
   "note": "시가총액 20억달러 이상 기업 중 최근 실적 발표 상위 종목. 장전(pre-market) 발표는 D0이, 장후(after-hours) 발표는 D+1이 시장 반응의 핵심 구간입니다. 반응(%)은 D-1 종가 대비 누적 수익률입니다.",
   "min_market_cap": 2000000000,
   "count": 28,
@@ -9,7 +9,7 @@
       "name": "Dell Technologies Inc.",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 188874539000,
+      "market_cap": 201527214000,
       "eps": "$9.16",
       "eps_forecast": "$6.55",
       "surprise_pct": 39.85,
@@ -18,7 +18,7 @@
         "D0": -11.83,
         "D+1": -11.3,
         "D+2": -5.36,
-        "D+3": null
+        "D+3": -1.94
       }
     },
     {
@@ -26,7 +26,7 @@
       "name": "Deere & Company",
       "report_date": "2026-11-25",
       "report_time": "미상",
-      "market_cap": 172835275000,
+      "market_cap": 176399729000,
       "eps": "$3.89",
       "eps_forecast": "$4.07",
       "surprise_pct": -4.42,
@@ -34,7 +34,7 @@
         "D-1": 0,
         "D0": 4.44,
         "D+1": 6.6,
-        "D+2": null,
+        "D+2": 7.36,
         "D+3": null
       }
     },
@@ -43,7 +43,7 @@
       "name": "Analog Devices, Inc.",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 160781926000,
+      "market_cap": 167006044000,
       "eps": "$4.06",
       "eps_forecast": "$3.89",
       "surprise_pct": 4.37,
@@ -52,7 +52,7 @@
         "D0": -17.37,
         "D+1": -12.05,
         "D+2": -8.65,
-        "D+3": null
+        "D+3": -7.36
       }
     },
     {
@@ -60,7 +60,7 @@
       "name": "Medtronic plc",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 122873987000,
+      "market_cap": 122042548000,
       "eps": "$1.34",
       "eps_forecast": "$1.34",
       "surprise_pct": null,
@@ -69,7 +69,7 @@
         "D0": -4.56,
         "D+1": -4.63,
         "D+2": -5.27,
-        "D+3": null
+        "D+3": -5.94
       }
     },
     {
@@ -77,7 +77,7 @@
       "name": "Autodesk, Inc.",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 51578065000,
+      "market_cap": 52391039000,
       "eps": "$2.86",
       "eps_forecast": "$2.27",
       "surprise_pct": 25.99,
@@ -86,7 +86,7 @@
         "D0": 0.14,
         "D+1": -3.34,
         "D+2": -1.35,
-        "D+3": null
+        "D+3": -5.39
       }
     },
     {
@@ -94,7 +94,7 @@
       "name": "Workday, Inc.",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 42944721000,
+      "market_cap": 43299340000,
       "eps": "$1.07",
       "eps_forecast": "$1.28",
       "surprise_pct": -16.41,
@@ -103,24 +103,7 @@
         "D0": 1.79,
         "D+1": 2.48,
         "D+2": 3.32,
-        "D+3": null
-      }
-    },
-    {
-      "symbol": "DLTR",
-      "name": "Dollar Tree, Inc.",
-      "report_date": "2026-11-24",
-      "report_time": "미상",
-      "market_cap": 28298809300,
-      "eps": "$1.16",
-      "eps_forecast": "$0.89",
-      "surprise_pct": 30.34,
-      "reaction": {
-        "D-1": 0,
-        "D0": 11.18,
-        "D+1": 9.42,
-        "D+2": 6.78,
-        "D+3": null
+        "D+3": 0.86
       }
     },
     {
@@ -128,7 +111,7 @@
       "name": "HP Inc.",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 28090787800,
+      "market_cap": 28992579600,
       "eps": "$0.83",
       "eps_forecast": "$0.74",
       "surprise_pct": 12.16,
@@ -137,7 +120,24 @@
         "D0": -3.32,
         "D+1": 7.79,
         "D+2": 11.25,
-        "D+3": null
+        "D+3": 6.09
+      }
+    },
+    {
+      "symbol": "DLTR",
+      "name": "Dollar Tree, Inc.",
+      "report_date": "2026-11-24",
+      "report_time": "미상",
+      "market_cap": 27614625800,
+      "eps": "$1.16",
+      "eps_forecast": "$0.89",
+      "surprise_pct": 30.34,
+      "reaction": {
+        "D-1": 0,
+        "D0": 11.18,
+        "D+1": 9.42,
+        "D+2": 6.78,
+        "D+3": 5.9
       }
     },
     {
@@ -145,7 +145,7 @@
       "name": "Best Buy Co., Inc.",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 21513867300,
+      "market_cap": 21849432100,
       "eps": "$1.62",
       "eps_forecast": "$1.48",
       "surprise_pct": 9.46,
@@ -154,7 +154,7 @@
         "D0": 2.7,
         "D+1": 5.75,
         "D+2": 7.4,
-        "D+3": null
+        "D+3": 5.93
       }
     },
     {
@@ -162,7 +162,7 @@
       "name": "Burlington Stores, Inc.",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 15636446200,
+      "market_cap": 15826540500,
       "eps": "$1.73",
       "eps_forecast": "$1.67",
       "surprise_pct": 3.59,
@@ -171,7 +171,7 @@
         "D0": 3.9,
         "D+1": 6.34,
         "D+2": 7.63,
-        "D+3": null
+        "D+3": 2.28
       }
     },
     {
@@ -179,7 +179,7 @@
       "name": "Dick's Sporting Goods Inc",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 14102862800,
+      "market_cap": 14620415000,
       "eps": "$1.94",
       "eps_forecast": "$1.38",
       "surprise_pct": 40.58,
@@ -188,7 +188,7 @@
         "D0": 14.59,
         "D+1": 18.64,
         "D+2": 23,
-        "D+3": null
+        "D+3": 12.63
       }
     },
     {
@@ -196,7 +196,7 @@
       "name": "The J.M. Smucker Company ",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 13910092800,
+      "market_cap": 13567848400,
       "eps": "$3.20",
       "eps_forecast": "$2.57",
       "surprise_pct": 24.51,
@@ -205,7 +205,7 @@
         "D0": -1.45,
         "D+1": -2.05,
         "D+2": -4.46,
-        "D+3": null
+        "D+3": -1.75
       }
     },
     {
@@ -213,7 +213,7 @@
       "name": "Nutanix, Inc.",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 12627505200,
+      "market_cap": 12682051600,
       "eps": "$0.54",
       "eps_forecast": "$0.29",
       "surprise_pct": 86.21,
@@ -222,7 +222,7 @@
         "D0": -5.16,
         "D+1": -19.56,
         "D+2": -19.21,
-        "D+3": null
+        "D+3": -18.66
       }
     },
     {
@@ -230,7 +230,7 @@
       "name": "Li Auto Inc.",
       "report_date": "2026-11-25",
       "report_time": "미상",
-      "market_cap": 11610020900,
+      "market_cap": 12137748500,
       "eps": "($0.05)",
       "eps_forecast": "($0.08)",
       "surprise_pct": 37.5,
@@ -238,24 +238,7 @@
         "D-1": 0,
         "D0": 11.03,
         "D+1": 16.07,
-        "D+2": null,
-        "D+3": null
-      }
-    },
-    {
-      "symbol": "KT",
-      "name": "KT Corporation",
-      "report_date": "2026-11-27",
-      "report_time": "미상",
-      "market_cap": 8293670400,
-      "eps": "$0.59",
-      "eps_forecast": "",
-      "surprise_pct": null,
-      "reaction": {
-        "D-1": 0,
-        "D0": -2.44,
-        "D+1": null,
-        "D+2": null,
+        "D+2": 15.98,
         "D+3": null
       }
     },
@@ -264,7 +247,7 @@
       "name": "Abercrombie & Fitch Company",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 7509187600,
+      "market_cap": 7826171900,
       "eps": "$3.82",
       "eps_forecast": "$3.15",
       "surprise_pct": 21.27,
@@ -273,7 +256,7 @@
         "D0": 19.69,
         "D+1": 26,
         "D+2": 31.31,
-        "D+3": null
+        "D+3": 32.52
       }
     },
     {
@@ -281,7 +264,7 @@
       "name": "KANZHUN LIMITED",
       "report_date": "2026-11-25",
       "report_time": "미상",
-      "market_cap": 6765897700,
+      "market_cap": 7190535700,
       "eps": "$0.27",
       "eps_forecast": "($0.02)",
       "surprise_pct": 1450,
@@ -289,7 +272,7 @@
         "D-1": 0,
         "D0": 12.56,
         "D+1": 19.62,
-        "D+2": null,
+        "D+2": 10.56,
         "D+3": null
       }
     },
@@ -298,7 +281,7 @@
       "name": "Urban Outfitters, Inc.",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 6573562400,
+      "market_cap": 6813410800,
       "eps": "$1.54",
       "eps_forecast": "$1.53",
       "surprise_pct": 0.65,
@@ -307,7 +290,7 @@
         "D0": 0.34,
         "D+1": -10.02,
         "D+2": -6.74,
-        "D+3": null
+        "D+3": -14.77
       }
     },
     {
@@ -315,7 +298,7 @@
       "name": "Vipshop Holdings Limited",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 6248319500,
+      "market_cap": 6329965600,
       "eps": "$0.33",
       "eps_forecast": "$0.31",
       "surprise_pct": 6.45,
@@ -324,7 +307,7 @@
         "D0": 3.33,
         "D+1": 3.17,
         "D+2": 4.52,
-        "D+3": null
+        "D+3": 0.4
       }
     },
     {
@@ -332,7 +315,7 @@
       "name": "MiniMed Group, Inc.",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 5300632600,
+      "market_cap": 5399105000,
       "eps": "$0.08",
       "eps_forecast": "$0.10",
       "surprise_pct": -20,
@@ -341,7 +324,7 @@
         "D0": 14.06,
         "D+1": 12.68,
         "D+2": 14.77,
-        "D+3": null
+        "D+3": 13.16
       }
     },
     {
@@ -349,7 +332,7 @@
       "name": "Dycom Industries, Inc.",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 5297459200,
+      "market_cap": 5380362800,
       "eps": "$5.23",
       "eps_forecast": "$4.33",
       "surprise_pct": 20.79,
@@ -358,7 +341,7 @@
         "D0": -18.02,
         "D+1": -18.65,
         "D+2": -17.38,
-        "D+3": null
+        "D+3": -17.64
       }
     },
     {
@@ -366,7 +349,7 @@
       "name": "CMB.TECH NV",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 5141808100,
+      "market_cap": 5167923700,
       "eps": "$1.29",
       "eps_forecast": "",
       "surprise_pct": null,
@@ -375,7 +358,7 @@
         "D0": 4.22,
         "D+1": 5.29,
         "D+2": 5.82,
-        "D+3": null
+        "D+3": 7.96
       }
     },
     {
@@ -383,7 +366,7 @@
       "name": "Bilibili Inc.",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 4762008100,
+      "market_cap": 5082808300,
       "eps": "$0.18",
       "eps_forecast": "$0.18",
       "surprise_pct": null,
@@ -392,7 +375,7 @@
         "D0": 1.93,
         "D+1": 4.96,
         "D+2": 12.03,
-        "D+3": null
+        "D+3": 6.43
       }
     },
     {
@@ -400,7 +383,7 @@
       "name": "Grupo Financiero Galicia S.A.",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 4282272510,
+      "market_cap": 4510360600,
       "eps": "$0.95",
       "eps_forecast": "$1.05",
       "surprise_pct": -9.52,
@@ -409,7 +392,7 @@
         "D0": -3.61,
         "D+1": 0.15,
         "D+2": 5.48,
-        "D+3": null
+        "D+3": 9.69
       }
     },
     {
@@ -417,7 +400,7 @@
       "name": "BW LPG Limited",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 3610923010,
+      "market_cap": 3623665410,
       "eps": "$2.01",
       "eps_forecast": "",
       "surprise_pct": null,
@@ -426,7 +409,7 @@
         "D0": 1.26,
         "D+1": 2.03,
         "D+2": 2.39,
-        "D+3": null
+        "D+3": 5.18
       }
     },
     {
@@ -434,7 +417,7 @@
       "name": "Macro Bank Inc.",
       "report_date": "2026-11-25",
       "report_time": "미상",
-      "market_cap": 3140806660,
+      "market_cap": 3267436800,
       "eps": "$1.07",
       "eps_forecast": "$1.44",
       "surprise_pct": -25.69,
@@ -442,7 +425,7 @@
         "D-1": 0,
         "D0": 0.52,
         "D+1": 4.57,
-        "D+2": null,
+        "D+2": 9.98,
         "D+3": null
       }
     },
@@ -451,7 +434,7 @@
       "name": "Kohl's Corporation",
       "report_date": "2026-11-24",
       "report_time": "미상",
-      "market_cap": 3027151100,
+      "market_cap": 3148463870,
       "eps": "$0.32",
       "eps_forecast": "($0.01)",
       "surprise_pct": 3300,
@@ -460,7 +443,7 @@
         "D0": 19.48,
         "D+1": 25.94,
         "D+2": 30.99,
-        "D+3": null
+        "D+3": 30.8
       }
     },
     {
@@ -468,7 +451,7 @@
       "name": "GDS Holdings Limited",
       "report_date": "2026-11-25",
       "report_time": "미상",
-      "market_cap": 2765211140,
+      "market_cap": 2703094020,
       "eps": "$0",
       "eps_forecast": "$1.31",
       "surprise_pct": -100,
@@ -476,8 +459,25 @@
         "D-1": 0,
         "D0": 0.07,
         "D+1": -2.18,
-        "D+2": null,
+        "D+2": -1.81,
         "D+3": null
+      }
+    },
+    {
+      "symbol": "KC",
+      "name": "Kingsoft Cloud Holdings Limited",
+      "report_date": "2026-11-24",
+      "report_time": "미상",
+      "market_cap": 2002783100,
+      "eps": "($0.06)",
+      "eps_forecast": "($0.08)",
+      "surprise_pct": 25,
+      "reaction": {
+        "D-1": 0,
+        "D0": 3.33,
+        "D+1": 3.66,
+        "D+2": 11.31,
+        "D+3": 14.89
       }
     }
   ]
