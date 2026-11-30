@@ -1,26 +1,9 @@
 {
-  "updated_at": "2026-11-29T18:39:09.849Z",
+  "updated_at": "2026-11-30T01:19:21.169Z",
   "note": "시가총액 20억달러 이상 기업 중 최근 실적 발표 상위 종목. 장전(pre-market) 발표는 D0이, 장후(after-hours) 발표는 D+1이 시장 반응의 핵심 구간입니다. 반응(%)은 D-1 종가 대비 누적 수익률입니다.",
   "min_market_cap": 2000000000,
-  "count": 30,
+  "count": 28,
   "items": [
-    {
-      "symbol": "CRWD",
-      "name": "CrowdStrike Holdings, Inc.",
-      "report_date": "2026-11-23",
-      "report_time": "미상",
-      "market_cap": 215703847000,
-      "eps": "$0.05",
-      "eps_forecast": "$0",
-      "surprise_pct": null,
-      "reaction": {
-        "D-1": 0,
-        "D0": -8.92,
-        "D+1": -8.1,
-        "D+2": -8.78,
-        "D+3": -5.33
-      }
-    },
     {
       "symbol": "DELL",
       "name": "Dell Technologies Inc.",
@@ -90,23 +73,6 @@
       }
     },
     {
-      "symbol": "HPE",
-      "name": "Hewlett Packard Enterprise Company",
-      "report_date": "2026-11-23",
-      "report_time": "미상",
-      "market_cap": 54187110000,
-      "eps": "$1.37",
-      "eps_forecast": "$1.18",
-      "surprise_pct": 16.1,
-      "reaction": {
-        "D-1": 0,
-        "D0": 17.38,
-        "D+1": -1.76,
-        "D+2": -0.22,
-        "D+3": 4.52
-      }
-    },
-    {
       "symbol": "ADSK",
       "name": "Autodesk, Inc.",
       "report_date": "2026-11-24",
@@ -124,23 +90,6 @@
       }
     },
     {
-      "symbol": "A",
-      "name": "Agilent Technologies, Inc.",
-      "report_date": "2026-11-23",
-      "report_time": "미상",
-      "market_cap": 50307383000,
-      "eps": "$1.86",
-      "eps_forecast": "$1.72",
-      "surprise_pct": 8.14,
-      "reaction": {
-        "D-1": 0,
-        "D0": 3.32,
-        "D+1": 7.71,
-        "D+2": 4.73,
-        "D+3": 5.68
-      }
-    },
-    {
       "symbol": "WDAY",
       "name": "Workday, Inc.",
       "report_date": "2026-11-24",
@@ -155,23 +104,6 @@
         "D+1": 2.48,
         "D+2": 3.32,
         "D+3": null
-      }
-    },
-    {
-      "symbol": "ZS",
-      "name": "Zscaler, Inc.",
-      "report_date": "2026-11-23",
-      "report_time": "미상",
-      "market_cap": 37890445000,
-      "eps": "($0.03)",
-      "eps_forecast": "$0.12",
-      "surprise_pct": -125,
-      "reaction": {
-        "D-1": 0,
-        "D0": 17.67,
-        "D+1": 18.89,
-        "D+2": 18.5,
-        "D+3": 22.93
       }
     },
     {
@@ -209,40 +141,6 @@
       }
     },
     {
-      "symbol": "ZM",
-      "name": "Zoom Communications, Inc.",
-      "report_date": "2026-11-23",
-      "report_time": "미상",
-      "market_cap": 25645858800,
-      "eps": "$1.13",
-      "eps_forecast": "$1",
-      "surprise_pct": 13,
-      "reaction": {
-        "D-1": 0,
-        "D0": 5.87,
-        "D+1": 8.79,
-        "D+2": 8.98,
-        "D+3": 10.07
-      }
-    },
-    {
-      "symbol": "SYM",
-      "name": "Symbotic Inc.",
-      "report_date": "2026-11-23",
-      "report_time": "미상",
-      "market_cap": 25288677400,
-      "eps": "$0.09",
-      "eps_forecast": "$0.08",
-      "surprise_pct": 12.5,
-      "reaction": {
-        "D-1": 0,
-        "D0": 12.44,
-        "D+1": 20.23,
-        "D+2": 22.25,
-        "D+3": 24.44
-      }
-    },
-    {
       "symbol": "BBY",
       "name": "Best Buy Co., Inc.",
       "report_date": "2026-11-24",
@@ -257,23 +155,6 @@
         "D+1": 5.75,
         "D+2": 7.4,
         "D+3": null
-      }
-    },
-    {
-      "symbol": "J",
-      "name": "Jacobs Solutions Inc.",
-      "report_date": "2026-11-23",
-      "report_time": "미상",
-      "market_cap": 16898916400,
-      "eps": "$2.20",
-      "eps_forecast": "$2.11",
-      "surprise_pct": 4.27,
-      "reaction": {
-        "D-1": 0,
-        "D0": 4.59,
-        "D+1": 0.9,
-        "D+2": -3.41,
-        "D+3": -2.69
       }
     },
     {
@@ -362,23 +243,6 @@
       }
     },
     {
-      "symbol": "SMTC",
-      "name": "Semtech Corporation",
-      "report_date": "2026-11-23",
-      "report_time": "미상",
-      "market_cap": 8714116100,
-      "eps": "$0.90",
-      "eps_forecast": "$0.92",
-      "surprise_pct": -2.17,
-      "reaction": {
-        "D-1": 0,
-        "D0": 18.83,
-        "D+1": -1.34,
-        "D+2": 6.05,
-        "D+3": 11.1
-      }
-    },
-    {
       "symbol": "KT",
       "name": "KT Corporation",
       "report_date": "2026-11-27",
@@ -464,23 +328,6 @@
       }
     },
     {
-      "symbol": "AMTM",
-      "name": "Amentum Holdings, Inc.",
-      "report_date": "2026-11-23",
-      "report_time": "미상",
-      "market_cap": 6086366700,
-      "eps": "$0.67",
-      "eps_forecast": "$0.63",
-      "surprise_pct": 6.35,
-      "reaction": {
-        "D-1": 0,
-        "D0": 1.52,
-        "D+1": 21.93,
-        "D+2": 22.22,
-        "D+3": 21.48
-      }
-    },
-    {
       "symbol": "MMED",
       "name": "MiniMed Group, Inc.",
       "report_date": "2026-11-24",
@@ -511,6 +358,125 @@
         "D0": -18.02,
         "D+1": -18.65,
         "D+2": -17.38,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "CMBT",
+      "name": "CMB.TECH NV",
+      "report_date": "2026-11-24",
+      "report_time": "미상",
+      "market_cap": 5141808100,
+      "eps": "$1.29",
+      "eps_forecast": "",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": 4.22,
+        "D+1": 5.29,
+        "D+2": 5.82,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "BILI",
+      "name": "Bilibili Inc.",
+      "report_date": "2026-11-24",
+      "report_time": "미상",
+      "market_cap": 4762008100,
+      "eps": "$0.18",
+      "eps_forecast": "$0.18",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": 1.93,
+        "D+1": 4.96,
+        "D+2": 12.03,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "GGAL",
+      "name": "Grupo Financiero Galicia S.A.",
+      "report_date": "2026-11-24",
+      "report_time": "미상",
+      "market_cap": 4282272510,
+      "eps": "$0.95",
+      "eps_forecast": "$1.05",
+      "surprise_pct": -9.52,
+      "reaction": {
+        "D-1": 0,
+        "D0": -3.61,
+        "D+1": 0.15,
+        "D+2": 5.48,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "BWLP",
+      "name": "BW LPG Limited",
+      "report_date": "2026-11-24",
+      "report_time": "미상",
+      "market_cap": 3610923010,
+      "eps": "$2.01",
+      "eps_forecast": "",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": 1.26,
+        "D+1": 2.03,
+        "D+2": 2.39,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "BMA",
+      "name": "Macro Bank Inc.",
+      "report_date": "2026-11-25",
+      "report_time": "미상",
+      "market_cap": 3140806660,
+      "eps": "$1.07",
+      "eps_forecast": "$1.44",
+      "surprise_pct": -25.69,
+      "reaction": {
+        "D-1": 0,
+        "D0": 0.52,
+        "D+1": 4.57,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "KSS",
+      "name": "Kohl's Corporation",
+      "report_date": "2026-11-24",
+      "report_time": "미상",
+      "market_cap": 3027151100,
+      "eps": "$0.32",
+      "eps_forecast": "($0.01)",
+      "surprise_pct": 3300,
+      "reaction": {
+        "D-1": 0,
+        "D0": 19.48,
+        "D+1": 25.94,
+        "D+2": 30.99,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "GDS",
+      "name": "GDS Holdings Limited",
+      "report_date": "2026-11-25",
+      "report_time": "미상",
+      "market_cap": 2765211140,
+      "eps": "$0",
+      "eps_forecast": "$1.31",
+      "surprise_pct": -100,
+      "reaction": {
+        "D-1": 0,
+        "D0": 0.07,
+        "D+1": -2.18,
+        "D+2": null,
         "D+3": null
       }
     }

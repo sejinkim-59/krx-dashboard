@@ -3209,7 +3209,7 @@
       "hasPriceData": true,
       "d1": -3.06,
       "d5": -12.33,
-      "d20": null
+      "d20": -1.72
     },
     {
       "engineVersion": "v0.2",
@@ -3228,7 +3228,7 @@
       "hasPriceData": true,
       "d1": -1.07,
       "d5": 15.9,
-      "d20": null
+      "d20": 19.34
     },
     {
       "engineVersion": "v0.2",
@@ -3247,7 +3247,7 @@
       "hasPriceData": true,
       "d1": -2.27,
       "d5": -2.05,
-      "d20": null
+      "d20": 5.15
     },
     {
       "engineVersion": "v0.2",
@@ -3266,7 +3266,7 @@
       "hasPriceData": true,
       "d1": -5.14,
       "d5": -20,
-      "d20": null
+      "d20": -19.93
     },
     {
       "engineVersion": "v0.2",
@@ -3285,7 +3285,7 @@
       "hasPriceData": true,
       "d1": -0.98,
       "d5": 9.9,
-      "d20": null
+      "d20": 14.57
     },
     {
       "engineVersion": "v0.2",
@@ -5146,7 +5146,7 @@
       "priceAtSelection": 284500,
       "hasPriceData": true,
       "d1": 1.93,
-      "d5": null,
+      "d5": 11.07,
       "d20": null
     },
     {
@@ -5165,7 +5165,7 @@
       "priceAtSelection": 269500,
       "hasPriceData": true,
       "d1": -0.19,
-      "d5": null,
+      "d5": -1.48,
       "d20": null
     },
     {
@@ -5184,7 +5184,7 @@
       "priceAtSelection": 10800,
       "hasPriceData": true,
       "d1": 1.2,
-      "d5": null,
+      "d5": 6.67,
       "d20": null
     },
     {
@@ -5203,7 +5203,7 @@
       "priceAtSelection": 36950,
       "hasPriceData": true,
       "d1": 1.76,
-      "d5": null,
+      "d5": 4.4,
       "d20": null
     },
     {
@@ -5487,7 +5487,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 174200,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 3.04,
       "d5": null,
       "d20": null
     },
@@ -5506,7 +5506,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 44350,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 2.59,
       "d5": null,
       "d20": null
     },
@@ -5525,7 +5525,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 188100,
       "hasPriceData": true,
-      "d1": null,
+      "d1": -0.16,
       "d5": null,
       "d20": null
     },
@@ -5544,7 +5544,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 12100,
       "hasPriceData": true,
-      "d1": null,
+      "d1": -0.83,
       "d5": null,
       "d20": null
     },
@@ -5563,7 +5563,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 95100,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 2.31,
       "d5": null,
       "d20": null
     },
@@ -5765,12 +5765,31 @@
       "setup": "Market Leader",
       "bucket": "MARKET_LEADER",
       "strategy": "Confluence · Flow Confirmed",
-      "score": 46.8,
+      "score": 50.6,
       "noveltyScore": 10,
       "pricedInVerdict": "unclear",
       "dataCoverage": 77,
       "marketRegime": "Risk-on",
-      "priceAtSelection": 174200,
+      "priceAtSelection": 179500,
+      "hasPriceData": true,
+      "d1": null,
+      "d5": null,
+      "d20": null
+    },
+    {
+      "engineVersion": "v0.2",
+      "date": "20261130",
+      "symbol": "018260",
+      "name": "삼성에스디에스",
+      "setup": "Discovery",
+      "bucket": "DISCOVERY",
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 32.6,
+      "noveltyScore": 7,
+      "pricedInVerdict": "not_yet_priced",
+      "dataCoverage": 77,
+      "marketRegime": "Risk-on",
+      "priceAtSelection": 202500,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -5784,31 +5803,12 @@
       "setup": "Discovery",
       "bucket": "DISCOVERY",
       "strategy": "Flow Confirmed",
-      "score": 17.4,
+      "score": 24.8,
       "noveltyScore": 4,
       "pricedInVerdict": "unclear",
       "dataCoverage": 77,
       "marketRegime": "Risk-on",
-      "priceAtSelection": 44350,
-      "hasPriceData": true,
-      "d1": null,
-      "d5": null,
-      "d20": null
-    },
-    {
-      "engineVersion": "v0.2",
-      "date": "20261130",
-      "symbol": "097950",
-      "name": "CJ제일제당",
-      "setup": "Discovery",
-      "bucket": "DISCOVERY",
-      "strategy": "Confluence · New Change",
-      "score": 59.6,
-      "noveltyScore": 22.6,
-      "pricedInVerdict": "unclear",
-      "dataCoverage": 77,
-      "marketRegime": "Risk-on",
-      "priceAtSelection": 188100,
+      "priceAtSelection": 45500,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -5824,10 +5824,10 @@
       "strategy": "Confluence · New Change",
       "score": 46,
       "noveltyScore": 14,
-      "pricedInVerdict": "partially_priced_in",
+      "pricedInVerdict": "unclear",
       "dataCoverage": 77,
       "marketRegime": "Risk-on",
-      "priceAtSelection": 12100,
+      "priceAtSelection": 12000,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -5836,17 +5836,17 @@
     {
       "engineVersion": "v0.2",
       "date": "20261130",
-      "symbol": "000270",
-      "name": "기아",
+      "symbol": "357780",
+      "name": "솔브레인",
       "setup": "Inflection",
       "bucket": "INFLECTION",
-      "strategy": "Confluence · Flow Confirmed",
-      "score": 39,
-      "noveltyScore": 10,
+      "strategy": "Flow Confirmed",
+      "score": 33.1,
+      "noveltyScore": 11.5,
       "pricedInVerdict": "not_yet_priced",
       "dataCoverage": 77,
       "marketRegime": "Risk-on",
-      "priceAtSelection": 95100,
+      "priceAtSelection": 269000,
       "hasPriceData": true,
       "d1": null,
       "d5": null,

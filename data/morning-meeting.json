@@ -1,6 +1,6 @@
 {
   "date": "20261130",
-  "generated_at": "2026-11-29T18:43:57.553Z",
+  "generated_at": "2026-11-30T01:29:23.503Z",
   "engineVersion": "v0.2",
   "objective": "NEW INFORMATION + CHANGE + CATALYST + CONFIRMATION — 오늘 새롭게 연구할 가치가 생긴 종목을 조기 발견",
   "methodologyNote": "시장/섹터 상대강도는 공식 지수가 아니라 가격 데이터 보유 종목의 동일가중 평균(proxy)입니다. Earnings/Revision Factor는 컨센서스 Provider 미연결로 항상 제외(MISSING_DATA)됩니다. 시총 순위는 KIS 시세를 조회한 종목(관심종목 + Discovery 추가조회) 안에서의 순위입니다. 수급 전환의 발생 시점은 \"최근 3거래일 vs 직전 5거래일\" 창 비교라 일 단위 날짜가 아닌 창 단위입니다. 종목 단위로 연결되지 않은 Catalyst: Investor Relations 일정, Large Contract(단일판매·공급계약), Index Rebalancing (정기변경 월 주기만 수집, 종목별 편입·편출 예고 없음), Major Customer Event, Policy Event, Share Cancellation(소각).",
@@ -10,7 +10,7 @@
       "VIX -11.16%",
       "S&P500 +1.6%",
       "NASDAQ +2.31%",
-      "USD/KRW -0.78%"
+      "USD/KRW -0.17%"
     ],
     "strategyPreference": [
       "DISCOVERY",
@@ -23,7 +23,7 @@
     "technicalCoverageCount": 110,
     "discoveryPreScreenCount": 479,
     "discoveryEnrichedCount": 60,
-    "signalCount": 126,
+    "signalCount": 133,
     "passedRiskCount": 36,
     "rejectedCount": 0
   },
@@ -40,29 +40,29 @@
           "bucket": "MARKET_LEADER",
           "bucketLabel": "Market Leader",
           "strategy": "Confluence · Flow Confirmed",
-          "score": 46.8,
+          "score": 50.6,
           "noveltyScore": 10,
           "catalystScore": 0,
-          "technicalScore": 6,
+          "technicalScore": 9,
           "flowScore": 10,
           "revisionScore": null,
           "relativeStrengthScore": 10,
           "dataCoverage": 77,
           "confidence": "Normal",
-          "independentConfirmations": 3,
+          "independentConfirmations": 4,
           "confirmationSources": [
             "price",
             "flow"
           ],
           "whatChanged": [
-            "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
-            "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +9.2%가 확인)"
+            "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
+            "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +19.0%가 확인)"
           ],
-          "whyNow": "가장 최근 변화가 0거래일 전 발생 (Novelty high)",
-          "whyNotPriced": "변화 발생(2026-11-27) 이후 +6.7%, 20일 +7.5%, 60일 -13.1% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
-          "confirmation": "Novelty[price]: 주가 MA20 회복 + Flow[flow]: 연기금 등 매수 전환 + 5일 수익률 +9.2% 확인 + Relative Strength[price]: 10/10",
-          "invalidation": "종가가 MA20(167,430원) 하회 / 연기금 등 순매도 재전환",
-          "risks": "특이 리스크 없음",
+          "whyNow": "가장 최근 변화가 1거래일 전 발생 (Novelty high)",
+          "whyNotPriced": "변화 발생(2026-11-27) 이후 +10.0%, 20일 +6.3%, 60일 -6.2% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
+          "confirmation": "Novelty[price]: 주가 MA20 회복 + Technical[price]: 6/10 + Flow[flow]: 연기금 등 매수 전환 + 5일 수익률 +19.0% 확인 + Relative Strength[price]: 10/10",
+          "invalidation": "종가가 MA20(168,010원) 하회 / 연기금 등 순매도 재전환",
+          "risks": "5거래일 +19.0% — 단기 과열/과매도",
           "catalysts": [],
           "sources": [
             "KIS OHLCV",
@@ -71,17 +71,17 @@
           "pricedIn": {
             "verdict": "unclear",
             "facts": [
-              "변화 발생(2026-11-27) 이후 +6.7%",
-              "20일 +7.5%",
-              "60일 -13.1%",
-              "52주 고점 대비 -41.8%",
-              "거래량 20일 평균 0.9배"
+              "변화 발생(2026-11-27) 이후 +10.0%",
+              "20일 +6.3%",
+              "60일 -6.2%",
+              "52주 고점 대비 -40.1%",
+              "거래량 20일 평균 0.2배"
             ]
           },
           "crowdingPenalty": null,
-          "marketCapRank": 29,
+          "marketCapRank": 30,
           "flowEvents": [
-            "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.032%)"
+            "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.031%)"
           ],
           "flowInterpretation": "bullish",
           "noveltyEvents": [
@@ -91,7 +91,7 @@
               "previousState": "below",
               "currentState": "above",
               "changeDate": "2026-11-27",
-              "daysSinceChange": 0,
+              "daysSinceChange": 1,
               "band": "high",
               "points": 6
             },
@@ -109,28 +109,28 @@
             }
           ],
           "setup": "Market Leader · Confluence · Flow Confirmed",
-          "reason": "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
+          "reason": "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
           "evidence": [
-            "WHY NOW: 가장 최근 변화가 0거래일 전 발생 (Novelty high)",
-            "WHY NOT PRICED: 변화 발생(2026-11-27) 이후 +6.7%, 20일 +7.5%, 60일 -13.1% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
-            "CHANGED: 연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +9.2%가 확인)",
-            "CONFIRMS: Novelty[price]: 주가 MA20 회복 + Flow[flow]: 연기금 등 매수 전환 + 5일 수익률 +9.2% 확인 + Relative Strength[price]: 10/10",
-            "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.032%)",
-            "INTERPRETATION: Bullish — 연기금 등 매수 전환을 5일 수익률 +9.2%가 확인"
+            "WHY NOW: 가장 최근 변화가 1거래일 전 발생 (Novelty high)",
+            "WHY NOT PRICED: 변화 발생(2026-11-27) 이후 +10.0%, 20일 +6.3%, 60일 -6.2% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
+            "CHANGED: 연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +19.0%가 확인)",
+            "CONFIRMS: Novelty[price]: 주가 MA20 회복 + Technical[price]: 6/10 + Flow[flow]: 연기금 등 매수 전환 + 5일 수익률 +19.0% 확인 + Relative Strength[price]: 10/10",
+            "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.031%)",
+            "INTERPRETATION: Bullish — 연기금 등 매수 전환을 5일 수익률 +19.0%가 확인"
           ],
           "counterEvidence": [
             "향후 20거래일 내 점수화 가능한 Catalyst 없음 — 최상위 Priority(Tier 1) 제한"
           ],
           "watch": "연기금 등 순매수가 다음 3거래일 지속되는지",
-          "riskDecision": "PASS",
+          "riskDecision": "WATCH",
           "scoreBreakdown": [
             "Novelty 10/25",
             "Catalyst 0/12",
-            "Technical 6/15",
+            "Technical 9/15",
             "Flow 10/15",
             "Relative Strength 10/10"
           ],
-          "priority": 46.8
+          "priority": 50.6
         }
       ],
       "emptyReason": null
@@ -139,21 +139,131 @@
       "bucket": "DISCOVERY",
       "label": "Discovery",
       "requested": 2,
-      "qualifiedCount": 26,
+      "qualifiedCount": 23,
       "picks": [
+        {
+          "symbol": "018260",
+          "company": "삼성에스디에스",
+          "bucket": "DISCOVERY",
+          "bucketLabel": "Discovery",
+          "strategy": "Confluence · Flow Confirmed",
+          "score": 32.6,
+          "noveltyScore": 7,
+          "catalystScore": 2.4,
+          "technicalScore": 0,
+          "flowScore": 10,
+          "revisionScore": null,
+          "relativeStrengthScore": 5.7,
+          "dataCoverage": 77,
+          "confidence": "Normal",
+          "independentConfirmations": 3,
+          "confirmationSources": [
+            "price",
+            "flow",
+            "event"
+          ],
+          "whatChanged": [
+            "거래량 20일 평균 대비 3.3배로 급증 (2026-11-23, 5거래일 전)",
+            "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +14.3%가 확인)",
+            "새 정보: 자사주 취득 2026년 11월 30일 ~ 2027년 02월 26일 (유가증권시장을 통한 장내 매수) (1거래일 전)"
+          ],
+          "whyNow": "가장 최근 변화가 최근 3거래일 안 발생 (Novelty high) · 0거래일 안에 확인 이벤트: 자사주 취득 2026년 11월 30일 ~ 2027년 02월 26일 (유가증권시장을 통한 장내 매수)",
+          "whyNotPriced": "변화 발생(2026-11-23) 이후 -3.3%, 20일 -2.9%, 60일 -17.3% — 변화 대비 가격 반응이 아직 제한적",
+          "confirmation": "Novelty[price]: 거래량 20일 평균 대비 급증 + Flow[flow]: 기관합계 매수 전환 + 5일 수익률 +14.3% 확인 + Catalyst[event]: 자사주 취득 기간 진행 중",
+          "invalidation": "기관합계 순매도 재전환 / Share Buyback 일정 정정·철회 공시",
+          "risks": "특이 리스크 없음",
+          "catalysts": [
+            "자사주 취득 2026년 11월 30일 ~ 2027년 02월 26일 (유가증권시장을 통한 장내 매수)"
+          ],
+          "sources": [
+            "KIS OHLCV",
+            "KRX 투자자별 매매동향",
+            "DART"
+          ],
+          "pricedIn": {
+            "verdict": "not_yet_priced",
+            "facts": [
+              "변화 발생(2026-11-23) 이후 -3.3%",
+              "20일 -2.9%",
+              "60일 -17.3%",
+              "52주 고점 대비 -47.9%",
+              "거래량 20일 평균 0.1배"
+            ]
+          },
+          "crowdingPenalty": {
+            "total": 0,
+            "items": []
+          },
+          "marketCapRank": 32,
+          "flowEvents": [
+            "EVENT: 기관합계 매도→매수 전환 (변화폭 시총 대비 0.289%)",
+            "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -0.417%)"
+          ],
+          "flowInterpretation": "bullish",
+          "noveltyEvents": [
+            {
+              "id": "volumeSpike",
+              "label": "거래량 20일 평균 대비 급증",
+              "previousState": "normal",
+              "currentState": "3.3x",
+              "changeDate": "2026-11-23",
+              "daysSinceChange": 5,
+              "ratio": 3.2562149518119337,
+              "band": "medium",
+              "points": 3
+            },
+            {
+              "id": "flowReversal",
+              "label": "외국인/기관 수급 매수 전환 (가격·거래량 확인)",
+              "previousState": "순매도",
+              "currentState": "순매수",
+              "changeDate": null,
+              "daysSinceChange": 1,
+              "approx": true,
+              "detail": "기관합계",
+              "band": "high",
+              "points": 4
+            }
+          ],
+          "setup": "Discovery · Confluence · Flow Confirmed",
+          "reason": "거래량 20일 평균 대비 3.3배로 급증 (2026-11-23, 5거래일 전)",
+          "evidence": [
+            "WHY NOW: 가장 최근 변화가 최근 3거래일 안 발생 (Novelty high) · 0거래일 안에 확인 이벤트: 자사주 취득 2026년 11월 30일 ~ 2027년 02월 26일 (유가증권시장을 통한 장내 매수)",
+            "WHY NOT PRICED: 변화 발생(2026-11-23) 이후 -3.3%, 20일 -2.9%, 60일 -17.3% — 변화 대비 가격 반응이 아직 제한적",
+            "CHANGED: 기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +14.3%가 확인)",
+            "CHANGED: 새 정보: 자사주 취득 2026년 11월 30일 ~ 2027년 02월 26일 (유가증권시장을 통한 장내 매수) (1거래일 전)",
+            "CONFIRMS: Novelty[price]: 거래량 20일 평균 대비 급증 + Flow[flow]: 기관합계 매수 전환 + 5일 수익률 +14.3% 확인 + Catalyst[event]: 자사주 취득 기간 진행 중",
+            "EVENT: 기관합계 매도→매수 전환 (변화폭 시총 대비 0.289%)",
+            "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -0.417%)",
+            "INTERPRETATION: Bullish — 기관합계 매수 전환을 5일 수익률 +14.3%가 확인"
+          ],
+          "counterEvidence": [
+            "DATA GAP: 자사주 취득 — 수집 필드에 금액이 없어 시총 대비 비율 계산 불가, Corporate 점수 미반영"
+          ],
+          "watch": "자사주 취득 2026년 11월 30일 ~ 2027년 02월 26일 (유가증권시장을 통한 장내 매수) (0거래일 후)",
+          "riskDecision": "PASS",
+          "scoreBreakdown": [
+            "Novelty 7/25",
+            "Catalyst 2.4/12",
+            "Technical 0/15",
+            "Flow 10/15",
+            "Relative Strength 5.7/10"
+          ],
+          "priority": 32.6
+        },
         {
           "symbol": "042660",
           "company": "한화오션",
           "bucket": "DISCOVERY",
           "bucketLabel": "Discovery",
           "strategy": "Flow Confirmed",
-          "score": 17.4,
+          "score": 24.8,
           "noveltyScore": 4,
           "catalystScore": 2.4,
           "technicalScore": 0,
           "flowScore": 7,
           "revisionScore": null,
-          "relativeStrengthScore": 0,
+          "relativeStrengthScore": 5.7,
           "dataCoverage": 77,
           "confidence": "Normal",
           "independentConfirmations": 2,
@@ -162,12 +272,12 @@
             "event"
           ],
           "whatChanged": [
-            "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +5.3%가 확인)",
-            "새 정보: 자사주 취득 2026년 11월 24일 ~ 2027년 02월 23일 (유가증권시장을 통한 장내 매수) (4거래일 전)"
+            "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +14.0%가 확인)",
+            "새 정보: 자사주 취득 2026년 11월 24일 ~ 2027년 02월 23일 (유가증권시장을 통한 장내 매수) (5거래일 전)"
           ],
           "whyNow": "가장 최근 변화가 최근 3거래일 안 발생 (Novelty high)",
-          "whyNotPriced": "20일 -11.3%, 60일 -49.6%, 52주 고점 대비 -71.4% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
-          "confirmation": "Flow[flow]: 기관합계 매수 전환 + 5일 수익률 +5.3% 확인 + Catalyst[event]: 자사주 취득 기간 진행 중",
+          "whyNotPriced": "20일 -17.1%, 60일 -48.2%, 52주 고점 대비 -70.6% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
+          "confirmation": "Flow[flow]: 기관합계 매수 전환 + 5일 수익률 +14.0% 확인 + Catalyst[event]: 자사주 취득 기간 진행 중",
           "invalidation": "기관합계 순매도 재전환",
           "risks": "특이 리스크 없음",
           "catalysts": [
@@ -181,10 +291,10 @@
           "pricedIn": {
             "verdict": "unclear",
             "facts": [
-              "20일 -11.3%",
-              "60일 -49.6%",
-              "52주 고점 대비 -71.4%",
-              "거래량 20일 평균 0.8배"
+              "20일 -17.1%",
+              "60일 -48.2%",
+              "52주 고점 대비 -70.6%",
+              "거래량 20일 평균 0.2배"
             ]
           },
           "crowdingPenalty": {
@@ -193,7 +303,7 @@
           },
           "marketCapRank": 35,
           "flowEvents": [
-            "EVENT: 기관합계 매도→매수 전환 (변화폭 시총 대비 0.181%)"
+            "EVENT: 기관합계 매도→매수 전환 (변화폭 시총 대비 0.176%)"
           ],
           "flowInterpretation": "bullish",
           "noveltyEvents": [
@@ -211,14 +321,14 @@
             }
           ],
           "setup": "Discovery · Flow Confirmed",
-          "reason": "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +5.3%가 확인)",
+          "reason": "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +14.0%가 확인)",
           "evidence": [
             "WHY NOW: 가장 최근 변화가 최근 3거래일 안 발생 (Novelty high)",
-            "WHY NOT PRICED: 20일 -11.3%, 60일 -49.6%, 52주 고점 대비 -71.4% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
-            "CHANGED: 새 정보: 자사주 취득 2026년 11월 24일 ~ 2027년 02월 23일 (유가증권시장을 통한 장내 매수) (4거래일 전)",
-            "CONFIRMS: Flow[flow]: 기관합계 매수 전환 + 5일 수익률 +5.3% 확인 + Catalyst[event]: 자사주 취득 기간 진행 중",
-            "EVENT: 기관합계 매도→매수 전환 (변화폭 시총 대비 0.181%)",
-            "INTERPRETATION: Bullish — 기관합계 매수 전환을 5일 수익률 +5.3%가 확인"
+            "WHY NOT PRICED: 20일 -17.1%, 60일 -48.2%, 52주 고점 대비 -70.6% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
+            "CHANGED: 새 정보: 자사주 취득 2026년 11월 24일 ~ 2027년 02월 23일 (유가증권시장을 통한 장내 매수) (5거래일 전)",
+            "CONFIRMS: Flow[flow]: 기관합계 매수 전환 + 5일 수익률 +14.0% 확인 + Catalyst[event]: 자사주 취득 기간 진행 중",
+            "EVENT: 기관합계 매도→매수 전환 (변화폭 시총 대비 0.176%)",
+            "INTERPRETATION: Bullish — 기관합계 매수 전환을 5일 수익률 +14.0%가 확인"
           ],
           "counterEvidence": [
             "DATA GAP: 자사주 취득 — 수집 필드에 금액이 없어 시총 대비 비율 계산 불가, Corporate 점수 미반영"
@@ -230,142 +340,9 @@
             "Catalyst 2.4/12",
             "Technical 0/15",
             "Flow 7/15",
-            "Relative Strength 0/10"
+            "Relative Strength 5.7/10"
           ],
-          "priority": 17.4
-        },
-        {
-          "symbol": "097950",
-          "company": "CJ제일제당",
-          "bucket": "DISCOVERY",
-          "bucketLabel": "Discovery",
-          "strategy": "Confluence · New Change",
-          "score": 59.6,
-          "noveltyScore": 22.6,
-          "catalystScore": 0,
-          "technicalScore": 12,
-          "flowScore": 7,
-          "revisionScore": null,
-          "relativeStrengthScore": 4.3,
-          "dataCoverage": 77,
-          "confidence": "Normal",
-          "independentConfirmations": 3,
-          "confirmationSources": [
-            "price",
-            "flow"
-          ],
-          "whatChanged": [
-            "MA20이 MA60을 상향돌파 (2026-11-26, 1거래일 전)",
-            "종가가 MA20 위로 회복 (2026-11-24, 3거래일 전)",
-            "거래량 20일 평균 대비 2.2배로 급증 (2026-11-25, 2거래일 전)",
-            "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +3.2%가 확인)"
-          ],
-          "whyNow": "가장 최근 변화가 1거래일 전 발생 (Novelty high)",
-          "whyNotPriced": "변화 발생(2026-11-24) 이후 +6.9%, 20일 +8.6%, 60일 +0.9% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
-          "confirmation": "Novelty[price]: MA20이 MA60 상향돌파, 주가 MA20 회복, 거래량 20일 평균 대비 급증 + Technical[price]: 8/10 + Flow[flow]: 기관합계 매수 전환 + 5일 수익률 +3.2% 확인",
-          "invalidation": "MA20(180,735원)이 MA60(179,592원) 아래로 재이탈 / 기관합계 순매도 재전환",
-          "risks": "특이 리스크 없음",
-          "catalysts": [
-            "실적 공시(20261110) 후 누적 +0.8%"
-          ],
-          "sources": [
-            "KIS OHLCV",
-            "KRX 투자자별 매매동향",
-            "DART+KRX"
-          ],
-          "pricedIn": {
-            "verdict": "unclear",
-            "facts": [
-              "변화 발생(2026-11-24) 이후 +6.9%",
-              "20일 +8.6%",
-              "60일 +0.9%",
-              "52주 고점 대비 -25.4%",
-              "거래량 20일 평균 0.9배",
-              "실적 반응 누적 +0.8%"
-            ]
-          },
-          "crowdingPenalty": {
-            "total": 0,
-            "items": []
-          },
-          "marketCapRank": 69,
-          "flowEvents": [
-            "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.305%)",
-            "EVENT: 기관합계 매도→매수 전환 (변화폭 시총 대비 0.236%)"
-          ],
-          "flowInterpretation": "bullish",
-          "noveltyEvents": [
-            {
-              "id": "ma20CrossAboveMa60",
-              "label": "MA20이 MA60 상향돌파",
-              "previousState": "below",
-              "currentState": "above",
-              "changeDate": "2026-11-26",
-              "daysSinceChange": 1,
-              "band": "high",
-              "points": 10
-            },
-            {
-              "id": "priceCrossAboveMa20",
-              "label": "주가 MA20 회복",
-              "previousState": "below",
-              "currentState": "above",
-              "changeDate": "2026-11-24",
-              "daysSinceChange": 3,
-              "band": "medium",
-              "points": 3.6
-            },
-            {
-              "id": "volumeSpike",
-              "label": "거래량 20일 평균 대비 급증",
-              "previousState": "normal",
-              "currentState": "2.2x",
-              "changeDate": "2026-11-25",
-              "daysSinceChange": 2,
-              "ratio": 2.232662279999585,
-              "band": "high",
-              "points": 5
-            },
-            {
-              "id": "flowReversal",
-              "label": "외국인/기관 수급 매수 전환 (가격·거래량 확인)",
-              "previousState": "순매도",
-              "currentState": "순매수",
-              "changeDate": null,
-              "daysSinceChange": 1,
-              "approx": true,
-              "detail": "기관합계",
-              "band": "high",
-              "points": 4
-            }
-          ],
-          "setup": "Discovery · Confluence · New Change",
-          "reason": "MA20이 MA60을 상향돌파 (2026-11-26, 1거래일 전)",
-          "evidence": [
-            "WHY NOW: 가장 최근 변화가 1거래일 전 발생 (Novelty high)",
-            "WHY NOT PRICED: 변화 발생(2026-11-24) 이후 +6.9%, 20일 +8.6%, 60일 +0.9% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
-            "CHANGED: 종가가 MA20 위로 회복 (2026-11-24, 3거래일 전)",
-            "CHANGED: 거래량 20일 평균 대비 2.2배로 급증 (2026-11-25, 2거래일 전)",
-            "CHANGED: 기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +3.2%가 확인)",
-            "CONFIRMS: Novelty[price]: MA20이 MA60 상향돌파, 주가 MA20 회복, 거래량 20일 평균 대비 급증 + Technical[price]: 8/10 + Flow[flow]: 기관합계 매수 전환 + 5일 수익률 +3.2% 확인",
-            "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.305%)",
-            "EVENT: 기관합계 매도→매수 전환 (변화폭 시총 대비 0.236%)",
-            "INTERPRETATION: Bullish — 기관합계 매수 전환을 5일 수익률 +3.2%가 확인",
-            "CATALYST: 실적 공시(20261110) 후 누적 +0.8%"
-          ],
-          "counterEvidence": [
-            "향후 20거래일 내 점수화 가능한 Catalyst 없음 — 최상위 Priority(Tier 1) 제한"
-          ],
-          "watch": "기관합계 순매수가 다음 3거래일 지속되는지",
-          "riskDecision": "PASS",
-          "scoreBreakdown": [
-            "Novelty 22.6/25",
-            "Catalyst 0/12",
-            "Technical 12/15",
-            "Flow 7/15",
-            "Relative Strength 4.3/10"
-          ],
-          "priority": 59.6
+          "priority": 24.8
         }
       ],
       "emptyReason": null
@@ -374,7 +351,7 @@
       "bucket": "EVENT_DRIVEN",
       "label": "Event-Driven",
       "requested": 1,
-      "qualifiedCount": 3,
+      "qualifiedCount": 4,
       "picks": [
         {
           "symbol": "389260",
@@ -398,15 +375,15 @@
             "event"
           ],
           "whatChanged": [
-            "MA20이 MA60을 상향돌파 (2026-11-26, 1거래일 전)",
-            "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +6.7%가 확인)",
-            "새 정보: 자사주 취득 2026년 11월 26일 ~ 2027년 02월 25일 (코스닥 시장을 통한 장내매수) (2거래일 전)"
+            "MA20이 MA60을 상향돌파 (2026-11-26, 2거래일 전)",
+            "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +3.6%가 확인)",
+            "새 정보: 자사주 취득 2026년 11월 26일 ~ 2027년 02월 25일 (코스닥 시장을 통한 장내매수) (3거래일 전)"
           ],
-          "whyNow": "가장 최근 변화가 1거래일 전 발생 (Novelty high)",
-          "whyNotPriced": "변화 발생(2026-11-26) 이후 +7.1%, 20일 +18.6%, 60일 -9.2% — 이미 일부 반영됐을 가능성 (추격 주의)",
-          "confirmation": "Novelty[price]: MA20이 MA60 상향돌파 + Flow[flow]: 외국인 매수 전환 + 5일 수익률 +6.7% 확인 + Relative Strength[price]: 6/10 + Catalyst[event]: 자사주 취득 기간 진행 중",
-          "invalidation": "MA20(12,779원)이 MA60(12,578원) 아래로 재이탈 / 외국인 순매도 재전환",
-          "risks": "ATR14/종가 8.2% — 변동성 과다",
+          "whyNow": "가장 최근 변화가 최근 3거래일 안 발생 (Novelty high)",
+          "whyNotPriced": "변화 발생(2026-11-26) 이후 +6.2%, 20일 +12.6%, 60일 -9.0% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
+          "confirmation": "Novelty[price]: MA20이 MA60 상향돌파 + Flow[flow]: 외국인 매수 전환 + 5일 수익률 +3.6% 확인 + Relative Strength[price]: 6/10 + Catalyst[event]: 자사주 취득 기간 진행 중",
+          "invalidation": "MA20(12,845원)이 MA60(12,558원) 아래로 재이탈 / 외국인 순매도 재전환",
+          "risks": "특이 리스크 없음",
           "catalysts": [
             "자사주 취득 2026년 11월 26일 ~ 2027년 02월 25일 (코스닥 시장을 통한 장내매수)"
           ],
@@ -416,28 +393,23 @@
             "DART"
           ],
           "pricedIn": {
-            "verdict": "partially_priced_in",
+            "verdict": "unclear",
             "facts": [
-              "변화 발생(2026-11-26) 이후 +7.1%",
-              "20일 +18.6%",
-              "60일 -9.2%",
-              "52주 고점 대비 -56.2%",
-              "거래량 20일 평균 0.2배"
+              "변화 발생(2026-11-26) 이후 +6.2%",
+              "20일 +12.6%",
+              "60일 -9.0%",
+              "52주 고점 대비 -56.5%",
+              "거래량 20일 평균 0.0배"
             ]
           },
           "crowdingPenalty": {
-            "total": 8,
-            "items": [
-              {
-                "reason": "최근 20일 급등",
-                "points": 8
-              }
-            ]
+            "total": 0,
+            "items": []
           },
-          "marketCapRank": 105,
+          "marketCapRank": 106,
           "flowEvents": [
-            "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -0.848%)",
-            "EVENT: 외국인 매도→매수 전환 (변화폭 시총 대비 0.783%)"
+            "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -0.856%)",
+            "EVENT: 외국인 매도→매수 전환 (변화폭 시총 대비 0.790%)"
           ],
           "flowInterpretation": "bullish",
           "noveltyEvents": [
@@ -447,7 +419,7 @@
               "previousState": "below",
               "currentState": "above",
               "changeDate": "2026-11-26",
-              "daysSinceChange": 1,
+              "daysSinceChange": 2,
               "band": "high",
               "points": 10
             },
@@ -465,23 +437,22 @@
             }
           ],
           "setup": "Event-Driven · Confluence · New Change",
-          "reason": "MA20이 MA60을 상향돌파 (2026-11-26, 1거래일 전)",
+          "reason": "MA20이 MA60을 상향돌파 (2026-11-26, 2거래일 전)",
           "evidence": [
-            "WHY NOW: 가장 최근 변화가 1거래일 전 발생 (Novelty high)",
-            "WHY NOT PRICED: 변화 발생(2026-11-26) 이후 +7.1%, 20일 +18.6%, 60일 -9.2% — 이미 일부 반영됐을 가능성 (추격 주의)",
-            "CHANGED: 외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +6.7%가 확인)",
-            "CHANGED: 새 정보: 자사주 취득 2026년 11월 26일 ~ 2027년 02월 25일 (코스닥 시장을 통한 장내매수) (2거래일 전)",
-            "CONFIRMS: Novelty[price]: MA20이 MA60 상향돌파 + Flow[flow]: 외국인 매수 전환 + 5일 수익률 +6.7% 확인 + Relative Strength[price]: 6/10 + Catalyst[event]: 자사주 취득 기간 진행 중",
-            "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -0.848%)",
-            "EVENT: 외국인 매도→매수 전환 (변화폭 시총 대비 0.783%)",
-            "INTERPRETATION: Bullish — 외국인 매수 전환을 5일 수익률 +6.7%가 확인"
+            "WHY NOW: 가장 최근 변화가 최근 3거래일 안 발생 (Novelty high)",
+            "WHY NOT PRICED: 변화 발생(2026-11-26) 이후 +6.2%, 20일 +12.6%, 60일 -9.0% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
+            "CHANGED: 외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +3.6%가 확인)",
+            "CHANGED: 새 정보: 자사주 취득 2026년 11월 26일 ~ 2027년 02월 25일 (코스닥 시장을 통한 장내매수) (3거래일 전)",
+            "CONFIRMS: Novelty[price]: MA20이 MA60 상향돌파 + Flow[flow]: 외국인 매수 전환 + 5일 수익률 +3.6% 확인 + Relative Strength[price]: 6/10 + Catalyst[event]: 자사주 취득 기간 진행 중",
+            "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -0.856%)",
+            "EVENT: 외국인 매도→매수 전환 (변화폭 시총 대비 0.790%)",
+            "INTERPRETATION: Bullish — 외국인 매수 전환을 5일 수익률 +3.6%가 확인"
           ],
           "counterEvidence": [
-            "Priced-in: 변화 발생(2026-11-26) 이후 +7.1%, 20일 +18.6%, 60일 -9.2% — 이미 일부 반영됐을 가능성 (추격 주의)",
             "DATA GAP: 자사주 취득 — 수집 필드에 금액이 없어 시총 대비 비율 계산 불가, Corporate 점수 미반영"
           ],
           "watch": "외국인 순매수가 다음 3거래일 지속되는지",
-          "riskDecision": "WATCH",
+          "riskDecision": "PASS",
           "scoreBreakdown": [
             "Novelty 14/25",
             "Catalyst 2.4/12",
@@ -498,56 +469,64 @@
       "bucket": "INFLECTION",
       "label": "Inflection",
       "requested": 1,
-      "qualifiedCount": 24,
+      "qualifiedCount": 27,
       "picks": [
         {
-          "symbol": "000270",
-          "company": "기아",
+          "symbol": "357780",
+          "company": "솔브레인",
           "bucket": "INFLECTION",
           "bucketLabel": "Inflection",
-          "strategy": "Confluence · Flow Confirmed",
-          "score": 39,
-          "noveltyScore": 10,
+          "strategy": "Flow Confirmed",
+          "score": 33.1,
+          "noveltyScore": 11.5,
           "catalystScore": 0,
           "technicalScore": 3,
-          "flowScore": 10,
+          "flowScore": 7,
           "revisionScore": null,
-          "relativeStrengthScore": 7,
+          "relativeStrengthScore": 4,
           "dataCoverage": 77,
           "confidence": "Normal",
-          "independentConfirmations": 3,
+          "independentConfirmations": 2,
           "confirmationSources": [
             "price",
             "flow"
           ],
           "whatChanged": [
-            "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
-            "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +7.8%가 확인)"
+            "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
+            "거래량 20일 평균 대비 2.3배로 급증 (2026-11-17, 9거래일 전)",
+            "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +15.7%가 확인)"
           ],
-          "whyNow": "가장 최근 변화가 0거래일 전 발생 (Novelty high)",
-          "whyNotPriced": "변화 발생(2026-11-27) 이후 +1.5%, 20일 -0.5%, 60일 -27.4% — 변화 대비 가격 반응이 아직 제한적",
-          "confirmation": "Novelty[price]: 주가 MA20 회복 + Flow[flow]: 연기금 등 매수 전환 + 5일 수익률 +7.8% 확인 + Relative Strength[price]: 7/10",
-          "invalidation": "종가가 MA20(94,545원) 하회 / 연기금 등 순매도 재전환",
-          "risks": "특이 리스크 없음",
-          "catalysts": [],
+          "whyNow": "가장 최근 변화가 1거래일 전 발생 (Novelty high)",
+          "whyNotPriced": "변화 발생(2026-11-17) 이후 -4.9%, 20일 -10.6%, 60일 -20.9% — 변화 대비 가격 반응이 아직 제한적",
+          "confirmation": "Novelty[price]: 주가 MA20 회복 + Flow[flow]: 연기금 등 매수 전환 + 5일 수익률 +15.7% 확인",
+          "invalidation": "종가가 MA20(263,175원) 하회 / 연기금 등 순매도 재전환",
+          "risks": "자사주 처분 (잠재 매도물량) · 5거래일 +15.7% — 단기 과열/과매도",
+          "catalysts": [
+            "자사주 처분 2026년 11월 27일 ~ 2026년 11월 30일 (방식 미상)"
+          ],
           "sources": [
             "KIS OHLCV",
-            "KRX 투자자별 매매동향"
+            "KRX 투자자별 매매동향",
+            "DART"
           ],
           "pricedIn": {
             "verdict": "not_yet_priced",
             "facts": [
-              "변화 발생(2026-11-27) 이후 +1.5%",
-              "20일 -0.5%",
-              "60일 -27.4%",
-              "52주 고점 대비 -55.2%",
+              "변화 발생(2026-11-17) 이후 -4.9%",
+              "20일 -10.6%",
+              "60일 -20.9%",
+              "52주 고점 대비 -49.2%",
               "거래량 20일 평균 0.4배"
             ]
           },
-          "crowdingPenalty": null,
-          "marketCapRank": 12,
+          "crowdingPenalty": {
+            "total": 0,
+            "items": []
+          },
+          "marketCapRank": 76,
           "flowEvents": [
-            "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.064%)"
+            "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.111%)",
+            "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -0.151%)"
           ],
           "flowInterpretation": "bullish",
           "noveltyEvents": [
@@ -557,9 +536,20 @@
               "previousState": "below",
               "currentState": "above",
               "changeDate": "2026-11-27",
-              "daysSinceChange": 0,
+              "daysSinceChange": 1,
               "band": "high",
               "points": 6
+            },
+            {
+              "id": "volumeSpike",
+              "label": "거래량 20일 평균 대비 급증",
+              "previousState": "normal",
+              "currentState": "2.3x",
+              "changeDate": "2026-11-17",
+              "daysSinceChange": 9,
+              "ratio": 2.3329846259782565,
+              "band": "low",
+              "points": 1.5
             },
             {
               "id": "flowReversal",
@@ -574,29 +564,34 @@
               "points": 4
             }
           ],
-          "setup": "Inflection · Confluence · Flow Confirmed",
-          "reason": "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
+          "setup": "Inflection · Flow Confirmed",
+          "reason": "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
           "evidence": [
-            "WHY NOW: 가장 최근 변화가 0거래일 전 발생 (Novelty high)",
-            "WHY NOT PRICED: 변화 발생(2026-11-27) 이후 +1.5%, 20일 -0.5%, 60일 -27.4% — 변화 대비 가격 반응이 아직 제한적",
-            "CHANGED: 연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +7.8%가 확인)",
-            "CONFIRMS: Novelty[price]: 주가 MA20 회복 + Flow[flow]: 연기금 등 매수 전환 + 5일 수익률 +7.8% 확인 + Relative Strength[price]: 7/10",
-            "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.064%)",
-            "INTERPRETATION: Bullish — 연기금 등 매수 전환을 5일 수익률 +7.8%가 확인"
+            "WHY NOW: 가장 최근 변화가 1거래일 전 발생 (Novelty high)",
+            "WHY NOT PRICED: 변화 발생(2026-11-17) 이후 -4.9%, 20일 -10.6%, 60일 -20.9% — 변화 대비 가격 반응이 아직 제한적",
+            "CHANGED: 거래량 20일 평균 대비 2.3배로 급증 (2026-11-17, 9거래일 전)",
+            "CHANGED: 연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +15.7%가 확인)",
+            "CONFIRMS: Novelty[price]: 주가 MA20 회복 + Flow[flow]: 연기금 등 매수 전환 + 5일 수익률 +15.7% 확인",
+            "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.111%)",
+            "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -0.151%)",
+            "INTERPRETATION: Bullish — 연기금 등 매수 전환을 5일 수익률 +15.7%가 확인",
+            "CATALYST: 자사주 처분 2026년 11월 27일 ~ 2026년 11월 30일 (방식 미상)"
           ],
           "counterEvidence": [
-            "향후 20거래일 내 점수화 가능한 Catalyst 없음 — 최상위 Priority(Tier 1) 제한"
+            "자사주 처분 2026년 11월 27일 ~ 2026년 11월 30일 (방식 미상)",
+            "향후 20거래일 내 점수화 가능한 Catalyst 없음 — 최상위 Priority(Tier 1) 제한",
+            "DATA GAP: 자사주 처분 — 수집 필드에 금액이 없어 시총 대비 비율 계산 불가, Corporate 점수 미반영"
           ],
           "watch": "연기금 등 순매수가 다음 3거래일 지속되는지",
-          "riskDecision": "PASS",
+          "riskDecision": "WATCH",
           "scoreBreakdown": [
-            "Novelty 10/25",
+            "Novelty 11.5/25",
             "Catalyst 0/12",
             "Technical 3/15",
-            "Flow 10/15",
-            "Relative Strength 7/10"
+            "Flow 7/15",
+            "Relative Strength 4/10"
           ],
-          "priority": 39
+          "priority": 33.1
         }
       ],
       "emptyReason": null
@@ -609,29 +604,29 @@
       "bucket": "MARKET_LEADER",
       "bucketLabel": "Market Leader",
       "strategy": "Confluence · Flow Confirmed",
-      "score": 46.8,
+      "score": 50.6,
       "noveltyScore": 10,
       "catalystScore": 0,
-      "technicalScore": 6,
+      "technicalScore": 9,
       "flowScore": 10,
       "revisionScore": null,
       "relativeStrengthScore": 10,
       "dataCoverage": 77,
       "confidence": "Normal",
-      "independentConfirmations": 3,
+      "independentConfirmations": 4,
       "confirmationSources": [
         "price",
         "flow"
       ],
       "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
-        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +9.2%가 확인)"
+        "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
+        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +19.0%가 확인)"
       ],
-      "whyNow": "가장 최근 변화가 0거래일 전 발생 (Novelty high)",
-      "whyNotPriced": "변화 발생(2026-11-27) 이후 +6.7%, 20일 +7.5%, 60일 -13.1% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
-      "confirmation": "Novelty[price]: 주가 MA20 회복 + Flow[flow]: 연기금 등 매수 전환 + 5일 수익률 +9.2% 확인 + Relative Strength[price]: 10/10",
-      "invalidation": "종가가 MA20(167,430원) 하회 / 연기금 등 순매도 재전환",
-      "risks": "특이 리스크 없음",
+      "whyNow": "가장 최근 변화가 1거래일 전 발생 (Novelty high)",
+      "whyNotPriced": "변화 발생(2026-11-27) 이후 +10.0%, 20일 +6.3%, 60일 -6.2% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
+      "confirmation": "Novelty[price]: 주가 MA20 회복 + Technical[price]: 6/10 + Flow[flow]: 연기금 등 매수 전환 + 5일 수익률 +19.0% 확인 + Relative Strength[price]: 10/10",
+      "invalidation": "종가가 MA20(168,010원) 하회 / 연기금 등 순매도 재전환",
+      "risks": "5거래일 +19.0% — 단기 과열/과매도",
       "catalysts": [],
       "sources": [
         "KIS OHLCV",
@@ -640,17 +635,17 @@
       "pricedIn": {
         "verdict": "unclear",
         "facts": [
-          "변화 발생(2026-11-27) 이후 +6.7%",
-          "20일 +7.5%",
-          "60일 -13.1%",
-          "52주 고점 대비 -41.8%",
-          "거래량 20일 평균 0.9배"
+          "변화 발생(2026-11-27) 이후 +10.0%",
+          "20일 +6.3%",
+          "60일 -6.2%",
+          "52주 고점 대비 -40.1%",
+          "거래량 20일 평균 0.2배"
         ]
       },
       "crowdingPenalty": null,
-      "marketCapRank": 29,
+      "marketCapRank": 30,
       "flowEvents": [
-        "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.032%)"
+        "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.031%)"
       ],
       "flowInterpretation": "bullish",
       "noveltyEvents": [
@@ -660,7 +655,7 @@
           "previousState": "below",
           "currentState": "above",
           "changeDate": "2026-11-27",
-          "daysSinceChange": 0,
+          "daysSinceChange": 1,
           "band": "high",
           "points": 6
         },
@@ -678,28 +673,138 @@
         }
       ],
       "setup": "Market Leader · Confluence · Flow Confirmed",
-      "reason": "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
+      "reason": "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
       "evidence": [
-        "WHY NOW: 가장 최근 변화가 0거래일 전 발생 (Novelty high)",
-        "WHY NOT PRICED: 변화 발생(2026-11-27) 이후 +6.7%, 20일 +7.5%, 60일 -13.1% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
-        "CHANGED: 연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +9.2%가 확인)",
-        "CONFIRMS: Novelty[price]: 주가 MA20 회복 + Flow[flow]: 연기금 등 매수 전환 + 5일 수익률 +9.2% 확인 + Relative Strength[price]: 10/10",
-        "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.032%)",
-        "INTERPRETATION: Bullish — 연기금 등 매수 전환을 5일 수익률 +9.2%가 확인"
+        "WHY NOW: 가장 최근 변화가 1거래일 전 발생 (Novelty high)",
+        "WHY NOT PRICED: 변화 발생(2026-11-27) 이후 +10.0%, 20일 +6.3%, 60일 -6.2% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
+        "CHANGED: 연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +19.0%가 확인)",
+        "CONFIRMS: Novelty[price]: 주가 MA20 회복 + Technical[price]: 6/10 + Flow[flow]: 연기금 등 매수 전환 + 5일 수익률 +19.0% 확인 + Relative Strength[price]: 10/10",
+        "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.031%)",
+        "INTERPRETATION: Bullish — 연기금 등 매수 전환을 5일 수익률 +19.0%가 확인"
       ],
       "counterEvidence": [
         "향후 20거래일 내 점수화 가능한 Catalyst 없음 — 최상위 Priority(Tier 1) 제한"
       ],
       "watch": "연기금 등 순매수가 다음 3거래일 지속되는지",
-      "riskDecision": "PASS",
+      "riskDecision": "WATCH",
       "scoreBreakdown": [
         "Novelty 10/25",
         "Catalyst 0/12",
-        "Technical 6/15",
+        "Technical 9/15",
         "Flow 10/15",
         "Relative Strength 10/10"
       ],
-      "priority": 46.8
+      "priority": 50.6
+    },
+    {
+      "symbol": "018260",
+      "company": "삼성에스디에스",
+      "bucket": "DISCOVERY",
+      "bucketLabel": "Discovery",
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 32.6,
+      "noveltyScore": 7,
+      "catalystScore": 2.4,
+      "technicalScore": 0,
+      "flowScore": 10,
+      "revisionScore": null,
+      "relativeStrengthScore": 5.7,
+      "dataCoverage": 77,
+      "confidence": "Normal",
+      "independentConfirmations": 3,
+      "confirmationSources": [
+        "price",
+        "flow",
+        "event"
+      ],
+      "whatChanged": [
+        "거래량 20일 평균 대비 3.3배로 급증 (2026-11-23, 5거래일 전)",
+        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +14.3%가 확인)",
+        "새 정보: 자사주 취득 2026년 11월 30일 ~ 2027년 02월 26일 (유가증권시장을 통한 장내 매수) (1거래일 전)"
+      ],
+      "whyNow": "가장 최근 변화가 최근 3거래일 안 발생 (Novelty high) · 0거래일 안에 확인 이벤트: 자사주 취득 2026년 11월 30일 ~ 2027년 02월 26일 (유가증권시장을 통한 장내 매수)",
+      "whyNotPriced": "변화 발생(2026-11-23) 이후 -3.3%, 20일 -2.9%, 60일 -17.3% — 변화 대비 가격 반응이 아직 제한적",
+      "confirmation": "Novelty[price]: 거래량 20일 평균 대비 급증 + Flow[flow]: 기관합계 매수 전환 + 5일 수익률 +14.3% 확인 + Catalyst[event]: 자사주 취득 기간 진행 중",
+      "invalidation": "기관합계 순매도 재전환 / Share Buyback 일정 정정·철회 공시",
+      "risks": "특이 리스크 없음",
+      "catalysts": [
+        "자사주 취득 2026년 11월 30일 ~ 2027년 02월 26일 (유가증권시장을 통한 장내 매수)"
+      ],
+      "sources": [
+        "KIS OHLCV",
+        "KRX 투자자별 매매동향",
+        "DART"
+      ],
+      "pricedIn": {
+        "verdict": "not_yet_priced",
+        "facts": [
+          "변화 발생(2026-11-23) 이후 -3.3%",
+          "20일 -2.9%",
+          "60일 -17.3%",
+          "52주 고점 대비 -47.9%",
+          "거래량 20일 평균 0.1배"
+        ]
+      },
+      "crowdingPenalty": {
+        "total": 0,
+        "items": []
+      },
+      "marketCapRank": 32,
+      "flowEvents": [
+        "EVENT: 기관합계 매도→매수 전환 (변화폭 시총 대비 0.289%)",
+        "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -0.417%)"
+      ],
+      "flowInterpretation": "bullish",
+      "noveltyEvents": [
+        {
+          "id": "volumeSpike",
+          "label": "거래량 20일 평균 대비 급증",
+          "previousState": "normal",
+          "currentState": "3.3x",
+          "changeDate": "2026-11-23",
+          "daysSinceChange": 5,
+          "ratio": 3.2562149518119337,
+          "band": "medium",
+          "points": 3
+        },
+        {
+          "id": "flowReversal",
+          "label": "외국인/기관 수급 매수 전환 (가격·거래량 확인)",
+          "previousState": "순매도",
+          "currentState": "순매수",
+          "changeDate": null,
+          "daysSinceChange": 1,
+          "approx": true,
+          "detail": "기관합계",
+          "band": "high",
+          "points": 4
+        }
+      ],
+      "setup": "Discovery · Confluence · Flow Confirmed",
+      "reason": "거래량 20일 평균 대비 3.3배로 급증 (2026-11-23, 5거래일 전)",
+      "evidence": [
+        "WHY NOW: 가장 최근 변화가 최근 3거래일 안 발생 (Novelty high) · 0거래일 안에 확인 이벤트: 자사주 취득 2026년 11월 30일 ~ 2027년 02월 26일 (유가증권시장을 통한 장내 매수)",
+        "WHY NOT PRICED: 변화 발생(2026-11-23) 이후 -3.3%, 20일 -2.9%, 60일 -17.3% — 변화 대비 가격 반응이 아직 제한적",
+        "CHANGED: 기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +14.3%가 확인)",
+        "CHANGED: 새 정보: 자사주 취득 2026년 11월 30일 ~ 2027년 02월 26일 (유가증권시장을 통한 장내 매수) (1거래일 전)",
+        "CONFIRMS: Novelty[price]: 거래량 20일 평균 대비 급증 + Flow[flow]: 기관합계 매수 전환 + 5일 수익률 +14.3% 확인 + Catalyst[event]: 자사주 취득 기간 진행 중",
+        "EVENT: 기관합계 매도→매수 전환 (변화폭 시총 대비 0.289%)",
+        "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -0.417%)",
+        "INTERPRETATION: Bullish — 기관합계 매수 전환을 5일 수익률 +14.3%가 확인"
+      ],
+      "counterEvidence": [
+        "DATA GAP: 자사주 취득 — 수집 필드에 금액이 없어 시총 대비 비율 계산 불가, Corporate 점수 미반영"
+      ],
+      "watch": "자사주 취득 2026년 11월 30일 ~ 2027년 02월 26일 (유가증권시장을 통한 장내 매수) (0거래일 후)",
+      "riskDecision": "PASS",
+      "scoreBreakdown": [
+        "Novelty 7/25",
+        "Catalyst 2.4/12",
+        "Technical 0/15",
+        "Flow 10/15",
+        "Relative Strength 5.7/10"
+      ],
+      "priority": 32.6
     },
     {
       "symbol": "042660",
@@ -707,13 +812,13 @@
       "bucket": "DISCOVERY",
       "bucketLabel": "Discovery",
       "strategy": "Flow Confirmed",
-      "score": 17.4,
+      "score": 24.8,
       "noveltyScore": 4,
       "catalystScore": 2.4,
       "technicalScore": 0,
       "flowScore": 7,
       "revisionScore": null,
-      "relativeStrengthScore": 0,
+      "relativeStrengthScore": 5.7,
       "dataCoverage": 77,
       "confidence": "Normal",
       "independentConfirmations": 2,
@@ -722,12 +827,12 @@
         "event"
       ],
       "whatChanged": [
-        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +5.3%가 확인)",
-        "새 정보: 자사주 취득 2026년 11월 24일 ~ 2027년 02월 23일 (유가증권시장을 통한 장내 매수) (4거래일 전)"
+        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +14.0%가 확인)",
+        "새 정보: 자사주 취득 2026년 11월 24일 ~ 2027년 02월 23일 (유가증권시장을 통한 장내 매수) (5거래일 전)"
       ],
       "whyNow": "가장 최근 변화가 최근 3거래일 안 발생 (Novelty high)",
-      "whyNotPriced": "20일 -11.3%, 60일 -49.6%, 52주 고점 대비 -71.4% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
-      "confirmation": "Flow[flow]: 기관합계 매수 전환 + 5일 수익률 +5.3% 확인 + Catalyst[event]: 자사주 취득 기간 진행 중",
+      "whyNotPriced": "20일 -17.1%, 60일 -48.2%, 52주 고점 대비 -70.6% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
+      "confirmation": "Flow[flow]: 기관합계 매수 전환 + 5일 수익률 +14.0% 확인 + Catalyst[event]: 자사주 취득 기간 진행 중",
       "invalidation": "기관합계 순매도 재전환",
       "risks": "특이 리스크 없음",
       "catalysts": [
@@ -741,10 +846,10 @@
       "pricedIn": {
         "verdict": "unclear",
         "facts": [
-          "20일 -11.3%",
-          "60일 -49.6%",
-          "52주 고점 대비 -71.4%",
-          "거래량 20일 평균 0.8배"
+          "20일 -17.1%",
+          "60일 -48.2%",
+          "52주 고점 대비 -70.6%",
+          "거래량 20일 평균 0.2배"
         ]
       },
       "crowdingPenalty": {
@@ -753,7 +858,7 @@
       },
       "marketCapRank": 35,
       "flowEvents": [
-        "EVENT: 기관합계 매도→매수 전환 (변화폭 시총 대비 0.181%)"
+        "EVENT: 기관합계 매도→매수 전환 (변화폭 시총 대비 0.176%)"
       ],
       "flowInterpretation": "bullish",
       "noveltyEvents": [
@@ -771,14 +876,14 @@
         }
       ],
       "setup": "Discovery · Flow Confirmed",
-      "reason": "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +5.3%가 확인)",
+      "reason": "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +14.0%가 확인)",
       "evidence": [
         "WHY NOW: 가장 최근 변화가 최근 3거래일 안 발생 (Novelty high)",
-        "WHY NOT PRICED: 20일 -11.3%, 60일 -49.6%, 52주 고점 대비 -71.4% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
-        "CHANGED: 새 정보: 자사주 취득 2026년 11월 24일 ~ 2027년 02월 23일 (유가증권시장을 통한 장내 매수) (4거래일 전)",
-        "CONFIRMS: Flow[flow]: 기관합계 매수 전환 + 5일 수익률 +5.3% 확인 + Catalyst[event]: 자사주 취득 기간 진행 중",
-        "EVENT: 기관합계 매도→매수 전환 (변화폭 시총 대비 0.181%)",
-        "INTERPRETATION: Bullish — 기관합계 매수 전환을 5일 수익률 +5.3%가 확인"
+        "WHY NOT PRICED: 20일 -17.1%, 60일 -48.2%, 52주 고점 대비 -70.6% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
+        "CHANGED: 새 정보: 자사주 취득 2026년 11월 24일 ~ 2027년 02월 23일 (유가증권시장을 통한 장내 매수) (5거래일 전)",
+        "CONFIRMS: Flow[flow]: 기관합계 매수 전환 + 5일 수익률 +14.0% 확인 + Catalyst[event]: 자사주 취득 기간 진행 중",
+        "EVENT: 기관합계 매도→매수 전환 (변화폭 시총 대비 0.176%)",
+        "INTERPRETATION: Bullish — 기관합계 매수 전환을 5일 수익률 +14.0%가 확인"
       ],
       "counterEvidence": [
         "DATA GAP: 자사주 취득 — 수집 필드에 금액이 없어 시총 대비 비율 계산 불가, Corporate 점수 미반영"
@@ -790,142 +895,9 @@
         "Catalyst 2.4/12",
         "Technical 0/15",
         "Flow 7/15",
-        "Relative Strength 0/10"
+        "Relative Strength 5.7/10"
       ],
-      "priority": 17.4
-    },
-    {
-      "symbol": "097950",
-      "company": "CJ제일제당",
-      "bucket": "DISCOVERY",
-      "bucketLabel": "Discovery",
-      "strategy": "Confluence · New Change",
-      "score": 59.6,
-      "noveltyScore": 22.6,
-      "catalystScore": 0,
-      "technicalScore": 12,
-      "flowScore": 7,
-      "revisionScore": null,
-      "relativeStrengthScore": 4.3,
-      "dataCoverage": 77,
-      "confidence": "Normal",
-      "independentConfirmations": 3,
-      "confirmationSources": [
-        "price",
-        "flow"
-      ],
-      "whatChanged": [
-        "MA20이 MA60을 상향돌파 (2026-11-26, 1거래일 전)",
-        "종가가 MA20 위로 회복 (2026-11-24, 3거래일 전)",
-        "거래량 20일 평균 대비 2.2배로 급증 (2026-11-25, 2거래일 전)",
-        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +3.2%가 확인)"
-      ],
-      "whyNow": "가장 최근 변화가 1거래일 전 발생 (Novelty high)",
-      "whyNotPriced": "변화 발생(2026-11-24) 이후 +6.9%, 20일 +8.6%, 60일 +0.9% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
-      "confirmation": "Novelty[price]: MA20이 MA60 상향돌파, 주가 MA20 회복, 거래량 20일 평균 대비 급증 + Technical[price]: 8/10 + Flow[flow]: 기관합계 매수 전환 + 5일 수익률 +3.2% 확인",
-      "invalidation": "MA20(180,735원)이 MA60(179,592원) 아래로 재이탈 / 기관합계 순매도 재전환",
-      "risks": "특이 리스크 없음",
-      "catalysts": [
-        "실적 공시(20261110) 후 누적 +0.8%"
-      ],
-      "sources": [
-        "KIS OHLCV",
-        "KRX 투자자별 매매동향",
-        "DART+KRX"
-      ],
-      "pricedIn": {
-        "verdict": "unclear",
-        "facts": [
-          "변화 발생(2026-11-24) 이후 +6.9%",
-          "20일 +8.6%",
-          "60일 +0.9%",
-          "52주 고점 대비 -25.4%",
-          "거래량 20일 평균 0.9배",
-          "실적 반응 누적 +0.8%"
-        ]
-      },
-      "crowdingPenalty": {
-        "total": 0,
-        "items": []
-      },
-      "marketCapRank": 69,
-      "flowEvents": [
-        "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.305%)",
-        "EVENT: 기관합계 매도→매수 전환 (변화폭 시총 대비 0.236%)"
-      ],
-      "flowInterpretation": "bullish",
-      "noveltyEvents": [
-        {
-          "id": "ma20CrossAboveMa60",
-          "label": "MA20이 MA60 상향돌파",
-          "previousState": "below",
-          "currentState": "above",
-          "changeDate": "2026-11-26",
-          "daysSinceChange": 1,
-          "band": "high",
-          "points": 10
-        },
-        {
-          "id": "priceCrossAboveMa20",
-          "label": "주가 MA20 회복",
-          "previousState": "below",
-          "currentState": "above",
-          "changeDate": "2026-11-24",
-          "daysSinceChange": 3,
-          "band": "medium",
-          "points": 3.6
-        },
-        {
-          "id": "volumeSpike",
-          "label": "거래량 20일 평균 대비 급증",
-          "previousState": "normal",
-          "currentState": "2.2x",
-          "changeDate": "2026-11-25",
-          "daysSinceChange": 2,
-          "ratio": 2.232662279999585,
-          "band": "high",
-          "points": 5
-        },
-        {
-          "id": "flowReversal",
-          "label": "외국인/기관 수급 매수 전환 (가격·거래량 확인)",
-          "previousState": "순매도",
-          "currentState": "순매수",
-          "changeDate": null,
-          "daysSinceChange": 1,
-          "approx": true,
-          "detail": "기관합계",
-          "band": "high",
-          "points": 4
-        }
-      ],
-      "setup": "Discovery · Confluence · New Change",
-      "reason": "MA20이 MA60을 상향돌파 (2026-11-26, 1거래일 전)",
-      "evidence": [
-        "WHY NOW: 가장 최근 변화가 1거래일 전 발생 (Novelty high)",
-        "WHY NOT PRICED: 변화 발생(2026-11-24) 이후 +6.9%, 20일 +8.6%, 60일 +0.9% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
-        "CHANGED: 종가가 MA20 위로 회복 (2026-11-24, 3거래일 전)",
-        "CHANGED: 거래량 20일 평균 대비 2.2배로 급증 (2026-11-25, 2거래일 전)",
-        "CHANGED: 기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +3.2%가 확인)",
-        "CONFIRMS: Novelty[price]: MA20이 MA60 상향돌파, 주가 MA20 회복, 거래량 20일 평균 대비 급증 + Technical[price]: 8/10 + Flow[flow]: 기관합계 매수 전환 + 5일 수익률 +3.2% 확인",
-        "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.305%)",
-        "EVENT: 기관합계 매도→매수 전환 (변화폭 시총 대비 0.236%)",
-        "INTERPRETATION: Bullish — 기관합계 매수 전환을 5일 수익률 +3.2%가 확인",
-        "CATALYST: 실적 공시(20261110) 후 누적 +0.8%"
-      ],
-      "counterEvidence": [
-        "향후 20거래일 내 점수화 가능한 Catalyst 없음 — 최상위 Priority(Tier 1) 제한"
-      ],
-      "watch": "기관합계 순매수가 다음 3거래일 지속되는지",
-      "riskDecision": "PASS",
-      "scoreBreakdown": [
-        "Novelty 22.6/25",
-        "Catalyst 0/12",
-        "Technical 12/15",
-        "Flow 7/15",
-        "Relative Strength 4.3/10"
-      ],
-      "priority": 59.6
+      "priority": 24.8
     },
     {
       "symbol": "389260",
@@ -949,15 +921,15 @@
         "event"
       ],
       "whatChanged": [
-        "MA20이 MA60을 상향돌파 (2026-11-26, 1거래일 전)",
-        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +6.7%가 확인)",
-        "새 정보: 자사주 취득 2026년 11월 26일 ~ 2027년 02월 25일 (코스닥 시장을 통한 장내매수) (2거래일 전)"
+        "MA20이 MA60을 상향돌파 (2026-11-26, 2거래일 전)",
+        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +3.6%가 확인)",
+        "새 정보: 자사주 취득 2026년 11월 26일 ~ 2027년 02월 25일 (코스닥 시장을 통한 장내매수) (3거래일 전)"
       ],
-      "whyNow": "가장 최근 변화가 1거래일 전 발생 (Novelty high)",
-      "whyNotPriced": "변화 발생(2026-11-26) 이후 +7.1%, 20일 +18.6%, 60일 -9.2% — 이미 일부 반영됐을 가능성 (추격 주의)",
-      "confirmation": "Novelty[price]: MA20이 MA60 상향돌파 + Flow[flow]: 외국인 매수 전환 + 5일 수익률 +6.7% 확인 + Relative Strength[price]: 6/10 + Catalyst[event]: 자사주 취득 기간 진행 중",
-      "invalidation": "MA20(12,779원)이 MA60(12,578원) 아래로 재이탈 / 외국인 순매도 재전환",
-      "risks": "ATR14/종가 8.2% — 변동성 과다",
+      "whyNow": "가장 최근 변화가 최근 3거래일 안 발생 (Novelty high)",
+      "whyNotPriced": "변화 발생(2026-11-26) 이후 +6.2%, 20일 +12.6%, 60일 -9.0% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
+      "confirmation": "Novelty[price]: MA20이 MA60 상향돌파 + Flow[flow]: 외국인 매수 전환 + 5일 수익률 +3.6% 확인 + Relative Strength[price]: 6/10 + Catalyst[event]: 자사주 취득 기간 진행 중",
+      "invalidation": "MA20(12,845원)이 MA60(12,558원) 아래로 재이탈 / 외국인 순매도 재전환",
+      "risks": "특이 리스크 없음",
       "catalysts": [
         "자사주 취득 2026년 11월 26일 ~ 2027년 02월 25일 (코스닥 시장을 통한 장내매수)"
       ],
@@ -967,28 +939,23 @@
         "DART"
       ],
       "pricedIn": {
-        "verdict": "partially_priced_in",
+        "verdict": "unclear",
         "facts": [
-          "변화 발생(2026-11-26) 이후 +7.1%",
-          "20일 +18.6%",
-          "60일 -9.2%",
-          "52주 고점 대비 -56.2%",
-          "거래량 20일 평균 0.2배"
+          "변화 발생(2026-11-26) 이후 +6.2%",
+          "20일 +12.6%",
+          "60일 -9.0%",
+          "52주 고점 대비 -56.5%",
+          "거래량 20일 평균 0.0배"
         ]
       },
       "crowdingPenalty": {
-        "total": 8,
-        "items": [
-          {
-            "reason": "최근 20일 급등",
-            "points": 8
-          }
-        ]
+        "total": 0,
+        "items": []
       },
-      "marketCapRank": 105,
+      "marketCapRank": 106,
       "flowEvents": [
-        "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -0.848%)",
-        "EVENT: 외국인 매도→매수 전환 (변화폭 시총 대비 0.783%)"
+        "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -0.856%)",
+        "EVENT: 외국인 매도→매수 전환 (변화폭 시총 대비 0.790%)"
       ],
       "flowInterpretation": "bullish",
       "noveltyEvents": [
@@ -998,7 +965,7 @@
           "previousState": "below",
           "currentState": "above",
           "changeDate": "2026-11-26",
-          "daysSinceChange": 1,
+          "daysSinceChange": 2,
           "band": "high",
           "points": 10
         },
@@ -1016,23 +983,22 @@
         }
       ],
       "setup": "Event-Driven · Confluence · New Change",
-      "reason": "MA20이 MA60을 상향돌파 (2026-11-26, 1거래일 전)",
+      "reason": "MA20이 MA60을 상향돌파 (2026-11-26, 2거래일 전)",
       "evidence": [
-        "WHY NOW: 가장 최근 변화가 1거래일 전 발생 (Novelty high)",
-        "WHY NOT PRICED: 변화 발생(2026-11-26) 이후 +7.1%, 20일 +18.6%, 60일 -9.2% — 이미 일부 반영됐을 가능성 (추격 주의)",
-        "CHANGED: 외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +6.7%가 확인)",
-        "CHANGED: 새 정보: 자사주 취득 2026년 11월 26일 ~ 2027년 02월 25일 (코스닥 시장을 통한 장내매수) (2거래일 전)",
-        "CONFIRMS: Novelty[price]: MA20이 MA60 상향돌파 + Flow[flow]: 외국인 매수 전환 + 5일 수익률 +6.7% 확인 + Relative Strength[price]: 6/10 + Catalyst[event]: 자사주 취득 기간 진행 중",
-        "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -0.848%)",
-        "EVENT: 외국인 매도→매수 전환 (변화폭 시총 대비 0.783%)",
-        "INTERPRETATION: Bullish — 외국인 매수 전환을 5일 수익률 +6.7%가 확인"
+        "WHY NOW: 가장 최근 변화가 최근 3거래일 안 발생 (Novelty high)",
+        "WHY NOT PRICED: 변화 발생(2026-11-26) 이후 +6.2%, 20일 +12.6%, 60일 -9.0% — 반영 정도 판단 보류 (과열·저평가 신호 모두 약함)",
+        "CHANGED: 외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +3.6%가 확인)",
+        "CHANGED: 새 정보: 자사주 취득 2026년 11월 26일 ~ 2027년 02월 25일 (코스닥 시장을 통한 장내매수) (3거래일 전)",
+        "CONFIRMS: Novelty[price]: MA20이 MA60 상향돌파 + Flow[flow]: 외국인 매수 전환 + 5일 수익률 +3.6% 확인 + Relative Strength[price]: 6/10 + Catalyst[event]: 자사주 취득 기간 진행 중",
+        "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -0.856%)",
+        "EVENT: 외국인 매도→매수 전환 (변화폭 시총 대비 0.790%)",
+        "INTERPRETATION: Bullish — 외국인 매수 전환을 5일 수익률 +3.6%가 확인"
       ],
       "counterEvidence": [
-        "Priced-in: 변화 발생(2026-11-26) 이후 +7.1%, 20일 +18.6%, 60일 -9.2% — 이미 일부 반영됐을 가능성 (추격 주의)",
         "DATA GAP: 자사주 취득 — 수집 필드에 금액이 없어 시총 대비 비율 계산 불가, Corporate 점수 미반영"
       ],
       "watch": "외국인 순매수가 다음 3거래일 지속되는지",
-      "riskDecision": "WATCH",
+      "riskDecision": "PASS",
       "scoreBreakdown": [
         "Novelty 14/25",
         "Catalyst 2.4/12",
@@ -1043,53 +1009,61 @@
       "priority": 46
     },
     {
-      "symbol": "000270",
-      "company": "기아",
+      "symbol": "357780",
+      "company": "솔브레인",
       "bucket": "INFLECTION",
       "bucketLabel": "Inflection",
-      "strategy": "Confluence · Flow Confirmed",
-      "score": 39,
-      "noveltyScore": 10,
+      "strategy": "Flow Confirmed",
+      "score": 33.1,
+      "noveltyScore": 11.5,
       "catalystScore": 0,
       "technicalScore": 3,
-      "flowScore": 10,
+      "flowScore": 7,
       "revisionScore": null,
-      "relativeStrengthScore": 7,
+      "relativeStrengthScore": 4,
       "dataCoverage": 77,
       "confidence": "Normal",
-      "independentConfirmations": 3,
+      "independentConfirmations": 2,
       "confirmationSources": [
         "price",
         "flow"
       ],
       "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
-        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +7.8%가 확인)"
+        "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
+        "거래량 20일 평균 대비 2.3배로 급증 (2026-11-17, 9거래일 전)",
+        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +15.7%가 확인)"
       ],
-      "whyNow": "가장 최근 변화가 0거래일 전 발생 (Novelty high)",
-      "whyNotPriced": "변화 발생(2026-11-27) 이후 +1.5%, 20일 -0.5%, 60일 -27.4% — 변화 대비 가격 반응이 아직 제한적",
-      "confirmation": "Novelty[price]: 주가 MA20 회복 + Flow[flow]: 연기금 등 매수 전환 + 5일 수익률 +7.8% 확인 + Relative Strength[price]: 7/10",
-      "invalidation": "종가가 MA20(94,545원) 하회 / 연기금 등 순매도 재전환",
-      "risks": "특이 리스크 없음",
-      "catalysts": [],
+      "whyNow": "가장 최근 변화가 1거래일 전 발생 (Novelty high)",
+      "whyNotPriced": "변화 발생(2026-11-17) 이후 -4.9%, 20일 -10.6%, 60일 -20.9% — 변화 대비 가격 반응이 아직 제한적",
+      "confirmation": "Novelty[price]: 주가 MA20 회복 + Flow[flow]: 연기금 등 매수 전환 + 5일 수익률 +15.7% 확인",
+      "invalidation": "종가가 MA20(263,175원) 하회 / 연기금 등 순매도 재전환",
+      "risks": "자사주 처분 (잠재 매도물량) · 5거래일 +15.7% — 단기 과열/과매도",
+      "catalysts": [
+        "자사주 처분 2026년 11월 27일 ~ 2026년 11월 30일 (방식 미상)"
+      ],
       "sources": [
         "KIS OHLCV",
-        "KRX 투자자별 매매동향"
+        "KRX 투자자별 매매동향",
+        "DART"
       ],
       "pricedIn": {
         "verdict": "not_yet_priced",
         "facts": [
-          "변화 발생(2026-11-27) 이후 +1.5%",
-          "20일 -0.5%",
-          "60일 -27.4%",
-          "52주 고점 대비 -55.2%",
+          "변화 발생(2026-11-17) 이후 -4.9%",
+          "20일 -10.6%",
+          "60일 -20.9%",
+          "52주 고점 대비 -49.2%",
           "거래량 20일 평균 0.4배"
         ]
       },
-      "crowdingPenalty": null,
-      "marketCapRank": 12,
+      "crowdingPenalty": {
+        "total": 0,
+        "items": []
+      },
+      "marketCapRank": 76,
       "flowEvents": [
-        "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.064%)"
+        "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.111%)",
+        "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -0.151%)"
       ],
       "flowInterpretation": "bullish",
       "noveltyEvents": [
@@ -1099,9 +1073,20 @@
           "previousState": "below",
           "currentState": "above",
           "changeDate": "2026-11-27",
-          "daysSinceChange": 0,
+          "daysSinceChange": 1,
           "band": "high",
           "points": 6
+        },
+        {
+          "id": "volumeSpike",
+          "label": "거래량 20일 평균 대비 급증",
+          "previousState": "normal",
+          "currentState": "2.3x",
+          "changeDate": "2026-11-17",
+          "daysSinceChange": 9,
+          "ratio": 2.3329846259782565,
+          "band": "low",
+          "points": 1.5
         },
         {
           "id": "flowReversal",
@@ -1116,29 +1101,34 @@
           "points": 4
         }
       ],
-      "setup": "Inflection · Confluence · Flow Confirmed",
-      "reason": "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
+      "setup": "Inflection · Flow Confirmed",
+      "reason": "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
       "evidence": [
-        "WHY NOW: 가장 최근 변화가 0거래일 전 발생 (Novelty high)",
-        "WHY NOT PRICED: 변화 발생(2026-11-27) 이후 +1.5%, 20일 -0.5%, 60일 -27.4% — 변화 대비 가격 반응이 아직 제한적",
-        "CHANGED: 연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +7.8%가 확인)",
-        "CONFIRMS: Novelty[price]: 주가 MA20 회복 + Flow[flow]: 연기금 등 매수 전환 + 5일 수익률 +7.8% 확인 + Relative Strength[price]: 7/10",
-        "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.064%)",
-        "INTERPRETATION: Bullish — 연기금 등 매수 전환을 5일 수익률 +7.8%가 확인"
+        "WHY NOW: 가장 최근 변화가 1거래일 전 발생 (Novelty high)",
+        "WHY NOT PRICED: 변화 발생(2026-11-17) 이후 -4.9%, 20일 -10.6%, 60일 -20.9% — 변화 대비 가격 반응이 아직 제한적",
+        "CHANGED: 거래량 20일 평균 대비 2.3배로 급증 (2026-11-17, 9거래일 전)",
+        "CHANGED: 연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +15.7%가 확인)",
+        "CONFIRMS: Novelty[price]: 주가 MA20 회복 + Flow[flow]: 연기금 등 매수 전환 + 5일 수익률 +15.7% 확인",
+        "EVENT: 연기금 등 매도→매수 전환 (변화폭 시총 대비 0.111%)",
+        "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -0.151%)",
+        "INTERPRETATION: Bullish — 연기금 등 매수 전환을 5일 수익률 +15.7%가 확인",
+        "CATALYST: 자사주 처분 2026년 11월 27일 ~ 2026년 11월 30일 (방식 미상)"
       ],
       "counterEvidence": [
-        "향후 20거래일 내 점수화 가능한 Catalyst 없음 — 최상위 Priority(Tier 1) 제한"
+        "자사주 처분 2026년 11월 27일 ~ 2026년 11월 30일 (방식 미상)",
+        "향후 20거래일 내 점수화 가능한 Catalyst 없음 — 최상위 Priority(Tier 1) 제한",
+        "DATA GAP: 자사주 처분 — 수집 필드에 금액이 없어 시총 대비 비율 계산 불가, Corporate 점수 미반영"
       ],
       "watch": "연기금 등 순매수가 다음 3거래일 지속되는지",
-      "riskDecision": "PASS",
+      "riskDecision": "WATCH",
       "scoreBreakdown": [
-        "Novelty 10/25",
+        "Novelty 11.5/25",
         "Catalyst 0/12",
         "Technical 3/15",
-        "Flow 10/15",
-        "Relative Strength 7/10"
+        "Flow 7/15",
+        "Relative Strength 4/10"
       ],
-      "priority": 39
+      "priority": 33.1
     }
   ],
   "rejectedCandidates": [],
@@ -1150,7 +1140,7 @@
       "bucket": "EVENT_DRIVEN",
       "strategy": "Confluence · New Change",
       "score": 46,
-      "discoveryScore": 38,
+      "discoveryScore": 46,
       "dataCoverage": 77,
       "confidence": "Normal",
       "independentConfirmations": 4,
@@ -1161,20 +1151,20 @@
       ],
       "newSignalCount": 3,
       "tier": 1,
-      "marketCapRank": 105,
+      "marketCapRank": 106,
       "isLargeCap": false,
       "whatChanged": [
-        "MA20이 MA60을 상향돌파 (2026-11-26, 1거래일 전)",
-        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +6.7%가 확인)",
-        "새 정보: 자사주 취득 2026년 11월 26일 ~ 2027년 02월 25일 (코스닥 시장을 통한 장내매수) (2거래일 전)"
+        "MA20이 MA60을 상향돌파 (2026-11-26, 2거래일 전)",
+        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +3.6%가 확인)",
+        "새 정보: 자사주 취득 2026년 11월 26일 ~ 2027년 02월 25일 (코스닥 시장을 통한 장내매수) (3거래일 전)"
       ],
-      "pricedInVerdict": "partially_priced_in",
+      "pricedInVerdict": "unclear",
       "gateFails": [],
       "risk": {
-        "decision": "WATCH",
-        "reason": "ATR14/종가 8.2% — 변동성 과다"
+        "decision": "PASS",
+        "reason": "특이 리스크 없음"
       },
-      "topEvidence": "MA20이 MA60을 상향돌파 (2026-11-26, 1거래일 전)",
+      "topEvidence": "MA20이 MA60을 상향돌파 (2026-11-26, 2거래일 전)",
       "scoreBreakdown": [
         "Novelty 14/25",
         "Catalyst 2.4/12",
@@ -1191,13 +1181,59 @@
       ]
     },
     {
+      "symbol": "018260",
+      "name": "삼성에스디에스",
+      "sector": "IT서비스",
+      "bucket": "DISCOVERY",
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 32.6,
+      "discoveryScore": 32.6,
+      "dataCoverage": 77,
+      "confidence": "Normal",
+      "independentConfirmations": 3,
+      "confirmationSources": [
+        "price",
+        "flow",
+        "event"
+      ],
+      "newSignalCount": 3,
+      "tier": 1,
+      "marketCapRank": 32,
+      "isLargeCap": false,
+      "whatChanged": [
+        "거래량 20일 평균 대비 3.3배로 급증 (2026-11-23, 5거래일 전)",
+        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +14.3%가 확인)",
+        "새 정보: 자사주 취득 2026년 11월 30일 ~ 2027년 02월 26일 (유가증권시장을 통한 장내 매수) (1거래일 전)"
+      ],
+      "pricedInVerdict": "not_yet_priced",
+      "gateFails": [],
+      "risk": {
+        "decision": "PASS",
+        "reason": "특이 리스크 없음"
+      },
+      "topEvidence": "거래량 20일 평균 대비 3.3배로 급증 (2026-11-23, 5거래일 전)",
+      "scoreBreakdown": [
+        "Novelty 7/25",
+        "Catalyst 2.4/12",
+        "Technical 0/15",
+        "Flow 10/15",
+        "Relative Strength 5.7/10"
+      ],
+      "signalTypes": [
+        "Discovery",
+        "Novelty",
+        "Flow",
+        "Catalyst"
+      ]
+    },
+    {
       "symbol": "042660",
       "name": "한화오션",
       "sector": "운송장비·부품",
       "bucket": "DISCOVERY",
       "strategy": "Flow Confirmed",
-      "score": 17.4,
-      "discoveryScore": 17.4,
+      "score": 24.8,
+      "discoveryScore": 24.8,
       "dataCoverage": 77,
       "confidence": "Normal",
       "independentConfirmations": 2,
@@ -1210,8 +1246,8 @@
       "marketCapRank": 35,
       "isLargeCap": false,
       "whatChanged": [
-        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +5.3%가 확인)",
-        "새 정보: 자사주 취득 2026년 11월 24일 ~ 2027년 02월 23일 (유가증권시장을 통한 장내 매수) (4거래일 전)"
+        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +14.0%가 확인)",
+        "새 정보: 자사주 취득 2026년 11월 24일 ~ 2027년 02월 23일 (유가증권시장을 통한 장내 매수) (5거래일 전)"
       ],
       "pricedInVerdict": "unclear",
       "gateFails": [],
@@ -1219,13 +1255,13 @@
         "decision": "PASS",
         "reason": "특이 리스크 없음"
       },
-      "topEvidence": "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +5.3%가 확인)",
+      "topEvidence": "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +14.0%가 확인)",
       "scoreBreakdown": [
         "Novelty 4/25",
         "Catalyst 2.4/12",
         "Technical 0/15",
         "Flow 7/15",
-        "Relative Strength 0/10"
+        "Relative Strength 5.7/10"
       ],
       "signalTypes": [
         "Discovery",
@@ -1234,13 +1270,13 @@
       ]
     },
     {
-      "symbol": "018260",
-      "name": "삼성에스디에스",
-      "sector": "IT서비스",
+      "symbol": "403870",
+      "name": "HPSP",
+      "sector": "기계·장비",
       "bucket": null,
-      "strategy": "Event Driven",
-      "score": 7,
-      "discoveryScore": 7,
+      "strategy": "Trend Confirmation",
+      "score": 22.6,
+      "discoveryScore": 16.6,
       "dataCoverage": 77,
       "confidence": "Normal",
       "independentConfirmations": 2,
@@ -1248,30 +1284,31 @@
         "price",
         "event"
       ],
-      "newSignalCount": 2,
+      "newSignalCount": 3,
       "tier": 1,
-      "marketCapRank": 28,
-      "isLargeCap": true,
+      "marketCapRank": 65,
+      "isLargeCap": false,
       "whatChanged": [
-        "거래량 20일 평균 대비 3.3배로 급증 (2026-11-23, 4거래일 전)",
-        "새 정보: 자사주 취득 2026년 11월 30일 ~ 2027년 02월 26일 (유가증권시장을 통한 장내 매수) (0거래일 전)"
+        "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
+        "거래량 20일 평균 대비 2.4배로 급증 (2026-11-24, 4거래일 전)",
+        "새 정보: 자사주 취득 2026년 11월 25일 ~ 2027년 02월 24일 (코스닥시장을 통한 장내 직접취득) (4거래일 전)"
       ],
-      "pricedInVerdict": "not_yet_priced",
+      "pricedInVerdict": "partially_priced_in",
       "gateFails": [],
       "risk": {
         "decision": "WATCH",
-        "reason": "ATR14/종가 8.2% — 변동성 과다"
+        "reason": "ATR14/종가 8.1% — 변동성 과다"
       },
-      "topEvidence": "거래량 20일 평균 대비 3.3배로 급증 (2026-11-23, 4거래일 전)",
+      "topEvidence": "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
       "scoreBreakdown": [
-        "Novelty 3/25",
+        "Novelty 9/25",
         "Catalyst 2.4/12",
-        "Technical 0/15",
+        "Technical 6/15",
         "Flow 0/15",
         "Relative Strength 0/10"
       ],
       "signalTypes": [
-        "Leader 후보",
+        "Discovery 후보",
         "Novelty",
         "Catalyst"
       ]
@@ -1280,10 +1317,10 @@
       "symbol": "097950",
       "name": "CJ제일제당",
       "sector": "소비재",
-      "bucket": "DISCOVERY",
+      "bucket": null,
       "strategy": "Confluence · New Change",
-      "score": 59.6,
-      "discoveryScore": 59.6,
+      "score": 57,
+      "discoveryScore": 57,
       "dataCoverage": 77,
       "confidence": "Normal",
       "independentConfirmations": 3,
@@ -1293,13 +1330,13 @@
       ],
       "newSignalCount": 4,
       "tier": 2,
-      "marketCapRank": 69,
+      "marketCapRank": 70,
       "isLargeCap": false,
       "whatChanged": [
-        "MA20이 MA60을 상향돌파 (2026-11-26, 1거래일 전)",
-        "종가가 MA20 위로 회복 (2026-11-24, 3거래일 전)",
-        "거래량 20일 평균 대비 2.2배로 급증 (2026-11-25, 2거래일 전)",
-        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +3.2%가 확인)"
+        "MA20이 MA60을 상향돌파 (2026-11-26, 2거래일 전)",
+        "종가가 MA20 위로 회복 (2026-11-24, 4거래일 전)",
+        "거래량 20일 평균 대비 2.2배로 급증 (2026-11-25, 3거래일 전)",
+        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +6.7%가 확인)"
       ],
       "pricedInVerdict": "unclear",
       "gateFails": [],
@@ -1307,16 +1344,16 @@
         "decision": "PASS",
         "reason": "특이 리스크 없음"
       },
-      "topEvidence": "MA20이 MA60을 상향돌파 (2026-11-26, 1거래일 전)",
+      "topEvidence": "MA20이 MA60을 상향돌파 (2026-11-26, 2거래일 전)",
       "scoreBreakdown": [
-        "Novelty 22.6/25",
+        "Novelty 20.6/25",
         "Catalyst 0/12",
         "Technical 12/15",
         "Flow 7/15",
         "Relative Strength 4.3/10"
       ],
       "signalTypes": [
-        "Discovery",
+        "Discovery 후보",
         "Novelty",
         "Technical",
         "Flow"
@@ -1328,8 +1365,53 @@
       "sector": "2차전지",
       "bucket": "MARKET_LEADER",
       "strategy": "Confluence · Flow Confirmed",
-      "score": 46.8,
-      "discoveryScore": 46.8,
+      "score": 50.6,
+      "discoveryScore": 50.6,
+      "dataCoverage": 77,
+      "confidence": "Normal",
+      "independentConfirmations": 4,
+      "confirmationSources": [
+        "price",
+        "flow"
+      ],
+      "newSignalCount": 2,
+      "tier": 2,
+      "marketCapRank": 30,
+      "isLargeCap": true,
+      "whatChanged": [
+        "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
+        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +19.0%가 확인)"
+      ],
+      "pricedInVerdict": "unclear",
+      "gateFails": [],
+      "risk": {
+        "decision": "WATCH",
+        "reason": "5거래일 +19.0% — 단기 과열/과매도"
+      },
+      "topEvidence": "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
+      "scoreBreakdown": [
+        "Novelty 10/25",
+        "Catalyst 0/12",
+        "Technical 9/15",
+        "Flow 10/15",
+        "Relative Strength 10/10"
+      ],
+      "signalTypes": [
+        "Market Leader",
+        "Novelty",
+        "Technical",
+        "Flow",
+        "Relative Strength"
+      ]
+    },
+    {
+      "symbol": "003350",
+      "name": "한국화장품제조",
+      "sector": "화학",
+      "bucket": null,
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 50.1,
+      "discoveryScore": 44.1,
       "dataCoverage": 77,
       "confidence": "Normal",
       "independentConfirmations": 3,
@@ -1337,30 +1419,31 @@
         "price",
         "flow"
       ],
-      "newSignalCount": 2,
+      "newSignalCount": 3,
       "tier": 2,
-      "marketCapRank": 29,
-      "isLargeCap": true,
+      "marketCapRank": 101,
+      "isLargeCap": false,
       "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
-        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +9.2%가 확인)"
+        "종가가 MA20 위로 회복 (2026-11-24, 4거래일 전)",
+        "거래량 20일 평균 대비 4.2배로 급증 (2026-11-25, 3거래일 전)",
+        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +18.4%가 확인)"
       ],
-      "pricedInVerdict": "unclear",
+      "pricedInVerdict": "partially_priced_in",
       "gateFails": [],
       "risk": {
-        "decision": "PASS",
-        "reason": "특이 리스크 없음"
+        "decision": "WATCH",
+        "reason": "5거래일 +18.4% — 단기 과열/과매도 · ATR14/종가 9.1% — 변동성 과다"
       },
-      "topEvidence": "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
+      "topEvidence": "종가가 MA20 위로 회복 (2026-11-24, 4거래일 전)",
       "scoreBreakdown": [
-        "Novelty 10/25",
+        "Novelty 10.6/25",
         "Catalyst 0/12",
         "Technical 6/15",
-        "Flow 10/15",
+        "Flow 12/15",
         "Relative Strength 10/10"
       ],
       "signalTypes": [
-        "Market Leader",
+        "Discovery 후보",
         "Novelty",
         "Flow",
         "Relative Strength"
@@ -1372,8 +1455,8 @@
       "sector": "일반서비스",
       "bucket": null,
       "strategy": "Confluence · Flow Confirmed",
-      "score": 51.9,
-      "discoveryScore": 45.9,
+      "score": 48.1,
+      "discoveryScore": 42.1,
       "dataCoverage": 77,
       "confidence": "Normal",
       "independentConfirmations": 3,
@@ -1383,159 +1466,25 @@
       ],
       "newSignalCount": 3,
       "tier": 2,
-      "marketCapRank": 77,
+      "marketCapRank": 78,
       "isLargeCap": false,
       "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
-        "거래량 20일 평균 대비 2.9배로 급증 (2026-11-27, 0거래일 전)",
-        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +25.8%, 거래량 2.9배가 확인)"
+        "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
+        "거래량 20일 평균 대비 2.9배로 급증 (2026-11-27, 1거래일 전)",
+        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +34.6%가 확인)"
       ],
       "pricedInVerdict": "partially_priced_in",
       "gateFails": [],
       "risk": {
         "decision": "WATCH",
-        "reason": "5거래일 +25.8% — 단기 과열/과매도 · ATR14/종가 8.4% — 변동성 과다"
+        "reason": "5거래일 +34.6% — 단기 과열/과매도 · ATR14/종가 8.2% — 변동성 과다"
       },
-      "topEvidence": "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
+      "topEvidence": "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
       "scoreBreakdown": [
         "Novelty 15/25",
         "Catalyst 0/12",
-        "Technical 6/15",
+        "Technical 3/15",
         "Flow 12/15",
-        "Relative Strength 7/10"
-      ],
-      "signalTypes": [
-        "Discovery 후보",
-        "Novelty",
-        "Flow",
-        "Relative Strength"
-      ]
-    },
-    {
-      "symbol": "032500",
-      "name": "케이엠더블유",
-      "sector": "전기·전자",
-      "bucket": null,
-      "strategy": "Confluence · Flow Confirmed",
-      "score": 55.8,
-      "discoveryScore": 41.8,
-      "dataCoverage": 77,
-      "confidence": "Normal",
-      "independentConfirmations": 4,
-      "confirmationSources": [
-        "price",
-        "flow"
-      ],
-      "newSignalCount": 2,
-      "tier": 2,
-      "marketCapRank": 86,
-      "isLargeCap": false,
-      "whatChanged": [
-        "거래량 20일 평균 대비 2.5배로 급증 (2026-11-26, 1거래일 전)",
-        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +34.0%, 거래량 5.7배가 확인)"
-      ],
-      "pricedInVerdict": "likely_priced_in",
-      "gateFails": [],
-      "risk": {
-        "decision": "WATCH",
-        "reason": "5거래일 +34.0% — 단기 과열/과매도"
-      },
-      "topEvidence": "거래량 20일 평균 대비 2.5배로 급증 (2026-11-26, 1거래일 전)",
-      "scoreBreakdown": [
-        "Novelty 9/25",
-        "Catalyst 0/12",
-        "Technical 12/15",
-        "Flow 12/15",
-        "Relative Strength 10/10"
-      ],
-      "signalTypes": [
-        "Discovery 후보",
-        "Novelty",
-        "Technical",
-        "Flow",
-        "Relative Strength"
-      ]
-    },
-    {
-      "symbol": "000100",
-      "name": "유한양행",
-      "sector": "제약",
-      "bucket": null,
-      "strategy": "Confluence · Trend Confirmation",
-      "score": 41.6,
-      "discoveryScore": 41.6,
-      "dataCoverage": 77,
-      "confidence": "Normal",
-      "independentConfirmations": 3,
-      "confirmationSources": [
-        "price",
-        "flow"
-      ],
-      "newSignalCount": 2,
-      "tier": 2,
-      "marketCapRank": 55,
-      "isLargeCap": false,
-      "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-25, 2거래일 전)",
-        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +3.0%가 확인)"
-      ],
-      "pricedInVerdict": "unclear",
-      "gateFails": [],
-      "risk": {
-        "decision": "PASS",
-        "reason": "특이 리스크 없음"
-      },
-      "topEvidence": "종가가 MA20 위로 회복 (2026-11-25, 2거래일 전)",
-      "scoreBreakdown": [
-        "Novelty 10/25",
-        "Catalyst 0/12",
-        "Technical 12/15",
-        "Flow 7/15",
-        "Relative Strength 3/10"
-      ],
-      "signalTypes": [
-        "Discovery 후보",
-        "Novelty",
-        "Technical",
-        "Flow"
-      ]
-    },
-    {
-      "symbol": "039200",
-      "name": "오스코텍",
-      "sector": "제약",
-      "bucket": null,
-      "strategy": "Confluence · New Change",
-      "score": 45.5,
-      "discoveryScore": 39.5,
-      "dataCoverage": 77,
-      "confidence": "Normal",
-      "independentConfirmations": 3,
-      "confirmationSources": [
-        "price",
-        "flow"
-      ],
-      "newSignalCount": 3,
-      "tier": 2,
-      "marketCapRank": 82,
-      "isLargeCap": false,
-      "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-25, 2거래일 전)",
-        "거래량 20일 평균 대비 2.6배로 급증 (2026-11-27, 0거래일 전)",
-        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +18.2%, 거래량 2.6배가 확인)"
-      ],
-      "pricedInVerdict": "partially_priced_in",
-      "gateFails": [],
-      "risk": {
-        "decision": "WATCH",
-        "reason": "5거래일 +18.2% — 단기 과열/과매도"
-      },
-      "topEvidence": "종가가 MA20 위로 회복 (2026-11-25, 2거래일 전)",
-      "scoreBreakdown": [
-        "Novelty 15/25",
-        "Catalyst 0/12",
-        "Technical 6/15",
-        "Flow 7/15",
         "Relative Strength 7/10"
       ],
       "signalTypes": [
@@ -1550,51 +1499,52 @@
       "name": "실리콘투",
       "sector": "유통",
       "bucket": null,
-      "strategy": "Confluence · New Change",
-      "score": 45.5,
-      "discoveryScore": 39.5,
+      "strategy": "Confluence · Trend Confirmation",
+      "score": 47.5,
+      "discoveryScore": 41.5,
       "dataCoverage": 77,
       "confidence": "Normal",
-      "independentConfirmations": 3,
+      "independentConfirmations": 4,
       "confirmationSources": [
         "price",
         "flow"
       ],
       "newSignalCount": 3,
       "tier": 2,
-      "marketCapRank": 76,
+      "marketCapRank": 79,
       "isLargeCap": false,
       "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-25, 2거래일 전)",
-        "거래량 20일 평균 대비 3.8배로 급증 (2026-11-25, 2거래일 전)",
-        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +31.0%가 확인)"
+        "종가가 MA20 위로 회복 (2026-11-25, 3거래일 전)",
+        "거래량 20일 평균 대비 3.8배로 급증 (2026-11-25, 3거래일 전)",
+        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +28.5%가 확인)"
       ],
       "pricedInVerdict": "partially_priced_in",
       "gateFails": [],
       "risk": {
         "decision": "WATCH",
-        "reason": "5거래일 +31.0% — 단기 과열/과매도"
+        "reason": "5거래일 +28.5% — 단기 과열/과매도"
       },
-      "topEvidence": "종가가 MA20 위로 회복 (2026-11-25, 2거래일 전)",
+      "topEvidence": "종가가 MA20 위로 회복 (2026-11-25, 3거래일 전)",
       "scoreBreakdown": [
-        "Novelty 15/25",
+        "Novelty 10.6/25",
         "Catalyst 0/12",
-        "Technical 3/15",
+        "Technical 9/15",
         "Flow 7/15",
         "Relative Strength 10/10"
       ],
       "signalTypes": [
         "Discovery 후보",
         "Novelty",
+        "Technical",
         "Flow",
         "Relative Strength"
       ]
     },
     {
-      "symbol": "000270",
-      "name": "기아",
-      "sector": "자동차",
-      "bucket": "INFLECTION",
+      "symbol": "267260",
+      "name": "HD현대일렉트릭",
+      "sector": "전기·전자",
+      "bucket": null,
       "strategy": "Confluence · Flow Confirmed",
       "score": 39,
       "discoveryScore": 39,
@@ -1607,37 +1557,126 @@
       ],
       "newSignalCount": 2,
       "tier": 2,
-      "marketCapRank": 12,
+      "marketCapRank": 28,
       "isLargeCap": true,
       "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
-        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +7.8%가 확인)"
+        "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
+        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +19.5%가 확인)"
       ],
-      "pricedInVerdict": "not_yet_priced",
+      "pricedInVerdict": "partially_priced_in",
       "gateFails": [],
       "risk": {
-        "decision": "PASS",
-        "reason": "특이 리스크 없음"
+        "decision": "WATCH",
+        "reason": "5거래일 +19.5% — 단기 과열/과매도"
       },
-      "topEvidence": "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
+      "topEvidence": "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
       "scoreBreakdown": [
         "Novelty 10/25",
         "Catalyst 0/12",
-        "Technical 3/15",
-        "Flow 10/15",
+        "Technical 6/15",
+        "Flow 7/15",
         "Relative Strength 7/10"
       ],
       "signalTypes": [
-        "Inflection",
+        "Leader 후보",
         "Novelty",
         "Flow",
         "Relative Strength"
       ]
     },
     {
-      "symbol": "035720",
-      "name": "카카오",
-      "sector": "인터넷",
+      "symbol": "000100",
+      "name": "유한양행",
+      "sector": "제약",
+      "bucket": null,
+      "strategy": "Confluence · Trend Confirmation",
+      "score": 38.4,
+      "discoveryScore": 38.4,
+      "dataCoverage": 77,
+      "confidence": "Normal",
+      "independentConfirmations": 3,
+      "confirmationSources": [
+        "price",
+        "flow"
+      ],
+      "newSignalCount": 2,
+      "tier": 2,
+      "marketCapRank": 56,
+      "isLargeCap": false,
+      "whatChanged": [
+        "종가가 MA20 위로 회복 (2026-11-25, 3거래일 전)",
+        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +8.4%가 확인)"
+      ],
+      "pricedInVerdict": "unclear",
+      "gateFails": [],
+      "risk": {
+        "decision": "PASS",
+        "reason": "특이 리스크 없음"
+      },
+      "topEvidence": "종가가 MA20 위로 회복 (2026-11-25, 3거래일 전)",
+      "scoreBreakdown": [
+        "Novelty 7.6/25",
+        "Catalyst 0/12",
+        "Technical 12/15",
+        "Flow 7/15",
+        "Relative Strength 3/10"
+      ],
+      "signalTypes": [
+        "Discovery 후보",
+        "Novelty",
+        "Technical",
+        "Flow"
+      ]
+    },
+    {
+      "symbol": "032500",
+      "name": "케이엠더블유",
+      "sector": "전기·전자",
+      "bucket": null,
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 51.9,
+      "discoveryScore": 37.9,
+      "dataCoverage": 77,
+      "confidence": "Normal",
+      "independentConfirmations": 4,
+      "confirmationSources": [
+        "price",
+        "flow"
+      ],
+      "newSignalCount": 2,
+      "tier": 2,
+      "marketCapRank": 86,
+      "isLargeCap": false,
+      "whatChanged": [
+        "거래량 20일 평균 대비 2.5배로 급증 (2026-11-26, 2거래일 전)",
+        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +37.8%가 확인)"
+      ],
+      "pricedInVerdict": "likely_priced_in",
+      "gateFails": [],
+      "risk": {
+        "decision": "WATCH",
+        "reason": "5거래일 +37.8% — 단기 과열/과매도"
+      },
+      "topEvidence": "거래량 20일 평균 대비 2.5배로 급증 (2026-11-26, 2거래일 전)",
+      "scoreBreakdown": [
+        "Novelty 9/25",
+        "Catalyst 0/12",
+        "Technical 9/15",
+        "Flow 12/15",
+        "Relative Strength 10/10"
+      ],
+      "signalTypes": [
+        "Discovery 후보",
+        "Novelty",
+        "Technical",
+        "Flow",
+        "Relative Strength"
+      ]
+    },
+    {
+      "symbol": "000270",
+      "name": "기아",
+      "sector": "자동차",
       "bucket": null,
       "strategy": "Confluence · Flow Confirmed",
       "score": 37.7,
@@ -1651,11 +1690,11 @@
       ],
       "newSignalCount": 2,
       "tier": 2,
-      "marketCapRank": 34,
-      "isLargeCap": false,
+      "marketCapRank": 12,
+      "isLargeCap": true,
       "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
-        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +1.0%가 확인)"
+        "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
+        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +12.6%가 확인)"
       ],
       "pricedInVerdict": "not_yet_priced",
       "gateFails": [],
@@ -1663,13 +1702,57 @@
         "decision": "PASS",
         "reason": "특이 리스크 없음"
       },
-      "topEvidence": "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
+      "topEvidence": "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
       "scoreBreakdown": [
         "Novelty 10/25",
         "Catalyst 0/12",
-        "Technical 6/15",
-        "Flow 7/15",
+        "Technical 3/15",
+        "Flow 10/15",
         "Relative Strength 6/10"
+      ],
+      "signalTypes": [
+        "Leader 후보",
+        "Novelty",
+        "Flow",
+        "Relative Strength"
+      ]
+    },
+    {
+      "symbol": "079550",
+      "name": "LIG디펜스앤에어로스페이스",
+      "sector": "금속",
+      "bucket": null,
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 43.6,
+      "discoveryScore": 37.6,
+      "dataCoverage": 77,
+      "confidence": "Normal",
+      "independentConfirmations": 3,
+      "confirmationSources": [
+        "price",
+        "flow"
+      ],
+      "newSignalCount": 2,
+      "tier": 2,
+      "marketCapRank": 48,
+      "isLargeCap": false,
+      "whatChanged": [
+        "종가가 MA20 위로 회복 (2026-11-25, 3거래일 전)",
+        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +28.2%가 확인)"
+      ],
+      "pricedInVerdict": "partially_priced_in",
+      "gateFails": [],
+      "risk": {
+        "decision": "WATCH",
+        "reason": "5거래일 +28.2% — 단기 과열/과매도"
+      },
+      "topEvidence": "종가가 MA20 위로 회복 (2026-11-25, 3거래일 전)",
+      "scoreBreakdown": [
+        "Novelty 7.6/25",
+        "Catalyst 0/12",
+        "Technical 6/15",
+        "Flow 10/15",
+        "Relative Strength 10/10"
       ],
       "signalTypes": [
         "Discovery 후보",
@@ -1698,16 +1781,16 @@
       "marketCapRank": 15,
       "isLargeCap": true,
       "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
-        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +9.3%가 확인)"
+        "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
+        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +17.9%가 확인)"
       ],
       "pricedInVerdict": "unclear",
       "gateFails": [],
       "risk": {
-        "decision": "PASS",
-        "reason": "특이 리스크 없음"
+        "decision": "WATCH",
+        "reason": "5거래일 +17.9% — 단기 과열/과매도"
       },
-      "topEvidence": "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
+      "topEvidence": "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
       "scoreBreakdown": [
         "Novelty 10/25",
         "Catalyst 0/12",
@@ -1722,13 +1805,13 @@
       ]
     },
     {
-      "symbol": "079550",
-      "name": "LIG디펜스앤에어로스페이스",
-      "sector": "금속",
+      "symbol": "051910",
+      "name": "LG화학",
+      "sector": "2차전지",
       "bucket": null,
       "strategy": "Confluence · Flow Confirmed",
-      "score": 42.9,
-      "discoveryScore": 36.9,
+      "score": 35.1,
+      "discoveryScore": 35.1,
       "dataCoverage": 77,
       "confidence": "Normal",
       "independentConfirmations": 3,
@@ -1738,245 +1821,23 @@
       ],
       "newSignalCount": 2,
       "tier": 2,
-      "marketCapRank": 47,
+      "marketCapRank": 31,
       "isLargeCap": false,
       "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-25, 2거래일 전)",
-        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +20.4%, 거래량 1.4배가 확인)"
+        "종가가 MA20 위로 회복 (2026-11-30, 0거래일 전)",
+        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +16.0%가 확인)"
       ],
-      "pricedInVerdict": "partially_priced_in",
+      "pricedInVerdict": "not_yet_priced",
       "gateFails": [],
       "risk": {
         "decision": "WATCH",
-        "reason": "5거래일 +20.4% — 단기 과열/과매도"
+        "reason": "5거래일 +16.0% — 단기 과열/과매도"
       },
-      "topEvidence": "종가가 MA20 위로 회복 (2026-11-25, 2거래일 전)",
+      "topEvidence": "종가가 MA20 위로 회복 (2026-11-30, 0거래일 전)",
       "scoreBreakdown": [
         "Novelty 10/25",
         "Catalyst 0/12",
         "Technical 3/15",
-        "Flow 10/15",
-        "Relative Strength 10/10"
-      ],
-      "signalTypes": [
-        "Discovery 후보",
-        "Novelty",
-        "Flow",
-        "Relative Strength"
-      ]
-    },
-    {
-      "symbol": "328130",
-      "name": "루닛",
-      "sector": "IT 서비스",
-      "bucket": null,
-      "strategy": "Flow Confirmed",
-      "score": 42.6,
-      "discoveryScore": 36.6,
-      "dataCoverage": 77,
-      "confidence": "Normal",
-      "independentConfirmations": 2,
-      "confirmationSources": [
-        "price",
-        "flow"
-      ],
-      "newSignalCount": 2,
-      "tier": 2,
-      "marketCapRank": 83,
-      "isLargeCap": false,
-      "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-13, 10거래일 전)",
-        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +9.7%가 확인)"
-      ],
-      "pricedInVerdict": "likely_priced_in",
-      "gateFails": [],
-      "risk": {
-        "decision": "WATCH",
-        "reason": "ATR14/종가 8.6% — 변동성 과다"
-      },
-      "topEvidence": "종가가 MA20 위로 회복 (2026-11-13, 10거래일 전)",
-      "scoreBreakdown": [
-        "Novelty 5.8/25",
-        "Catalyst 0/12",
-        "Technical 12/15",
-        "Flow 12/15",
-        "Relative Strength 3/10"
-      ],
-      "signalTypes": [
-        "Discovery 후보",
-        "Technical",
-        "Flow"
-      ]
-    },
-    {
-      "symbol": "100790",
-      "name": "미래에셋벤처투자",
-      "sector": "금융",
-      "bucket": null,
-      "strategy": "Confluence · Trend Confirmation",
-      "score": 50.1,
-      "discoveryScore": 36.1,
-      "dataCoverage": 77,
-      "confidence": "Normal",
-      "independentConfirmations": 4,
-      "confirmationSources": [
-        "price",
-        "flow"
-      ],
-      "newSignalCount": 3,
-      "tier": 2,
-      "marketCapRank": 87,
-      "isLargeCap": false,
-      "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-24, 3거래일 전)",
-        "거래량 20일 평균 대비 3.2배로 급증 (2026-11-25, 2거래일 전)",
-        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +47.9%, 거래량 3.5배가 확인)"
-      ],
-      "pricedInVerdict": "likely_priced_in",
-      "gateFails": [],
-      "risk": {
-        "decision": "WATCH",
-        "reason": "투자주의 지정 (2026-11-30) · 5거래일 +47.9% — 단기 과열/과매도 · ATR14/종가 9.5% — 변동성 과다"
-      },
-      "topEvidence": "종가가 MA20 위로 회복 (2026-11-24, 3거래일 전)",
-      "scoreBreakdown": [
-        "Novelty 12.6/25",
-        "Catalyst 0/12",
-        "Technical 9/15",
-        "Flow 7/15",
-        "Relative Strength 10/10"
-      ],
-      "signalTypes": [
-        "Discovery 후보",
-        "Novelty",
-        "Technical",
-        "Flow",
-        "Relative Strength"
-      ]
-    },
-    {
-      "symbol": "006110",
-      "name": "삼아알미늄",
-      "sector": "금속",
-      "bucket": null,
-      "strategy": "Flow Confirmed",
-      "score": 41.6,
-      "discoveryScore": 35.6,
-      "dataCoverage": 77,
-      "confidence": "Normal",
-      "independentConfirmations": 2,
-      "confirmationSources": [
-        "price",
-        "flow"
-      ],
-      "newSignalCount": 2,
-      "tier": 2,
-      "marketCapRank": 92,
-      "isLargeCap": false,
-      "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
-        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +28.3%, 거래량 1.6배가 확인)"
-      ],
-      "pricedInVerdict": "partially_priced_in",
-      "gateFails": [],
-      "risk": {
-        "decision": "WATCH",
-        "reason": "5거래일 +28.3% — 단기 과열/과매도 · ATR14/종가 9.2% — 변동성 과다"
-      },
-      "topEvidence": "종가가 MA20 위로 회복 (2026-11-27, 0거래일 전)",
-      "scoreBreakdown": [
-        "Novelty 10/25",
-        "Catalyst 0/12",
-        "Technical 6/15",
-        "Flow 12/15",
-        "Relative Strength 4/10"
-      ],
-      "signalTypes": [
-        "Discovery 후보",
-        "Novelty",
-        "Flow"
-      ]
-    },
-    {
-      "symbol": "032350",
-      "name": "롯데관광개발",
-      "sector": "일반서비스",
-      "bucket": null,
-      "strategy": "Confluence · New Change",
-      "score": 49.4,
-      "discoveryScore": 35.4,
-      "dataCoverage": 77,
-      "confidence": "Normal",
-      "independentConfirmations": 3,
-      "confirmationSources": [
-        "price",
-        "flow"
-      ],
-      "newSignalCount": 3,
-      "tier": 2,
-      "marketCapRank": 89,
-      "isLargeCap": false,
-      "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-25, 2거래일 전)",
-        "거래량 20일 평균 대비 2.5배로 급증 (2026-11-26, 1거래일 전)",
-        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +14.1%가 확인)"
-      ],
-      "pricedInVerdict": "partially_priced_in",
-      "gateFails": [],
-      "risk": {
-        "decision": "PASS",
-        "reason": "특이 리스크 없음"
-      },
-      "topEvidence": "종가가 MA20 위로 회복 (2026-11-25, 2거래일 전)",
-      "scoreBreakdown": [
-        "Novelty 15/25",
-        "Catalyst 0/12",
-        "Technical 6/15",
-        "Flow 7/15",
-        "Relative Strength 10/10"
-      ],
-      "signalTypes": [
-        "Discovery 후보",
-        "Novelty",
-        "Flow",
-        "Relative Strength"
-      ]
-    },
-    {
-      "symbol": "000250",
-      "name": "삼천당제약",
-      "sector": "제약",
-      "bucket": null,
-      "strategy": "Confluence · Flow Confirmed",
-      "score": 40.9,
-      "discoveryScore": 34.9,
-      "dataCoverage": 77,
-      "confidence": "Normal",
-      "independentConfirmations": 3,
-      "confirmationSources": [
-        "price",
-        "flow"
-      ],
-      "newSignalCount": 3,
-      "tier": 2,
-      "marketCapRank": 57,
-      "isLargeCap": false,
-      "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-26, 1거래일 전)",
-        "거래량 20일 평균 대비 13.6배로 급증 (2026-11-18, 7거래일 전)",
-        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +32.4%, 거래량 1.3배가 확인)"
-      ],
-      "pricedInVerdict": "partially_priced_in",
-      "gateFails": [],
-      "risk": {
-        "decision": "WATCH",
-        "reason": "5거래일 +32.4% — 단기 과열/과매도 · ATR14/종가 8.7% — 변동성 과다"
-      },
-      "topEvidence": "종가가 MA20 위로 회복 (2026-11-26, 1거래일 전)",
-      "scoreBreakdown": [
-        "Novelty 11.5/25",
-        "Catalyst 0/12",
-        "Technical 6/15",
         "Flow 7/15",
         "Relative Strength 7/10"
       ],
@@ -1988,13 +1849,102 @@
       ]
     },
     {
-      "symbol": "003350",
-      "name": "한국화장품제조",
-      "sector": "화학",
+      "symbol": "263860",
+      "name": "지니언스",
+      "sector": "IT 서비스",
       "bucket": null,
       "strategy": "Confluence · Flow Confirmed",
-      "score": 48.8,
-      "discoveryScore": 34.8,
+      "score": 53.2,
+      "discoveryScore": 34.2,
+      "dataCoverage": 77,
+      "confidence": "Normal",
+      "independentConfirmations": 4,
+      "confirmationSources": [
+        "price",
+        "flow"
+      ],
+      "newSignalCount": 2,
+      "tier": 2,
+      "marketCapRank": 95,
+      "isLargeCap": false,
+      "whatChanged": [
+        "거래량 20일 평균 대비 3.3배로 급증 (2026-11-25, 3거래일 전)",
+        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +33.9%가 확인)"
+      ],
+      "pricedInVerdict": "likely_priced_in",
+      "gateFails": [],
+      "risk": {
+        "decision": "WATCH",
+        "reason": "5거래일 +33.9% — 단기 과열/과매도 · ATR14/종가 12.0% — 변동성 과다"
+      },
+      "topEvidence": "거래량 20일 평균 대비 3.3배로 급증 (2026-11-25, 3거래일 전)",
+      "scoreBreakdown": [
+        "Novelty 7/25",
+        "Catalyst 0/12",
+        "Technical 12/15",
+        "Flow 12/15",
+        "Relative Strength 10/10"
+      ],
+      "signalTypes": [
+        "Discovery 후보",
+        "Novelty",
+        "Technical",
+        "Flow",
+        "Relative Strength"
+      ]
+    },
+    {
+      "symbol": "357780",
+      "name": "솔브레인",
+      "sector": "화학",
+      "bucket": "INFLECTION",
+      "strategy": "Flow Confirmed",
+      "score": 33.1,
+      "discoveryScore": 33.1,
+      "dataCoverage": 77,
+      "confidence": "Normal",
+      "independentConfirmations": 2,
+      "confirmationSources": [
+        "price",
+        "flow"
+      ],
+      "newSignalCount": 3,
+      "tier": 2,
+      "marketCapRank": 76,
+      "isLargeCap": false,
+      "whatChanged": [
+        "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
+        "거래량 20일 평균 대비 2.3배로 급증 (2026-11-17, 9거래일 전)",
+        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +15.7%가 확인)"
+      ],
+      "pricedInVerdict": "not_yet_priced",
+      "gateFails": [],
+      "risk": {
+        "decision": "WATCH",
+        "reason": "자사주 처분 (잠재 매도물량) · 5거래일 +15.7% — 단기 과열/과매도"
+      },
+      "topEvidence": "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
+      "scoreBreakdown": [
+        "Novelty 11.5/25",
+        "Catalyst 0/12",
+        "Technical 3/15",
+        "Flow 7/15",
+        "Relative Strength 4/10"
+      ],
+      "signalTypes": [
+        "Inflection",
+        "Novelty",
+        "Flow"
+      ]
+    },
+    {
+      "symbol": "247540",
+      "name": "에코프로비엠",
+      "sector": "2차전지",
+      "bucket": null,
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 39,
+      "discoveryScore": 33,
       "dataCoverage": 77,
       "confidence": "Normal",
       "independentConfirmations": 3,
@@ -2002,27 +1952,26 @@
         "price",
         "flow"
       ],
-      "newSignalCount": 3,
+      "newSignalCount": 2,
       "tier": 2,
-      "marketCapRank": 99,
+      "marketCapRank": 45,
       "isLargeCap": false,
       "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-11-24, 3거래일 전)",
-        "거래량 20일 평균 대비 4.2배로 급증 (2026-11-25, 2거래일 전)",
-        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +16.9%가 확인)"
+        "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
+        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +18.4%가 확인)"
       ],
       "pricedInVerdict": "partially_priced_in",
       "gateFails": [],
       "risk": {
         "decision": "WATCH",
-        "reason": "5거래일 +16.9% — 단기 과열/과매도 · ATR14/종가 8.8% — 변동성 과다"
+        "reason": "유상증자 공시 (희석 규모 미확인) · 5거래일 +18.4% — 단기 과열/과매도"
       },
-      "topEvidence": "종가가 MA20 위로 회복 (2026-11-24, 3거래일 전)",
+      "topEvidence": "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
       "scoreBreakdown": [
-        "Novelty 12.6/25",
+        "Novelty 10/25",
         "Catalyst 0/12",
         "Technical 3/15",
-        "Flow 12/15",
+        "Flow 7/15",
         "Relative Strength 10/10"
       ],
       "signalTypes": [
@@ -2030,6 +1979,49 @@
         "Novelty",
         "Flow",
         "Relative Strength"
+      ]
+    },
+    {
+      "symbol": "354320",
+      "name": "알멕",
+      "sector": "금속",
+      "bucket": null,
+      "strategy": "Flow Confirmed",
+      "score": 37.7,
+      "discoveryScore": 31.7,
+      "dataCoverage": 77,
+      "confidence": "Normal",
+      "independentConfirmations": 2,
+      "confirmationSources": [
+        "price",
+        "flow"
+      ],
+      "newSignalCount": 2,
+      "tier": 2,
+      "marketCapRank": 104,
+      "isLargeCap": false,
+      "whatChanged": [
+        "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
+        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +34.0%가 확인)"
+      ],
+      "pricedInVerdict": "partially_priced_in",
+      "gateFails": [],
+      "risk": {
+        "decision": "WATCH",
+        "reason": "5거래일 +34.0% — 단기 과열/과매도 · ATR14/종가 9.5% — 변동성 과다"
+      },
+      "topEvidence": "종가가 MA20 위로 회복 (2026-11-27, 1거래일 전)",
+      "scoreBreakdown": [
+        "Novelty 10/25",
+        "Catalyst 0/12",
+        "Technical 3/15",
+        "Flow 12/15",
+        "Relative Strength 4/10"
+      ],
+      "signalTypes": [
+        "Discovery 후보",
+        "Novelty",
+        "Flow"
       ]
     }
   ]
