@@ -1,33 +1,39 @@
 {
-  "updated_at": "2026-11-30T23:40:22.186Z",
+  "updated_at": "2026-12-01T14:41:39.193Z",
   "universe": "Dow 30 + Nasdaq 100 (대형주)",
   "universe_size": 122,
   "window_days": 50,
-  "count": 4,
+  "count": 5,
   "items": [
     {
-      "symbol": "TTWO",
-      "close": 237.61,
-      "day_change_pct": 3.21,
-      "pct_above_prior_window": 2.72
+      "symbol": "HON",
+      "close": 230.73,
+      "day_change_pct": 1.12,
+      "pct_above_prior_window": 0.76
     },
     {
       "symbol": "TSLA",
-      "close": 413.73,
-      "day_change_pct": 3.43,
-      "pct_above_prior_window": 1.54
-    },
-    {
-      "symbol": "DIS",
-      "close": 128.59,
-      "day_change_pct": 1.06,
-      "pct_above_prior_window": 1.06
+      "close": 416.62,
+      "day_change_pct": 0.7,
+      "pct_above_prior_window": 0.7
     },
     {
       "symbol": "ZS",
-      "close": 260.46,
-      "day_change_pct": 8.76,
-      "pct_above_prior_window": 0
+      "close": 262.28,
+      "day_change_pct": 0.7,
+      "pct_above_prior_window": 0.7
+    },
+    {
+      "symbol": "APP",
+      "close": 417.5,
+      "day_change_pct": 2.1,
+      "pct_above_prior_window": 0.55
+    },
+    {
+      "symbol": "DIS",
+      "close": 128.92,
+      "day_change_pct": 0.26,
+      "pct_above_prior_window": 0.26
     }
   ]
 }

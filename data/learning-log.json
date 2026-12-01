@@ -3304,7 +3304,7 @@
       "hasPriceData": true,
       "d1": 1.29,
       "d5": -11.61,
-      "d20": null
+      "d20": -1.29
     },
     {
       "engineVersion": "v0.2",
@@ -3323,7 +3323,7 @@
       "hasPriceData": true,
       "d1": 0.73,
       "d5": 18.79,
-      "d20": null
+      "d20": 19.76
     },
     {
       "engineVersion": "v0.2",
@@ -3342,7 +3342,7 @@
       "hasPriceData": true,
       "d1": 0.35,
       "d5": -0.7,
-      "d20": null
+      "d20": -4.7
     },
     {
       "engineVersion": "v0.2",
@@ -3361,7 +3361,7 @@
       "hasPriceData": true,
       "d1": 4.32,
       "d5": 2.24,
-      "d20": null
+      "d20": -2.56
     },
     {
       "engineVersion": "v0.2",
@@ -3380,7 +3380,7 @@
       "hasPriceData": true,
       "d1": 1.05,
       "d5": 7.87,
-      "d20": null
+      "d20": 16.54
     },
     {
       "engineVersion": "v0.2",
@@ -5222,7 +5222,7 @@
       "priceAtSelection": 1113000,
       "hasPriceData": true,
       "d1": -8.27,
-      "d5": null,
+      "d5": 15.54,
       "d20": null
     },
     {
@@ -5241,7 +5241,7 @@
       "priceAtSelection": 10900,
       "hasPriceData": true,
       "d1": 5.14,
-      "d5": null,
+      "d5": -10.64,
       "d20": null
     },
     {
@@ -5260,7 +5260,7 @@
       "priceAtSelection": 18890,
       "hasPriceData": true,
       "d1": 2.38,
-      "d5": null,
+      "d5": 4.61,
       "d20": null
     },
     {
@@ -5279,7 +5279,7 @@
       "priceAtSelection": 39900,
       "hasPriceData": true,
       "d1": -5.14,
-      "d5": null,
+      "d5": 6.02,
       "d20": null
     },
     {
@@ -5298,7 +5298,7 @@
       "priceAtSelection": 218000,
       "hasPriceData": true,
       "d1": -7.8,
-      "d5": null,
+      "d5": 15.6,
       "d20": null
     },
     {
@@ -5772,7 +5772,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 182100,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 2.42,
       "d5": null,
       "d20": null
     },
@@ -5791,7 +5791,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 46300,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 5.18,
       "d5": null,
       "d20": null
     },
@@ -5810,7 +5810,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 42350,
       "hasPriceData": true,
-      "d1": null,
+      "d1": -0.12,
       "d5": null,
       "d20": null
     },
@@ -5829,7 +5829,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 12250,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 0.73,
       "d5": null,
       "d20": null
     },
@@ -5848,43 +5848,24 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 74000,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 2.84,
       "d5": null,
       "d20": null
     },
     {
       "engineVersion": "v0.2",
       "date": "20261201",
-      "symbol": "003670",
-      "name": "포스코퓨처엠",
+      "symbol": "034730",
+      "name": "SK",
       "setup": "Market Leader",
       "bucket": "MARKET_LEADER",
       "strategy": "Confluence · Flow Confirmed",
-      "score": 50.6,
+      "score": 46.8,
       "noveltyScore": 10,
       "pricedInVerdict": "partially_priced_in",
       "dataCoverage": 77,
-      "marketRegime": "Risk-on",
-      "priceAtSelection": 182800,
-      "hasPriceData": true,
-      "d1": null,
-      "d5": null,
-      "d20": null
-    },
-    {
-      "engineVersion": "v0.2",
-      "date": "20261201",
-      "symbol": "042660",
-      "name": "한화오션",
-      "setup": "Discovery",
-      "bucket": "DISCOVERY",
-      "strategy": "Confluence · Flow Confirmed",
-      "score": 34.3,
-      "noveltyScore": 10,
-      "pricedInVerdict": "not_yet_priced",
-      "dataCoverage": 77,
-      "marketRegime": "Risk-on",
-      "priceAtSelection": 46400,
+      "marketRegime": "Neutral",
+      "priceAtSelection": 553000,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -5897,13 +5878,13 @@
       "name": "HPSP",
       "setup": "Discovery",
       "bucket": "DISCOVERY",
-      "strategy": "Trend Confirmation",
-      "score": 22.6,
-      "noveltyScore": 9,
+      "strategy": "Confluence · New Change",
+      "score": 40.8,
+      "noveltyScore": 13,
       "pricedInVerdict": "partially_priced_in",
       "dataCoverage": 77,
-      "marketRegime": "Risk-on",
-      "priceAtSelection": 42600,
+      "marketRegime": "Neutral",
+      "priceAtSelection": 42300,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -5914,15 +5895,15 @@
       "date": "20261201",
       "symbol": "389260",
       "name": "대명에너지",
-      "setup": "Event-Driven",
-      "bucket": "EVENT_DRIVEN",
-      "strategy": "Confluence · New Change",
-      "score": 46,
-      "noveltyScore": 14,
-      "pricedInVerdict": "unclear",
+      "setup": "Discovery",
+      "bucket": "DISCOVERY",
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 40.8,
+      "noveltyScore": 10,
+      "pricedInVerdict": "partially_priced_in",
       "dataCoverage": 77,
-      "marketRegime": "Risk-on",
-      "priceAtSelection": 12140,
+      "marketRegime": "Neutral",
+      "priceAtSelection": 12340,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -5931,17 +5912,36 @@
     {
       "engineVersion": "v0.2",
       "date": "20261201",
-      "symbol": "064400",
-      "name": "LG씨엔에스",
+      "symbol": "042660",
+      "name": "한화오션",
+      "setup": "Event-Driven",
+      "bucket": "EVENT_DRIVEN",
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 38.2,
+      "noveltyScore": 10,
+      "pricedInVerdict": "unclear",
+      "dataCoverage": 77,
+      "marketRegime": "Neutral",
+      "priceAtSelection": 48700,
+      "hasPriceData": true,
+      "d1": null,
+      "d5": null,
+      "d20": null
+    },
+    {
+      "engineVersion": "v0.2",
+      "date": "20261201",
+      "symbol": "007660",
+      "name": "이수페타시스",
       "setup": "Inflection",
       "bucket": "INFLECTION",
       "strategy": "Flow Confirmed",
-      "score": 39,
-      "noveltyScore": 10,
+      "score": 38.3,
+      "noveltyScore": 11.5,
       "pricedInVerdict": "not_yet_priced",
       "dataCoverage": 77,
-      "marketRegime": "Risk-on",
-      "priceAtSelection": 74700,
+      "marketRegime": "Neutral",
+      "priceAtSelection": 79700,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
