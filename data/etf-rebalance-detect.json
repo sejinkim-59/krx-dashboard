@@ -1,8 +1,148 @@
 {
-  "updated_at": "2026-12-01T14:48:51.022Z",
+  "updated_at": "2026-12-02T13:00:54.248Z",
   "note": "국내 섹터·테마 ETF 상위 25종목의 전일 스냅샷 대비 구성종목 변화 감지. 신규 편입·편출 종목과 비중 1.5%p 이상 변동 종목을 표시합니다. (첫 실행 시에는 비교 대상이 없어 결과가 비어있습니다)",
   "universe_size": 25,
   "has_baseline": true,
-  "changed_etf_count": 0,
-  "items": []
+  "changed_etf_count": 5,
+  "items": [
+    {
+      "code": "494310",
+      "name": "KODEX 반도체레버리지",
+      "trd_dt": "2026-12-01",
+      "prev_trd_dt": "2026-11-30",
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "name": "KODEX 반도체",
+          "prev_weight": 30.17,
+          "curr_weight": 27.76,
+          "delta": -2.41
+        },
+        {
+          "name": "원화현금",
+          "prev_weight": -24.84,
+          "curr_weight": -26.98,
+          "delta": -2.14
+        }
+      ]
+    },
+    {
+      "code": "0177R0",
+      "name": "TIGER 반도체TOP10커버드콜액티브",
+      "trd_dt": "2026-12-01",
+      "prev_trd_dt": "2026-11-30",
+      "added": [
+        {
+          "name": "코스피위클리 C 2612W1   800.0",
+          "weight": null
+        },
+        {
+          "name": "코스피위클리 C 2612W1   820.0",
+          "weight": null
+        }
+      ],
+      "removed": [
+        {
+          "name": "코스피위클리M C 2611W5   740.0",
+          "weight": null
+        },
+        {
+          "name": "코스피위클리M C 2611W5   730.0",
+          "weight": null
+        }
+      ],
+      "changed": []
+    },
+    {
+      "code": "0061Z0",
+      "name": "RISE 단기특수은행채액티브",
+      "trd_dt": "2026-12-01",
+      "prev_trd_dt": "2026-11-30",
+      "added": [],
+      "removed": [
+        {
+          "name": "부국증권 20261102-28-1(단)",
+          "weight": null
+        },
+        {
+          "name": "산업 여의도(지) 20260831-91-1",
+          "weight": null
+        },
+        {
+          "name": "아이비케이투자증권 20261127-3-42(단)",
+          "weight": null
+        },
+        {
+          "name": "아이엠증권 20261127-3-76(단)",
+          "weight": null
+        },
+        {
+          "name": "하나증권 20261127-3-20(단)",
+          "weight": null
+        },
+        {
+          "name": "하나카드 20260212-291-78",
+          "weight": null
+        }
+      ],
+      "changed": []
+    },
+    {
+      "code": "462330",
+      "name": "KODEX 2차전지산업레버리지",
+      "trd_dt": "2026-12-01",
+      "prev_trd_dt": "2026-11-30",
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "name": "원화현금",
+          "prev_weight": -31.4,
+          "curr_weight": -29.83,
+          "delta": 1.57
+        }
+      ]
+    },
+    {
+      "code": "488080",
+      "name": "TIGER 반도체TOP10레버리지",
+      "trd_dt": "2026-12-01",
+      "prev_trd_dt": "2026-11-30",
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "name": "삼성전자",
+          "prev_weight": 37.23,
+          "curr_weight": 33.38,
+          "delta": -3.85
+        },
+        {
+          "name": "TIGER 반도체TOP10",
+          "prev_weight": 41.2,
+          "curr_weight": 38.27,
+          "delta": -2.93
+        },
+        {
+          "name": "SK하이닉스",
+          "prev_weight": 37.06,
+          "curr_weight": 34.13,
+          "delta": -2.93
+        },
+        {
+          "name": "원화현금",
+          "prev_weight": -50.78,
+          "curr_weight": -48.75,
+          "delta": 2.03
+        },
+        {
+          "name": "SK스퀘어",
+          "prev_weight": 33.15,
+          "curr_weight": 31.58,
+          "delta": -1.57
+        }
+      ]
+    }
+  ]
 }

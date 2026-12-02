@@ -1,24 +1,109 @@
 {
-  "updated_at": "2026-12-01T14:41:44.887Z",
+  "updated_at": "2026-12-02T12:58:31.207Z",
   "note": "시가총액 20억달러 이상 기업 중 최근 실적 발표 상위 종목. 장전(pre-market) 발표는 D0이, 장후(after-hours) 발표는 D+1이 시장 반응의 핵심 구간입니다. 반응(%)은 D-1 종가 대비 누적 수익률입니다.",
   "min_market_cap": 2000000000,
-  "count": 7,
+  "count": 16,
   "items": [
     {
-      "symbol": "DE",
-      "name": "Deere & Company",
-      "report_date": "2026-11-25",
+      "symbol": "MRVL",
+      "name": "Marvell Technology, Inc.",
+      "report_date": "2026-12-01",
       "report_time": "미상",
-      "market_cap": 177672356000,
-      "eps": "$3.89",
-      "eps_forecast": "$4.07",
-      "surprise_pct": -4.42,
+      "market_cap": 127089115000,
+      "eps": "$0.85",
+      "eps_forecast": "$0.79",
+      "surprise_pct": 7.59,
       "reaction": {
         "D-1": 0,
-        "D0": 4.44,
-        "D+1": 6.6,
-        "D+2": 7.36,
-        "D+3": 6.38
+        "D0": 6.03,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "OKTA",
+      "name": "Okta, Inc.",
+      "report_date": "2026-12-01",
+      "report_time": "미상",
+      "market_cap": 37796286000,
+      "eps": "$0.70",
+      "eps_forecast": "$0.43",
+      "surprise_pct": 62.79,
+      "reaction": {
+        "D-1": 0,
+        "D0": -4.59,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "NTAP",
+      "name": "NetApp, Inc.",
+      "report_date": "2026-12-01",
+      "report_time": "미상",
+      "market_cap": 33234096100,
+      "eps": "$2.35",
+      "eps_forecast": "$2.14",
+      "surprise_pct": 9.81,
+      "reaction": {
+        "D-1": 0,
+        "D0": 6.23,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "CPRT",
+      "name": "Copart, Inc.",
+      "report_date": "2026-12-01",
+      "report_time": "미상",
+      "market_cap": 29597777900,
+      "eps": "$0.37",
+      "eps_forecast": "$0.40",
+      "surprise_pct": -7.5,
+      "reaction": {
+        "D-1": 0,
+        "D0": -5.38,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "MDB",
+      "name": "MongoDB, Inc.",
+      "report_date": "2026-12-01",
+      "report_time": "미상",
+      "market_cap": 26413619200,
+      "eps": "$0.51",
+      "eps_forecast": "$0.08",
+      "surprise_pct": 537.5,
+      "reaction": {
+        "D-1": 0,
+        "D0": 2.47,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "TCOM",
+      "name": "Trip.com Group Limited",
+      "report_date": "2026-12-01",
+      "report_time": "미상",
+      "market_cap": 25969043500,
+      "eps": "$1.17",
+      "eps_forecast": "$1.07",
+      "surprise_pct": 9.35,
+      "reaction": {
+        "D-1": 0,
+        "D0": 0.17,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
       }
     },
     {
@@ -26,84 +111,152 @@
       "name": "Rubrik, Inc.",
       "report_date": "2026-11-30",
       "report_time": "미상",
-      "market_cap": 23402598400,
+      "market_cap": 24198645800,
       "eps": "($0.21)",
       "eps_forecast": "($0.38)",
       "surprise_pct": 44.74,
       "reaction": {
         "D-1": 0,
         "D0": 3.4,
-        "D+1": -9.64,
+        "D+1": -10.67,
         "D+2": null,
         "D+3": null
       }
     },
     {
-      "symbol": "LI",
-      "name": "Li Auto Inc.",
-      "report_date": "2026-11-25",
+      "symbol": "CRDO",
+      "name": "Credo Technology Group Holding Ltd",
+      "report_date": "2026-12-01",
       "report_time": "미상",
-      "market_cap": 12127976400,
-      "eps": "($0.05)",
-      "eps_forecast": "($0.08)",
-      "surprise_pct": 37.5,
+      "market_cap": 22635049000,
+      "eps": "$0.86",
+      "eps_forecast": "$1.03",
+      "surprise_pct": -16.5,
       "reaction": {
         "D-1": 0,
-        "D0": 11.03,
-        "D+1": 16.07,
-        "D+2": 15.98,
-        "D+3": 11.64
+        "D0": -2.83,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
       }
     },
     {
-      "symbol": "BZ",
-      "name": "KANZHUN LIMITED",
-      "report_date": "2026-11-25",
+      "symbol": "KT",
+      "name": "KT Corporation",
+      "report_date": "2026-11-27",
       "report_time": "미상",
-      "market_cap": 6645583900,
-      "eps": "$0.27",
-      "eps_forecast": "($0.02)",
-      "surprise_pct": 1450,
+      "market_cap": 7883808800,
+      "eps": "$0.48",
+      "eps_forecast": "",
+      "surprise_pct": null,
       "reaction": {
         "D-1": 0,
-        "D0": 12.56,
-        "D+1": 19.62,
-        "D+2": 10.56,
-        "D+3": 10.75
+        "D0": -2.44,
+        "D+1": -3.95,
+        "D+2": -4.94,
+        "D+3": null
       }
     },
     {
-      "symbol": "BMA",
-      "name": "Macro Bank Inc.",
-      "report_date": "2026-11-25",
+      "symbol": "HQY",
+      "name": "HealthEquity, Inc.",
+      "report_date": "2026-12-01",
       "report_time": "미상",
-      "market_cap": 3436485380,
-      "eps": "$1.07",
-      "eps_forecast": "$1.44",
-      "surprise_pct": -25.69,
+      "market_cap": 7827348500,
+      "eps": "$1.10",
+      "eps_forecast": "$0.96",
+      "surprise_pct": 14.58,
       "reaction": {
         "D-1": 0,
-        "D0": 0.52,
-        "D+1": 4.57,
-        "D+2": 9.98,
-        "D+3": 10.16
+        "D0": -0.38,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
       }
     },
     {
-      "symbol": "GDS",
-      "name": "GDS Holdings Limited",
-      "report_date": "2026-11-25",
+      "symbol": "GTLB",
+      "name": "GitLab Inc.",
+      "report_date": "2026-12-01",
       "report_time": "미상",
-      "market_cap": 2713112830,
-      "eps": "$0",
-      "eps_forecast": "$1.31",
-      "surprise_pct": -100,
+      "market_cap": 7700252200,
+      "eps": "($0.10)",
+      "eps_forecast": "($0.09)",
+      "surprise_pct": -11.11,
       "reaction": {
         "D-1": 0,
-        "D0": 0.07,
-        "D+1": -2.18,
-        "D+2": -1.81,
-        "D+3": -5.69
+        "D0": 2.92,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "NIO",
+      "name": "NIO Inc.",
+      "report_date": "2026-12-01",
+      "report_time": "미상",
+      "market_cap": 7241377800,
+      "eps": "($0.01)",
+      "eps_forecast": "($0.03)",
+      "surprise_pct": 66.67,
+      "reaction": {
+        "D-1": 0,
+        "D0": -7.27,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "BOX",
+      "name": "Box, Inc.",
+      "report_date": "2026-12-01",
+      "report_time": "미상",
+      "market_cap": 6058786300,
+      "eps": "$0.09",
+      "eps_forecast": "$0.09",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": 3.42,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "NCNO",
+      "name": "nCino, Inc.",
+      "report_date": "2026-12-01",
+      "report_time": "미상",
+      "market_cap": 2246893820,
+      "eps": "$0.14",
+      "eps_forecast": "$0.16",
+      "surprise_pct": -12.5,
+      "reaction": {
+        "D-1": 0,
+        "D0": -4.99,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "ASAN",
+      "name": "Asana, Inc.",
+      "report_date": "2026-12-01",
+      "report_time": "미상",
+      "market_cap": 2175216130,
+      "eps": "($0.12)",
+      "eps_forecast": "($0.17)",
+      "surprise_pct": 29.41,
+      "reaction": {
+        "D-1": 0,
+        "D0": 1.37,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
       }
     },
     {
@@ -111,14 +264,14 @@
       "name": "Chagee Holdings Limited",
       "report_date": "2026-11-30",
       "report_time": "미상",
-      "market_cap": 2044982910,
+      "market_cap": 2088858370,
       "eps": "$0.38",
       "eps_forecast": "$0.33",
       "surprise_pct": 15.15,
       "reaction": {
         "D-1": 0,
         "D0": 2.15,
-        "D+1": 7.09,
+        "D+1": 9.61,
         "D+2": null,
         "D+3": null
       }
