@@ -1,23 +1,39 @@
 {
-  "updated_at": "2026-12-02T13:00:40.381Z",
+  "updated_at": "2026-12-03T15:47:27.818Z",
   "note": "최근 21일 영업(잠정)실적 공정공시 기준. 반응(%)은 공시일 이후 첫 거래일(D0) 기준 D-1 종가 대비 누적 수익률.",
   "range": {
-    "from": "20261111",
-    "to": "20261202"
+    "from": "20261113",
+    "to": "20261204"
   },
-  "count": 82,
+  "count": 23,
   "items": [
     {
       "corp_name": "파라다이스",
       "stock_code": "034230",
       "rcept_dt": "20261202",
-      "reaction": null
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800363",
+      "reaction": {
+        "D-1": 0,
+        "D0": -1.75,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null,
+        "D+4": null
+      }
     },
     {
       "corp_name": "GKL",
       "stock_code": "114090",
       "rcept_dt": "20261202",
-      "reaction": null
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202800313",
+      "reaction": {
+        "D-1": 0,
+        "D0": -2.6,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null,
+        "D+4": null
+      }
     },
     {
       "corp_name": "롯데관광개발",
@@ -27,7 +43,7 @@
       "reaction": {
         "D-1": 0,
         "D0": -18.91,
-        "D+1": null,
+        "D+1": -23.48,
         "D+2": null,
         "D+3": null,
         "D+4": null
@@ -41,7 +57,7 @@
       "reaction": {
         "D-1": 0,
         "D0": -1.71,
-        "D+1": null,
+        "D+1": -3.96,
         "D+2": null,
         "D+3": null,
         "D+4": null
@@ -55,7 +71,7 @@
       "reaction": {
         "D-1": 0,
         "D0": -0.71,
-        "D+1": null,
+        "D+1": -3.01,
         "D+2": null,
         "D+3": null,
         "D+4": null
@@ -69,7 +85,7 @@
       "reaction": {
         "D-1": 0,
         "D0": -0.3,
-        "D+1": null,
+        "D+1": -0.81,
         "D+2": null,
         "D+3": null,
         "D+4": null
@@ -277,650 +293,6 @@
         "D+3": -2.35,
         "D+4": -3.64
       }
-    },
-    {
-      "corp_name": "포스뱅크",
-      "stock_code": "105760",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112901066",
-      "reaction": null
-    },
-    {
-      "corp_name": "고스트스튜디오",
-      "stock_code": "950190",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900923",
-      "reaction": null
-    },
-    {
-      "corp_name": "미투온",
-      "stock_code": "201490",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900922",
-      "reaction": null
-    },
-    {
-      "corp_name": "클리오",
-      "stock_code": "237880",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900880",
-      "reaction": null
-    },
-    {
-      "corp_name": "펄어비스",
-      "stock_code": "263750",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900686",
-      "reaction": null
-    },
-    {
-      "corp_name": "DB",
-      "stock_code": "012030",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800722",
-      "reaction": {
-        "D-1": 0,
-        "D0": -7.95,
-        "D+1": -2.51,
-        "D+2": -4.6,
-        "D+3": -3.77,
-        "D+4": 2.93
-      }
-    },
-    {
-      "corp_name": "텔레칩스",
-      "stock_code": "054450",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900727",
-      "reaction": null
-    },
-    {
-      "corp_name": "한국전력공사",
-      "stock_code": "015760",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800706",
-      "reaction": {
-        "D-1": 0,
-        "D0": 0.66,
-        "D+1": -9.2,
-        "D+2": -11.99,
-        "D+3": -17.57,
-        "D+4": -17.57
-      }
-    },
-    {
-      "corp_name": "컴투스홀딩스",
-      "stock_code": "063080",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900711",
-      "reaction": null
-    },
-    {
-      "corp_name": "삼성증권",
-      "stock_code": "016360",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800651",
-      "reaction": {
-        "D-1": 0,
-        "D0": -0.97,
-        "D+1": 2.5,
-        "D+2": 1.39,
-        "D+3": -0.83,
-        "D+4": 2.64
-      }
-    },
-    {
-      "corp_name": "컴투스",
-      "stock_code": "078340",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900678",
-      "reaction": null
-    },
-    {
-      "corp_name": "LG",
-      "stock_code": "003550",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800626",
-      "reaction": {
-        "D-1": 0,
-        "D0": -1.88,
-        "D+1": -4.19,
-        "D+2": -2.54,
-        "D+3": -3.97,
-        "D+4": -0.11
-      }
-    },
-    {
-      "corp_name": "SK오션플랜트",
-      "stock_code": "100090",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800632",
-      "reaction": {
-        "D-1": 0,
-        "D0": -3.06,
-        "D+1": -3.16,
-        "D+2": -6.12,
-        "D+3": -5.06,
-        "D+4": -1.37
-      }
-    },
-    {
-      "corp_name": "GS글로벌",
-      "stock_code": "001250",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800594",
-      "reaction": {
-        "D-1": 0,
-        "D0": -2.85,
-        "D+1": -6.76,
-        "D+2": -8.72,
-        "D+3": -9.96,
-        "D+4": -9.25
-      }
-    },
-    {
-      "corp_name": "휴온스",
-      "stock_code": "243070",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900558",
-      "reaction": null
-    },
-    {
-      "corp_name": "클래시스",
-      "stock_code": "214150",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900535",
-      "reaction": null
-    },
-    {
-      "corp_name": "DB손해보험",
-      "stock_code": "005830",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800507",
-      "reaction": {
-        "D-1": 0,
-        "D0": -4.13,
-        "D+1": -3.48,
-        "D+2": 3.6,
-        "D+3": -1.59,
-        "D+4": -0.06
-      }
-    },
-    {
-      "corp_name": "레드캡투어",
-      "stock_code": "038390",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900471",
-      "reaction": null
-    },
-    {
-      "corp_name": "KT지니뮤직",
-      "stock_code": "043610",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900459",
-      "reaction": null
-    },
-    {
-      "corp_name": "한국가스공사",
-      "stock_code": "036460",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800429",
-      "reaction": {
-        "D-1": 0,
-        "D0": 4.5,
-        "D+1": 2.32,
-        "D+2": 4.09,
-        "D+3": 4.09,
-        "D+4": 4.77
-      }
-    },
-    {
-      "corp_name": "코오롱글로벌",
-      "stock_code": "003070",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800408",
-      "reaction": {
-        "D-1": 0,
-        "D0": 1.92,
-        "D+1": 1.2,
-        "D+2": 0.36,
-        "D+3": -1.44,
-        "D+4": -1.92
-      }
-    },
-    {
-      "corp_name": "솔루스첨단소재",
-      "stock_code": "336370",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800395",
-      "reaction": {
-        "D-1": 0,
-        "D0": -3.93,
-        "D+1": -4.66,
-        "D+2": -9.75,
-        "D+3": -11.64,
-        "D+4": -11.35
-      }
-    },
-    {
-      "corp_name": "바이오노트",
-      "stock_code": "377740",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800369",
-      "reaction": {
-        "D-1": 0,
-        "D0": 1.21,
-        "D+1": -0.77,
-        "D+2": -0.55,
-        "D+3": -1.43,
-        "D+4": -2.31
-      }
-    },
-    {
-      "corp_name": "삼성생명",
-      "stock_code": "032830",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800352",
-      "reaction": {
-        "D-1": 0,
-        "D0": 1.01,
-        "D+1": 1.82,
-        "D+2": 2.42,
-        "D+3": -2.22,
-        "D+4": 3.03
-      }
-    },
-    {
-      "corp_name": "에스피지",
-      "stock_code": "058610",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900261",
-      "reaction": null
-    },
-    {
-      "corp_name": "모비데이즈",
-      "stock_code": "363260",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900249",
-      "reaction": null
-    },
-    {
-      "corp_name": "달바글로벌",
-      "stock_code": "483650",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800251",
-      "reaction": {
-        "D-1": 0,
-        "D0": -13.97,
-        "D+1": -17.12,
-        "D+2": -14.59,
-        "D+3": -18.49,
-        "D+4": -20.21
-      }
-    },
-    {
-      "corp_name": "우진플라임",
-      "stock_code": "049800",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800231",
-      "reaction": {
-        "D-1": 0,
-        "D0": -5.46,
-        "D+1": -3.2,
-        "D+2": -1.38,
-        "D+3": -0.5,
-        "D+4": 1.16
-      }
-    },
-    {
-      "corp_name": "미래에셋증권",
-      "stock_code": "006800",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800178",
-      "reaction": {
-        "D-1": 0,
-        "D0": -2.04,
-        "D+1": -3.17,
-        "D+2": -7.48,
-        "D+3": -9.07,
-        "D+4": -7.71
-      }
-    },
-    {
-      "corp_name": "DB하이텍",
-      "stock_code": "000990",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800091",
-      "reaction": {
-        "D-1": 0,
-        "D0": -16.36,
-        "D+1": -17.07,
-        "D+2": -24.49,
-        "D+3": -26.32,
-        "D+4": -24.49
-      }
-    },
-    {
-      "corp_name": "더블유게임즈",
-      "stock_code": "192080",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800026",
-      "reaction": {
-        "D-1": 0,
-        "D0": -2.2,
-        "D+1": 1.69,
-        "D+2": 0.34,
-        "D+3": -3.04,
-        "D+4": -3.38
-      }
-    },
-    {
-      "corp_name": "NAVER",
-      "stock_code": "035420",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800027",
-      "reaction": {
-        "D-1": 0,
-        "D0": -6.43,
-        "D+1": -11.22,
-        "D+2": -11.01,
-        "D+3": -12.51,
-        "D+4": -12.35
-      }
-    },
-    {
-      "corp_name": "삼성화재해상보험",
-      "stock_code": "000810",
-      "rcept_dt": "20261112",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800008",
-      "reaction": {
-        "D-1": 0,
-        "D0": -7.24,
-        "D+1": -6.54,
-        "D+2": -4.24,
-        "D+3": -6.89,
-        "D+4": -4.24
-      }
-    },
-    {
-      "corp_name": "광동제약",
-      "stock_code": "009290",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111800697",
-      "reaction": {
-        "D-1": 0,
-        "D0": 1.52,
-        "D+1": -4.09,
-        "D+2": -5,
-        "D+3": -3.64,
-        "D+4": -7.27
-      }
-    },
-    {
-      "corp_name": "위메이드맥스",
-      "stock_code": "101730",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900593",
-      "reaction": null
-    },
-    {
-      "corp_name": "실리콘투",
-      "stock_code": "257720",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900551",
-      "reaction": null
-    },
-    {
-      "corp_name": "가비아",
-      "stock_code": "079940",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900511",
-      "reaction": null
-    },
-    {
-      "corp_name": "오리온",
-      "stock_code": "271560",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111800588",
-      "reaction": {
-        "D-1": 0,
-        "D0": -1.4,
-        "D+1": -1.4,
-        "D+2": -0.44,
-        "D+3": 0.61,
-        "D+4": -0.18
-      }
-    },
-    {
-      "corp_name": "KTis",
-      "stock_code": "058860",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111800568",
-      "reaction": {
-        "D-1": 0,
-        "D0": 0.4,
-        "D+1": 5.73,
-        "D+2": 2.77,
-        "D+3": 2.77,
-        "D+4": 2.96
-      }
-    },
-    {
-      "corp_name": "한화손해보험",
-      "stock_code": "000370",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111800554",
-      "reaction": {
-        "D-1": 0,
-        "D0": -1.32,
-        "D+1": -1.48,
-        "D+2": -1.48,
-        "D+3": 3.45,
-        "D+4": 0
-      }
-    },
-    {
-      "corp_name": "위메이드",
-      "stock_code": "112040",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900537",
-      "reaction": null
-    },
-    {
-      "corp_name": "JYP Ent.",
-      "stock_code": "035900",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900490",
-      "reaction": null
-    },
-    {
-      "corp_name": "케이티알파",
-      "stock_code": "036030",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900417",
-      "reaction": null
-    },
-    {
-      "corp_name": "위메이드플레이",
-      "stock_code": "123420",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900470",
-      "reaction": null
-    },
-    {
-      "corp_name": "메리츠금융지주",
-      "stock_code": "138040",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111800460",
-      "reaction": {
-        "D-1": 0,
-        "D0": 0.78,
-        "D+1": -12.37,
-        "D+2": -7.63,
-        "D+3": -5.53,
-        "D+4": -5.76
-      }
-    },
-    {
-      "corp_name": "KG케미칼",
-      "stock_code": "001390",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111800459",
-      "reaction": {
-        "D-1": 0,
-        "D0": -2.91,
-        "D+1": -10.82,
-        "D+2": -9.43,
-        "D+3": -11.51,
-        "D+4": -13.31
-      }
-    },
-    {
-      "corp_name": "영화금속",
-      "stock_code": "012280",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111800437",
-      "reaction": {
-        "D-1": 0,
-        "D0": 0.63,
-        "D+1": -2.28,
-        "D+2": -1.78,
-        "D+3": -2.28,
-        "D+4": -6.6
-      }
-    },
-    {
-      "corp_name": "코오롱인더",
-      "stock_code": "120110",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111800429",
-      "reaction": {
-        "D-1": 0,
-        "D0": 0.26,
-        "D+1": -9.48,
-        "D+2": -4.55,
-        "D+3": -5.97,
-        "D+4": -5.71
-      }
-    },
-    {
-      "corp_name": "코스맥스",
-      "stock_code": "192820",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111800375",
-      "reaction": {
-        "D-1": 0,
-        "D0": 9.58,
-        "D+1": 15.42,
-        "D+2": 16.88,
-        "D+3": 18.75,
-        "D+4": 21.88
-      }
-    },
-    {
-      "corp_name": "레이언스",
-      "stock_code": "228850",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900353",
-      "reaction": null
-    },
-    {
-      "corp_name": "KG에코솔루션",
-      "stock_code": "151860",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900354",
-      "reaction": null
-    },
-    {
-      "corp_name": "바텍",
-      "stock_code": "043150",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900346",
-      "reaction": null
-    },
-    {
-      "corp_name": "키다리스튜디오",
-      "stock_code": "020120",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111800317",
-      "reaction": {
-        "D-1": 0,
-        "D0": -3.03,
-        "D+1": -5.61,
-        "D+2": -8.18,
-        "D+3": -7.58,
-        "D+4": -4.85
-      }
-    },
-    {
-      "corp_name": "NC",
-      "stock_code": "036570",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111800311",
-      "reaction": {
-        "D-1": 0,
-        "D0": -2.11,
-        "D+1": -11.1,
-        "D+2": -16.16,
-        "D+3": -14.89,
-        "D+4": -16.72
-      }
-    },
-    {
-      "corp_name": "케이아이엔엑스",
-      "stock_code": "093320",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900306",
-      "reaction": null
-    },
-    {
-      "corp_name": "대한조선",
-      "stock_code": "439260",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111800253",
-      "reaction": {
-        "D-1": 0,
-        "D0": -2.24,
-        "D+1": 3.22,
-        "D+2": -0.7,
-        "D+3": -4.06,
-        "D+4": -5.45
-      }
-    },
-    {
-      "corp_name": "이마트",
-      "stock_code": "139480",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111800235",
-      "reaction": {
-        "D-1": 0,
-        "D0": -8.05,
-        "D+1": -11.44,
-        "D+2": -10.17,
-        "D+3": -10.31,
-        "D+4": -9.89
-      }
-    },
-    {
-      "corp_name": "롯데웰푸드",
-      "stock_code": "280360",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111800116",
-      "reaction": {
-        "D-1": 0,
-        "D0": -0.59,
-        "D+1": 8.33,
-        "D+2": 7.15,
-        "D+3": 15.74,
-        "D+4": 13.55
-      }
-    },
-    {
-      "corp_name": "네오위즈",
-      "stock_code": "095660",
-      "rcept_dt": "20261111",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900039",
-      "reaction": null
     }
   ]
 }
