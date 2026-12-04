@@ -1,72 +1,8 @@
 {
-  "updated_at": "2026-12-04T09:10:37.595Z",
+  "updated_at": "2026-12-04T18:00:14.905Z",
   "note": "국내 섹터·테마 ETF 상위 25종목의 전일 스냅샷 대비 구성종목 변화 감지. 신규 편입·편출 종목과 비중 1.5%p 이상 변동 종목을 표시합니다. (첫 실행 시에는 비교 대상이 없어 결과가 비어있습니다)",
   "universe_size": 25,
   "has_baseline": true,
-  "changed_etf_count": 2,
-  "items": [
-    {
-      "code": "0061Z0",
-      "name": "RISE 단기특수은행채액티브",
-      "trd_dt": "2026-12-03",
-      "prev_trd_dt": "2026-12-02",
-      "added": [
-        {
-          "name": "아이엠증권 20261202-1-5(단)",
-          "weight": null
-        },
-        {
-          "name": "하나증권 20261202-1-4(단)",
-          "weight": null
-        },
-        {
-          "name": "한국투자증권 20251209-364-38",
-          "weight": null
-        },
-        {
-          "name": "한국투자증권 20251209-364-41",
-          "weight": null
-        },
-        {
-          "name": "NH투자증권 20251208-364-25",
-          "weight": null
-        }
-      ],
-      "removed": [
-        {
-          "name": "산금24신이0200-1202-2",
-          "weight": null
-        },
-        {
-          "name": "아이비케이투자증권 20261201-1-1(단)",
-          "weight": null
-        },
-        {
-          "name": "아이엠증권 20261201-1-2(단)",
-          "weight": null
-        },
-        {
-          "name": "하나증권 20261201-1-3(단)",
-          "weight": null
-        }
-      ],
-      "changed": []
-    },
-    {
-      "code": "462330",
-      "name": "KODEX 2차전지산업레버리지",
-      "trd_dt": "2026-12-03",
-      "prev_trd_dt": "2026-12-02",
-      "added": [],
-      "removed": [],
-      "changed": [
-        {
-          "name": "KODEX 2차전지산업",
-          "prev_weight": 28.11,
-          "curr_weight": 30.17,
-          "delta": 2.06
-        }
-      ]
-    }
-  ]
+  "changed_etf_count": 0,
+  "items": []
 }
