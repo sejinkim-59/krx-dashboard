@@ -1,8 +1,181 @@
 {
-  "updated_at": "2026-12-04T18:00:14.905Z",
+  "updated_at": "2026-12-05T00:50:30.407Z",
   "note": "국내 섹터·테마 ETF 상위 25종목의 전일 스냅샷 대비 구성종목 변화 감지. 신규 편입·편출 종목과 비중 1.5%p 이상 변동 종목을 표시합니다. (첫 실행 시에는 비교 대상이 없어 결과가 비어있습니다)",
   "universe_size": 25,
   "has_baseline": true,
-  "changed_etf_count": 0,
-  "items": []
+  "changed_etf_count": 6,
+  "items": [
+    {
+      "code": "445290",
+      "name": "KODEX 로봇액티브",
+      "trd_dt": "2026-12-04",
+      "prev_trd_dt": "2026-12-03",
+      "added": [
+        {
+          "name": "엘리스",
+          "weight": 0.1
+        },
+        {
+          "name": "빅웨이브로보틱스",
+          "weight": 0.09
+        }
+      ],
+      "removed": [],
+      "changed": []
+    },
+    {
+      "code": "0061Z0",
+      "name": "RISE 단기특수은행채액티브",
+      "trd_dt": "2026-12-04",
+      "prev_trd_dt": "2026-12-03",
+      "added": [
+        {
+          "name": "삼성증권 20251211-364-64",
+          "weight": null
+        },
+        {
+          "name": "아이엠증권 20261203-1-8(단)",
+          "weight": null
+        },
+        {
+          "name": "우리카드 20260928-73-22(단)",
+          "weight": null
+        },
+        {
+          "name": "하나증권 20261203-1-7(단)",
+          "weight": null
+        }
+      ],
+      "removed": [
+        {
+          "name": "대신증권 20251204-364-4",
+          "weight": null
+        },
+        {
+          "name": "대신증권 20251204-364-5",
+          "weight": null
+        },
+        {
+          "name": "아이엠증권 20261202-1-5(단)",
+          "weight": null
+        },
+        {
+          "name": "하나증권 20261202-1-4(단)",
+          "weight": null
+        }
+      ],
+      "changed": []
+    },
+    {
+      "code": "494310",
+      "name": "KODEX 반도체레버리지",
+      "trd_dt": "2026-12-04",
+      "prev_trd_dt": "2026-12-03",
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "name": "KODEX 반도체",
+          "prev_weight": 29.26,
+          "curr_weight": 26.73,
+          "delta": -2.53
+        },
+        {
+          "name": "원화현금",
+          "prev_weight": -27.43,
+          "curr_weight": -29.37,
+          "delta": -1.94
+        },
+        {
+          "name": "삼성전자",
+          "prev_weight": 19.22,
+          "curr_weight": 17.49,
+          "delta": -1.73
+        }
+      ]
+    },
+    {
+      "code": "0177R0",
+      "name": "TIGER 반도체TOP10커버드콜액티브",
+      "trd_dt": "2026-12-04",
+      "prev_trd_dt": "2026-12-03",
+      "added": [
+        {
+          "name": "코스피200 C 202612   900.0",
+          "weight": null
+        },
+        {
+          "name": "코스피200 C 202612   910.0",
+          "weight": null
+        }
+      ],
+      "removed": [
+        {
+          "name": "코스피위클리 C 2612W1   800.0",
+          "weight": null
+        },
+        {
+          "name": "코스피위클리 C 2612W1   820.0",
+          "weight": null
+        }
+      ],
+      "changed": []
+    },
+    {
+      "code": "462330",
+      "name": "KODEX 2차전지산업레버리지",
+      "trd_dt": "2026-12-04",
+      "prev_trd_dt": "2026-12-03",
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "name": "KODEX 2차전지산업",
+          "prev_weight": 30.17,
+          "curr_weight": 26.73,
+          "delta": -3.44
+        },
+        {
+          "name": "LG에너지솔루션",
+          "prev_weight": 28.13,
+          "curr_weight": 25.9,
+          "delta": -2.23
+        }
+      ]
+    },
+    {
+      "code": "488080",
+      "name": "TIGER 반도체TOP10레버리지",
+      "trd_dt": "2026-12-04",
+      "prev_trd_dt": "2026-12-03",
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "name": "TIGER 반도체TOP10",
+          "prev_weight": 38.36,
+          "curr_weight": 33.83,
+          "delta": -4.53
+        },
+        {
+          "name": "SK스퀘어",
+          "prev_weight": 32.78,
+          "curr_weight": 30.04,
+          "delta": -2.74
+        },
+        {
+          "name": "SK하이닉스",
+          "prev_weight": 35.26,
+          "curr_weight": 32.65,
+          "delta": -2.61
+        },
+        {
+          "name": "삼성전자",
+          "prev_weight": 33.72,
+          "curr_weight": 31.11,
+          "delta": -2.61
+        }
+      ]
+    }
+  ]
 }
