@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T22:46:04.216Z",
+  "updated_at": "2026-12-07T04:12:03.088Z",
   "note": "시가총액 20억달러 이상 기업 중 최근 실적 발표 상위 종목. 장전(pre-market) 발표는 D0이, 장후(after-hours) 발표는 D+1이 시장 반응의 핵심 구간입니다. 반응(%)은 D-1 종가 대비 누적 수익률입니다.",
   "min_market_cap": 2000000000,
   "count": 30,
@@ -277,23 +277,6 @@
       }
     },
     {
-      "symbol": "RBRK",
-      "name": "Rubrik, Inc.",
-      "report_date": "2026-11-30",
-      "report_time": "미상",
-      "market_cap": 24837292000,
-      "eps": "($0.21)",
-      "eps_forecast": "($0.38)",
-      "surprise_pct": 44.74,
-      "reaction": {
-        "D-1": 0,
-        "D0": 3.4,
-        "D+1": -10.67,
-        "D+2": -9.64,
-        "D+3": 5.18
-      }
-    },
-    {
       "symbol": "IOT",
       "name": "Samsara Inc.",
       "report_date": "2026-12-03",
@@ -500,6 +483,23 @@
         "D+1": 24.42,
         "D+2": null,
         "D+3": null
+      }
+    },
+    {
+      "symbol": "GTLB",
+      "name": "GitLab Inc.",
+      "report_date": "2026-12-01",
+      "report_time": "미상",
+      "market_cap": 9004388400,
+      "eps": "($0.10)",
+      "eps_forecast": "($0.09)",
+      "surprise_pct": -11.11,
+      "reaction": {
+        "D-1": 0,
+        "D0": 2.92,
+        "D+1": 16.21,
+        "D+2": 17.14,
+        "D+3": 15.84
       }
     }
   ]
