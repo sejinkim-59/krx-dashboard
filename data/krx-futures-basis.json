@@ -1,207 +1,207 @@
 {
-  "updated_at": "2026-12-07T16:02:13.728Z",
-  "data_date": "20261204",
+  "updated_at": "2026-12-08T04:59:14.798Z",
+  "data_date": "20261207",
   "note": "베이시스 = 선물종가 - 현물가. 콘탱고(+) 상위 20 / 백워데이션(-) 상위 20.",
   "contango": [
     {
-      "symbol": "A3S71000",
-      "name": "성호전자   F 202701",
-      "product": "성호전자 선물",
-      "futures_price": 23000,
-      "spot_price": 20650,
-      "basis": 2350,
-      "basis_pct": 11.38,
-      "volume": 1
-    },
-    {
-      "symbol": "AM86C000",
-      "name": "TIGER 반도체TOP10  F 202612",
-      "product": "ETF TIGER 반도체TOP10 선물",
-      "futures_price": 29375,
-      "spot_price": 26640,
-      "basis": 2735,
-      "basis_pct": 10.267,
-      "volume": 1
-    },
-    {
-      "symbol": "A4C71000",
-      "name": "하나마이크 F 202701",
-      "product": "하나마이크론 선물",
-      "futures_price": 25900,
-      "spot_price": 23700,
-      "basis": 2200,
-      "basis_pct": 9.283,
-      "volume": 1
-    },
-    {
-      "symbol": "A3Z71000",
-      "name": "우리기술   F 202701",
-      "product": "우리기술 선물",
-      "futures_price": 9740,
-      "spot_price": 8920,
-      "basis": 820,
-      "basis_pct": 9.193,
-      "volume": 3
-    },
-    {
-      "symbol": "AGE71000",
-      "name": "티씨케이   F 202701",
-      "product": "티씨케이 선물",
-      "futures_price": 190600,
-      "spot_price": 174700,
-      "basis": 15900,
-      "basis_pct": 9.101,
+      "symbol": "AES72000",
+      "name": "삼성바이오 F 202702",
+      "product": "삼성바이오로직스 선물",
+      "futures_price": 1450000,
+      "spot_price": 1338000,
+      "basis": 112000,
+      "basis_pct": 8.371,
       "volume": 6
-    },
-    {
-      "symbol": "AGF71000",
-      "name": "피엔티     F 202701",
-      "product": "피엔티 선물",
-      "futures_price": 27000,
-      "spot_price": 24750,
-      "basis": 2250,
-      "basis_pct": 9.091,
-      "volume": 2
-    },
-    {
-      "symbol": "AG572000",
-      "name": "한진칼     F 202702",
-      "product": "한진칼 선물",
-      "futures_price": 243000,
-      "spot_price": 223500,
-      "basis": 19500,
-      "basis_pct": 8.725,
-      "volume": 2
-    },
-    {
-      "symbol": "A2A71000",
-      "name": "한국카본   F 202701",
-      "product": "한국카본 선물",
-      "futures_price": 13960,
-      "spot_price": 13010,
-      "basis": 950,
-      "basis_pct": 7.302,
-      "volume": 36
-    },
-    {
-      "symbol": "AFH71000",
-      "name": "HD현대     F 202701",
-      "product": "HD현대 선물",
-      "futures_price": 135900,
-      "spot_price": 128300,
-      "basis": 7600,
-      "basis_pct": 5.924,
-      "volume": 8
-    },
-    {
-      "symbol": "A0M71000",
-      "name": "세아베스틸 F 202701",
-      "product": "세아베스틸지주 선물",
-      "futures_price": 37450,
-      "spot_price": 35550,
-      "basis": 1900,
-      "basis_pct": 5.345,
-      "volume": 3
-    },
-    {
-      "symbol": "A4D71000",
-      "name": "현대무벡스 F 202701",
-      "product": "현대무벡스 선물",
-      "futures_price": 19210,
-      "spot_price": 18280,
-      "basis": 930,
-      "basis_pct": 5.088,
-      "volume": 5
-    },
-    {
-      "symbol": "AM66C000",
-      "name": "PLUS K방산     F 202612",
-      "product": "ETF PLUS K방산 선물",
-      "futures_price": 36885,
-      "spot_price": 35100,
-      "basis": 1785,
-      "basis_pct": 5.085,
-      "volume": 16
-    },
-    {
-      "symbol": "AGA71000",
-      "name": "에스티팜   F 202701",
-      "product": "에스티팜 선물",
-      "futures_price": 82000,
-      "spot_price": 78600,
-      "basis": 3400,
-      "basis_pct": 4.326,
-      "volume": 50
-    },
-    {
-      "symbol": "A0X71000",
-      "name": "풍산       F 202701",
-      "product": "풍산 선물",
-      "futures_price": 54100,
-      "spot_price": 51900,
-      "basis": 2200,
-      "basis_pct": 4.239,
-      "volume": 1
-    },
-    {
-      "symbol": "AFB71000",
-      "name": "SK아이이테 F 202701",
-      "product": "SK아이이테크놀로지 선물",
-      "futures_price": 11590,
-      "spot_price": 11130,
-      "basis": 460,
-      "basis_pct": 4.133,
-      "volume": 1
-    },
-    {
-      "symbol": "ABY71000",
-      "name": "LG이노텍   F 202701",
-      "product": "LG이노텍 선물",
-      "futures_price": 320500,
-      "spot_price": 310000,
-      "basis": 10500,
-      "basis_pct": 3.387,
-      "volume": 13
-    },
-    {
-      "symbol": "A2R71000",
-      "name": "현대오토에 F 202701",
-      "product": "현대오토에버 선물",
-      "futures_price": 389000,
-      "spot_price": 377000,
-      "basis": 12000,
-      "basis_pct": 3.183,
-      "volume": 2
-    },
-    {
-      "symbol": "AHN71000",
-      "name": "원익QnC    F 202701",
-      "product": "원익큐엔씨 선물",
-      "futures_price": 28250,
-      "spot_price": 27400,
-      "basis": 850,
-      "basis_pct": 3.102,
-      "volume": 72
     },
     {
       "symbol": "AGC71000",
       "name": "이오테크닉 F 202701",
       "product": "이오테크닉스 선물",
-      "futures_price": 316000,
-      "spot_price": 306500,
+      "futures_price": 305000,
+      "spot_price": 295500,
       "basis": 9500,
-      "basis_pct": 3.1,
-      "volume": 13
+      "basis_pct": 3.215,
+      "volume": 201
     },
     {
-      "symbol": "A3N71000",
-      "name": "HD건설기계 F 202701",
-      "product": "HD건설기계 선물",
-      "futures_price": 84500,
-      "spot_price": 82000,
-      "basis": 2500,
-      "basis_pct": 3.049,
-      "volume": 1
+      "symbol": "A3S71000",
+      "name": "성호전자   F 202701",
+      "product": "성호전자 선물",
+      "futures_price": 20700,
+      "spot_price": 20250,
+      "basis": 450,
+      "basis_pct": 2.222,
+      "volume": 188
+    },
+    {
+      "symbol": "AD371000",
+      "name": "KCC        F 202701",
+      "product": "KCC 선물",
+      "futures_price": 410000,
+      "spot_price": 404000,
+      "basis": 6000,
+      "basis_pct": 1.485,
+      "volume": 277
+    },
+    {
+      "symbol": "ADV6C000",
+      "name": "SFA        F 202612",
+      "product": "SFA 선물",
+      "futures_price": 27650,
+      "spot_price": 27250,
+      "basis": 400,
+      "basis_pct": 1.468,
+      "volume": 47
+    },
+    {
+      "symbol": "AF871000",
+      "name": "크래프톤   F 202701",
+      "product": "크래프톤 선물",
+      "futures_price": 198700,
+      "spot_price": 195900,
+      "basis": 2800,
+      "basis_pct": 1.429,
+      "volume": 1091
+    },
+    {
+      "symbol": "AM173000",
+      "name": "TIGER 헬스케어 F 202703",
+      "product": "ETF TIGER 헬스케어 선물",
+      "futures_price": 34470,
+      "spot_price": 34040,
+      "basis": 430,
+      "basis_pct": 1.263,
+      "volume": 2
+    },
+    {
+      "symbol": "A3Z6C000",
+      "name": "우리기술   F 202612",
+      "product": "우리기술 선물",
+      "futures_price": 8830,
+      "spot_price": 8720,
+      "basis": 110,
+      "basis_pct": 1.261,
+      "volume": 160
+    },
+    {
+      "symbol": "A1771000",
+      "name": "삼성증권   F 202701",
+      "product": "삼성증권 선물",
+      "futures_price": 80500,
+      "spot_price": 79500,
+      "basis": 1000,
+      "basis_pct": 1.258,
+      "volume": 1791
+    },
+    {
+      "symbol": "A2S71000",
+      "name": "HLB        F 202701",
+      "product": "HLB 선물",
+      "futures_price": 28900,
+      "spot_price": 28550,
+      "basis": 350,
+      "basis_pct": 1.226,
+      "volume": 388
+    },
+    {
+      "symbol": "AM873000",
+      "name": "TIGER 반도체TOP10  F 202703",
+      "product": "ETF TIGER 반도체TOP10 선물",
+      "futures_price": 26415,
+      "spot_price": 26115,
+      "basis": 300,
+      "basis_pct": 1.149,
+      "volume": 2
+    },
+    {
+      "symbol": "AG96C000",
+      "name": "리가켐바이 F 202612",
+      "product": "리가켐바이오 선물",
+      "futures_price": 64300,
+      "spot_price": 63600,
+      "basis": 700,
+      "basis_pct": 1.101,
+      "volume": 3127
+    },
+    {
+      "symbol": "AHV6C000",
+      "name": "하나머티리 F 202612",
+      "product": "하나머티리얼즈 선물",
+      "futures_price": 42300,
+      "spot_price": 41850,
+      "basis": 450,
+      "basis_pct": 1.075,
+      "volume": 143
+    },
+    {
+      "symbol": "ADK71000",
+      "name": "코스맥스   F 202701",
+      "product": "코스맥스 선물",
+      "futures_price": 334000,
+      "spot_price": 330500,
+      "basis": 3500,
+      "basis_pct": 1.059,
+      "volume": 266
+    },
+    {
+      "symbol": "AGZ71000",
+      "name": "에코프로머 F 202701",
+      "product": "에코프로머티 선물",
+      "futures_price": 28700,
+      "spot_price": 28400,
+      "basis": 300,
+      "basis_pct": 1.056,
+      "volume": 711
+    },
+    {
+      "symbol": "AG36C000",
+      "name": "한전기술   F 202612",
+      "product": "한전기술 선물",
+      "futures_price": 76800,
+      "spot_price": 76000,
+      "basis": 800,
+      "basis_pct": 1.053,
+      "volume": 2821
+    },
+    {
+      "symbol": "AG771000",
+      "name": "고영       F 202701",
+      "product": "고영 선물",
+      "futures_price": 24500,
+      "spot_price": 24250,
+      "basis": 250,
+      "basis_pct": 1.031,
+      "volume": 1255
+    },
+    {
+      "symbol": "A4671000",
+      "name": "KB금융     F 202701",
+      "product": "KB금융 선물",
+      "futures_price": 150800,
+      "spot_price": 149300,
+      "basis": 1500,
+      "basis_pct": 1.005,
+      "volume": 2669
+    },
+    {
+      "symbol": "A4D71000",
+      "name": "현대무벡스 F 202701",
+      "product": "현대무벡스 선물",
+      "futures_price": 18650,
+      "spot_price": 18480,
+      "basis": 170,
+      "basis_pct": 0.92,
+      "volume": 197
+    },
+    {
+      "symbol": "AHL6C000",
+      "name": "넥스틴     F 202612",
+      "product": "넥스틴 선물",
+      "futures_price": 23250,
+      "spot_price": 23050,
+      "basis": 200,
+      "basis_pct": 0.868,
+      "volume": 64
     }
   ],
   "backwardation": [
@@ -209,201 +209,201 @@
       "symbol": "A3D71000",
       "name": "엔켐       F 202701",
       "product": "엔켐 선물",
-      "futures_price": 5730,
-      "spot_price": 8230,
-      "basis": -2500,
-      "basis_pct": -30.377,
-      "volume": 24
+      "futures_price": 5650,
+      "spot_price": 8140,
+      "basis": -2490,
+      "basis_pct": -30.59,
+      "volume": 3682
     },
     {
       "symbol": "A3D6C000",
       "name": "엔켐       F 202612",
       "product": "엔켐 선물",
-      "futures_price": 6270,
-      "spot_price": 8230,
-      "basis": -1960,
-      "basis_pct": -23.815,
-      "volume": 10410
-    },
-    {
-      "symbol": "A3P71000",
-      "name": "달바글로벌 F 202701",
-      "product": "달바글로벌 선물",
-      "futures_price": 125800,
-      "spot_price": 135900,
-      "basis": -10100,
-      "basis_pct": -7.432,
-      "volume": 1
-    },
-    {
-      "symbol": "A3E71000",
-      "name": "젬백스     F 202701",
-      "product": "젬백스 선물",
-      "futures_price": 10500,
-      "spot_price": 11200,
-      "basis": -700,
-      "basis_pct": -6.25,
-      "volume": 15
-    },
-    {
-      "symbol": "A0H71000",
-      "name": "롯데웰푸드 F 202701",
-      "product": "롯데웰푸드 선물",
-      "futures_price": 126100,
-      "spot_price": 133500,
-      "basis": -7400,
-      "basis_pct": -5.543,
-      "volume": 4
-    },
-    {
-      "symbol": "AG573000",
-      "name": "한진칼     F 202703",
-      "product": "한진칼 선물",
-      "futures_price": 212000,
-      "spot_price": 223500,
-      "basis": -11500,
-      "basis_pct": -5.145,
-      "volume": 18
-    },
-    {
-      "symbol": "A3271000",
-      "name": "현대제철   F 202701",
-      "product": "현대제철 선물",
-      "futures_price": 25500,
-      "spot_price": 26850,
-      "basis": -1350,
-      "basis_pct": -5.028,
-      "volume": 1
-    },
-    {
-      "symbol": "A2C6C000",
-      "name": "동화기업   F 202612",
-      "product": "동화기업 선물",
-      "futures_price": 4610,
-      "spot_price": 4850,
-      "basis": -240,
-      "basis_pct": -4.948,
-      "volume": 5693
-    },
-    {
-      "symbol": "AEY71000",
-      "name": "에코프로비 F 202701",
-      "product": "에코프로비엠 선물",
-      "futures_price": 84800,
-      "spot_price": 89100,
-      "basis": -4300,
-      "basis_pct": -4.826,
-      "volume": 813
-    },
-    {
-      "symbol": "AEF71000",
-      "name": "JYP Ent    F 202701",
-      "product": "JYP Ent 선물",
-      "futures_price": 45550,
-      "spot_price": 47700,
-      "basis": -2150,
-      "basis_pct": -4.507,
-      "volume": 1
+      "futures_price": 6230,
+      "spot_price": 8140,
+      "basis": -1910,
+      "basis_pct": -23.464,
+      "volume": 5640
     },
     {
       "symbol": "AHE71000",
       "name": "키움증권   F 202701",
       "product": "키움증권 선물",
-      "futures_price": 212500,
-      "spot_price": 222500,
-      "basis": -10000,
-      "basis_pct": -4.494,
-      "volume": 34
+      "futures_price": 210000,
+      "spot_price": 224000,
+      "basis": -14000,
+      "basis_pct": -6.25,
+      "volume": 539
+    },
+    {
+      "symbol": "AD771000",
+      "name": "한전KPS    F 202701",
+      "product": "한전KPS 선물",
+      "futures_price": 33400,
+      "spot_price": 35550,
+      "basis": -2150,
+      "basis_pct": -6.048,
+      "volume": 1476
+    },
+    {
+      "symbol": "AC771000",
+      "name": "제일기획   F 202701",
+      "product": "제일기획 선물",
+      "futures_price": 18320,
+      "spot_price": 19440,
+      "basis": -1120,
+      "basis_pct": -5.761,
+      "volume": 1770
+    },
+    {
+      "symbol": "ABA71000",
+      "name": "롯데쇼핑   F 202701",
+      "product": "롯데쇼핑 선물",
+      "futures_price": 77600,
+      "spot_price": 81700,
+      "basis": -4100,
+      "basis_pct": -5.018,
+      "volume": 144
+    },
+    {
+      "symbol": "AC871000",
+      "name": "삼성물산   F 202701",
+      "product": "삼성물산 선물",
+      "futures_price": 282000,
+      "spot_price": 296000,
+      "basis": -14000,
+      "basis_pct": -4.73,
+      "volume": 1685
     },
     {
       "symbol": "AG171000",
       "name": "CJ대한통운 F 202701",
       "product": "CJ대한통운 선물",
-      "futures_price": 68700,
-      "spot_price": 71500,
-      "basis": -2800,
-      "basis_pct": -3.916,
-      "volume": 8
+      "futures_price": 70700,
+      "spot_price": 74200,
+      "basis": -3500,
+      "basis_pct": -4.717,
+      "volume": 325
+    },
+    {
+      "symbol": "AD871000",
+      "name": "현대백화점 F 202701",
+      "product": "현대백화점 선물",
+      "futures_price": 80000,
+      "spot_price": 83900,
+      "basis": -3900,
+      "basis_pct": -4.648,
+      "volume": 340
+    },
+    {
+      "symbol": "A2C71000",
+      "name": "동화기업   F 202701",
+      "product": "동화기업 선물",
+      "futures_price": 4640,
+      "spot_price": 4865,
+      "basis": -225,
+      "basis_pct": -4.625,
+      "volume": 290
     },
     {
       "symbol": "A2H71000",
       "name": "한컴       F 202701",
       "product": "한컴 선물",
-      "futures_price": 17010,
-      "spot_price": 17660,
-      "basis": -650,
-      "basis_pct": -3.681,
-      "volume": 163
+      "futures_price": 16950,
+      "spot_price": 17700,
+      "basis": -750,
+      "basis_pct": -4.237,
+      "volume": 2018
     },
     {
-      "symbol": "AGH6C000",
-      "name": "HD현대일렉 F 202612",
-      "product": "에이치디현대일렉트릭 선물",
-      "futures_price": 510000,
-      "spot_price": 528000,
-      "basis": -18000,
-      "basis_pct": -3.409,
-      "volume": 28276
-    },
-    {
-      "symbol": "A2N6C000",
-      "name": "아세아     F 202612",
+      "symbol": "A2N71000",
+      "name": "아세아     F 202701",
       "product": "아세아 선물",
-      "futures_price": 179400,
-      "spot_price": 184700,
-      "basis": -5300,
-      "basis_pct": -2.87,
-      "volume": 843
+      "futures_price": 181800,
+      "spot_price": 189400,
+      "basis": -7600,
+      "basis_pct": -4.013,
+      "volume": 133
     },
     {
-      "symbol": "A3E6C000",
-      "name": "젬백스     F 202612",
-      "product": "젬백스 선물",
-      "futures_price": 10890,
-      "spot_price": 11200,
-      "basis": -310,
-      "basis_pct": -2.768,
-      "volume": 3087
+      "symbol": "A3Y71000",
+      "name": "올릭스     F 202701",
+      "product": "올릭스 선물",
+      "futures_price": 100700,
+      "spot_price": 104900,
+      "basis": -4200,
+      "basis_pct": -4.004,
+      "volume": 567
     },
     {
-      "symbol": "ABD71000",
-      "name": "삼성생명   F 202701",
-      "product": "삼성생명 선물",
-      "futures_price": 263500,
-      "spot_price": 271000,
-      "basis": -7500,
-      "basis_pct": -2.768,
-      "volume": 3
+      "symbol": "AEF71000",
+      "name": "JYP Ent    F 202701",
+      "product": "JYP Ent 선물",
+      "futures_price": 46400,
+      "spot_price": 48200,
+      "basis": -1800,
+      "basis_pct": -3.734,
+      "volume": 724
     },
     {
-      "symbol": "A2H6C000",
-      "name": "한컴       F 202612",
-      "product": "한컴 선물",
-      "futures_price": 17210,
-      "spot_price": 17660,
-      "basis": -450,
-      "basis_pct": -2.548,
-      "volume": 16775
+      "symbol": "A0S71000",
+      "name": "율촌화학   F 202701",
+      "product": "율촌화학 선물",
+      "futures_price": 8520,
+      "spot_price": 8840,
+      "basis": -320,
+      "basis_pct": -3.62,
+      "volume": 374
     },
     {
-      "symbol": "A1171000",
-      "name": "삼성전자   F 202701",
-      "product": "삼성전자 선물",
-      "futures_price": 184100,
-      "spot_price": 188800,
-      "basis": -4700,
-      "basis_pct": -2.489,
-      "volume": 278114
+      "symbol": "A1C71000",
+      "name": "SOOP       F 202701",
+      "product": "SOOP 선물",
+      "futures_price": 32550,
+      "spot_price": 33750,
+      "basis": -1200,
+      "basis_pct": -3.556,
+      "volume": 909
     },
     {
-      "symbol": "AHC6C000",
-      "name": "코스모화학 F 202612",
-      "product": "코스모화학 선물",
-      "futures_price": 7900,
-      "spot_price": 8100,
-      "basis": -200,
-      "basis_pct": -2.469,
-      "volume": 8709
+      "symbol": "AG971000",
+      "name": "리가켐바이 F 202701",
+      "product": "리가켐바이오 선물",
+      "futures_price": 61400,
+      "spot_price": 63600,
+      "basis": -2200,
+      "basis_pct": -3.459,
+      "volume": 1253
+    },
+    {
+      "symbol": "AHH71000",
+      "name": "효성티앤씨 F 202701",
+      "product": "효성티앤씨 선물",
+      "futures_price": 263000,
+      "spot_price": 272000,
+      "basis": -9000,
+      "basis_pct": -3.309,
+      "volume": 96
+    },
+    {
+      "symbol": "ABK71000",
+      "name": "하이트진로 F 202701",
+      "product": "하이트진로 선물",
+      "futures_price": 16380,
+      "spot_price": 16940,
+      "basis": -560,
+      "basis_pct": -3.306,
+      "volume": 1219
+    },
+    {
+      "symbol": "A4A71000",
+      "name": "태성       F 202701",
+      "product": "태성 선물",
+      "futures_price": 45850,
+      "spot_price": 47300,
+      "basis": -1450,
+      "basis_pct": -3.066,
+      "volume": 1763
     }
   ]
 }

@@ -3969,7 +3969,7 @@
       "hasPriceData": true,
       "d1": 2.7,
       "d5": -10.53,
-      "d20": null
+      "d20": -15.55
     },
     {
       "engineVersion": "v0.2",
@@ -3988,7 +3988,7 @@
       "hasPriceData": true,
       "d1": 0.38,
       "d5": -0.95,
-      "d20": null
+      "d20": 0.76
     },
     {
       "engineVersion": "v0.2",
@@ -4007,7 +4007,7 @@
       "hasPriceData": true,
       "d1": 3.89,
       "d5": -5.62,
-      "d20": null
+      "d20": -8.9
     },
     {
       "engineVersion": "v0.2",
@@ -4026,7 +4026,7 @@
       "hasPriceData": true,
       "d1": 2.67,
       "d5": 0.94,
-      "d20": null
+      "d20": -2.04
     },
     {
       "engineVersion": "v0.2",
@@ -4045,7 +4045,7 @@
       "hasPriceData": true,
       "d1": 1.87,
       "d5": 1.44,
-      "d20": null
+      "d20": -1.94
     },
     {
       "engineVersion": "v0.2",
@@ -5868,7 +5868,7 @@
       "priceAtSelection": 553000,
       "hasPriceData": true,
       "d1": -1.81,
-      "d5": null,
+      "d5": 6.15,
       "d20": null
     },
     {
@@ -5887,7 +5887,7 @@
       "priceAtSelection": 42300,
       "hasPriceData": true,
       "d1": 1.54,
-      "d5": null,
+      "d5": -2.48,
       "d20": null
     },
     {
@@ -5906,7 +5906,7 @@
       "priceAtSelection": 12340,
       "hasPriceData": true,
       "d1": 0.57,
-      "d5": null,
+      "d5": -1.22,
       "d20": null
     },
     {
@@ -5925,7 +5925,7 @@
       "priceAtSelection": 48700,
       "hasPriceData": true,
       "d1": -0.31,
-      "d5": null,
+      "d5": 3.49,
       "d20": null
     },
     {
@@ -5944,7 +5944,7 @@
       "priceAtSelection": 79700,
       "hasPriceData": true,
       "d1": -2.51,
-      "d5": null,
+      "d5": 0.5,
       "d20": null
     },
     {
@@ -6342,7 +6342,7 @@
       "marketRegime": "Risk-off",
       "priceAtSelection": 264500,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 4.54,
       "d5": null,
       "d20": null
     },
@@ -6361,7 +6361,7 @@
       "marketRegime": "Risk-off",
       "priceAtSelection": 49250,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 2.34,
       "d5": null,
       "d20": null
     },
@@ -6380,7 +6380,7 @@
       "marketRegime": "Risk-off",
       "priceAtSelection": 40825,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 1.04,
       "d5": null,
       "d20": null
     },
@@ -6399,7 +6399,7 @@
       "marketRegime": "Risk-off",
       "priceAtSelection": 6420,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 55.45,
       "d5": null,
       "d20": null
     },
@@ -6418,7 +6418,7 @@
       "marketRegime": "Risk-off",
       "priceAtSelection": 81600,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 4.29,
       "d5": null,
       "d20": null
     },
@@ -6430,31 +6430,12 @@
       "setup": "Market Leader",
       "bucket": "MARKET_LEADER",
       "strategy": "Confluence · Trend Confirmation",
-      "score": 66,
+      "score": 56.9,
       "noveltyScore": 15.8,
       "pricedInVerdict": "likely_priced_in",
       "dataCoverage": 77,
       "marketRegime": "Risk-off",
-      "priceAtSelection": 24650,
-      "hasPriceData": true,
-      "d1": null,
-      "d5": null,
-      "d20": null
-    },
-    {
-      "engineVersion": "v0.2",
-      "date": "20261208",
-      "symbol": "456160",
-      "name": "지투지바이오",
-      "setup": "Discovery",
-      "bucket": "DISCOVERY",
-      "strategy": "Confluence · Flow Confirmed",
-      "score": 52.3,
-      "noveltyScore": 15,
-      "pricedInVerdict": "partially_priced_in",
-      "dataCoverage": 77,
-      "marketRegime": "Risk-off",
-      "priceAtSelection": 48700,
+      "priceAtSelection": 24000,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -6467,13 +6448,32 @@
       "name": "LG유플러스",
       "setup": "Discovery",
       "bucket": "DISCOVERY",
-      "strategy": "Confluence · New Change",
-      "score": 42.9,
-      "noveltyScore": 13,
+      "strategy": "Confluence · Trend Confirmation",
+      "score": 44.8,
+      "noveltyScore": 11.5,
       "pricedInVerdict": "unclear",
       "dataCoverage": 77,
       "marketRegime": "Risk-off",
-      "priceAtSelection": 15760,
+      "priceAtSelection": 15970,
+      "hasPriceData": true,
+      "d1": null,
+      "d5": null,
+      "d20": null
+    },
+    {
+      "engineVersion": "v0.2",
+      "date": "20261208",
+      "symbol": "003550",
+      "name": "LG",
+      "setup": "Discovery",
+      "bucket": "DISCOVERY",
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 51.7,
+      "noveltyScore": 10.8,
+      "pricedInVerdict": "partially_priced_in",
+      "dataCoverage": 77,
+      "marketRegime": "Risk-off",
+      "priceAtSelection": 108700,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -6487,12 +6487,12 @@
       "setup": "Event-Driven",
       "bucket": "EVENT_DRIVEN",
       "strategy": "Confluence · Trend Confirmation",
-      "score": 59.7,
-      "noveltyScore": 18.6,
+      "score": 58.4,
+      "noveltyScore": 14.6,
       "pricedInVerdict": "likely_priced_in",
       "dataCoverage": 77,
       "marketRegime": "Risk-off",
-      "priceAtSelection": 266500,
+      "priceAtSelection": 276500,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -6501,17 +6501,17 @@
     {
       "engineVersion": "v0.2",
       "date": "20261208",
-      "symbol": "004370",
-      "name": "농심",
+      "symbol": "066970",
+      "name": "엘앤에프",
       "setup": "Inflection",
       "bucket": "INFLECTION",
-      "strategy": "Flow Confirmed",
-      "score": 26,
-      "noveltyScore": 10,
+      "strategy": "New Change",
+      "score": 29.9,
+      "noveltyScore": 13,
       "pricedInVerdict": "not_yet_priced",
       "dataCoverage": 77,
       "marketRegime": "Risk-off",
-      "priceAtSelection": 356500,
+      "priceAtSelection": 75900,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
