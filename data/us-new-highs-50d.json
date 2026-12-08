@@ -1,57 +1,87 @@
 {
-  "updated_at": "2026-12-08T05:07:21.690Z",
+  "updated_at": "2026-12-08T16:26:13.951Z",
   "universe": "Dow 30 + Nasdaq 100 (대형주)",
   "universe_size": 122,
   "window_days": 50,
-  "count": 8,
+  "count": 13,
   "items": [
     {
       "symbol": "CHTR",
-      "close": 160.02,
-      "day_change_pct": 6.47,
-      "pct_above_prior_window": 4
+      "close": 181.52,
+      "day_change_pct": 13.44,
+      "pct_above_prior_window": 13.44
     },
     {
-      "symbol": "REGN",
-      "close": 1035.23,
-      "day_change_pct": 1.61,
-      "pct_above_prior_window": 1.61
+      "symbol": "CMCSA",
+      "close": 27.02,
+      "day_change_pct": 7.39,
+      "pct_above_prior_window": 3.6
     },
     {
-      "symbol": "DIS",
-      "close": 132.94,
-      "day_change_pct": 2.24,
+      "symbol": "PANW",
+      "close": 475.575,
+      "day_change_pct": 4.49,
+      "pct_above_prior_window": 1.92
+    },
+    {
+      "symbol": "IBM",
+      "close": 277.985,
+      "day_change_pct": 3.69,
       "pct_above_prior_window": 1.21
     },
     {
-      "symbol": "CCEP",
-      "close": 122.21,
-      "day_change_pct": 0.99,
-      "pct_above_prior_window": 0.99
+      "symbol": "REGN",
+      "close": 1045.585,
+      "day_change_pct": 1,
+      "pct_above_prior_window": 1
     },
     {
-      "symbol": "VZ",
-      "close": 48.72,
-      "day_change_pct": 0.56,
-      "pct_above_prior_window": 0.56
-    },
-    {
-      "symbol": "PG",
-      "close": 176.77,
-      "day_change_pct": 0.51,
-      "pct_above_prior_window": 0.51
+      "symbol": "PDD",
+      "close": 89.24,
+      "day_change_pct": 2.95,
+      "pct_above_prior_window": 0.61
     },
     {
       "symbol": "ADP",
-      "close": 320.56,
-      "day_change_pct": 0.16,
-      "pct_above_prior_window": 0.16
+      "close": 321.68,
+      "day_change_pct": 0.35,
+      "pct_above_prior_window": 0.35
+    },
+    {
+      "symbol": "ROP",
+      "close": 494.165,
+      "day_change_pct": 0.92,
+      "pct_above_prior_window": 0.32
+    },
+    {
+      "symbol": "DIS",
+      "close": 133.34,
+      "day_change_pct": 0.3,
+      "pct_above_prior_window": 0.3
+    },
+    {
+      "symbol": "PG",
+      "close": 177.19,
+      "day_change_pct": 0.24,
+      "pct_above_prior_window": 0.24
+    },
+    {
+      "symbol": "CCEP",
+      "close": 122.44,
+      "day_change_pct": 0.19,
+      "pct_above_prior_window": 0.19
     },
     {
       "symbol": "CDW",
-      "close": 184.04,
-      "day_change_pct": 0.03,
-      "pct_above_prior_window": 0.03
+      "close": 184.056,
+      "day_change_pct": 0.01,
+      "pct_above_prior_window": 0.01
+    },
+    {
+      "symbol": "MAR",
+      "close": 429.18,
+      "day_change_pct": 0.79,
+      "pct_above_prior_window": 0
     }
   ]
 }
