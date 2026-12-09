@@ -4064,7 +4064,7 @@
       "hasPriceData": true,
       "d1": -1.69,
       "d5": -2.3,
-      "d20": null
+      "d20": -13.68
     },
     {
       "engineVersion": "v0.2",
@@ -4083,7 +4083,7 @@
       "hasPriceData": true,
       "d1": -3.17,
       "d5": 0.84,
-      "d20": null
+      "d20": 3.29
     },
     {
       "engineVersion": "v0.2",
@@ -4102,7 +4102,7 @@
       "hasPriceData": true,
       "d1": -6.22,
       "d5": -14.49,
-      "d20": null
+      "d20": -11.22
     },
     {
       "engineVersion": "v0.2",
@@ -4121,7 +4121,7 @@
       "hasPriceData": true,
       "d1": -0.16,
       "d5": -0.94,
-      "d20": null
+      "d20": -2.19
     },
     {
       "engineVersion": "v0.2",
@@ -4140,7 +4140,7 @@
       "hasPriceData": true,
       "d1": 2.5,
       "d5": -0.83,
-      "d20": null
+      "d20": 21.46
     },
     {
       "engineVersion": "v0.2",
@@ -5963,7 +5963,7 @@
       "priceAtSelection": 486000,
       "hasPriceData": true,
       "d1": 24.07,
-      "d5": null,
+      "d5": 5.56,
       "d20": null
     },
     {
@@ -5982,7 +5982,7 @@
       "priceAtSelection": 42950,
       "hasPriceData": true,
       "d1": 4.19,
-      "d5": null,
+      "d5": -6.17,
       "d20": null
     },
     {
@@ -6001,7 +6001,7 @@
       "priceAtSelection": 23100,
       "hasPriceData": true,
       "d1": -1.08,
-      "d5": null,
+      "d5": -1.95,
       "d20": null
     },
     {
@@ -6020,7 +6020,7 @@
       "priceAtSelection": 48550,
       "hasPriceData": true,
       "d1": 7.52,
-      "d5": null,
+      "d5": 5.87,
       "d20": null
     },
     {
@@ -6039,7 +6039,7 @@
       "priceAtSelection": 87900,
       "hasPriceData": true,
       "d1": -0.46,
-      "d5": null,
+      "d5": 4.38,
       "d20": null
     },
     {
@@ -6437,7 +6437,7 @@
       "marketRegime": "Risk-off",
       "priceAtSelection": 24000,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 3.13,
       "d5": null,
       "d20": null
     },
@@ -6456,7 +6456,7 @@
       "marketRegime": "Risk-off",
       "priceAtSelection": 15970,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 0.13,
       "d5": null,
       "d20": null
     },
@@ -6475,7 +6475,7 @@
       "marketRegime": "Risk-off",
       "priceAtSelection": 108700,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 1.29,
       "d5": null,
       "d20": null
     },
@@ -6494,7 +6494,7 @@
       "marketRegime": "Risk-off",
       "priceAtSelection": 276500,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 1.63,
       "d5": null,
       "d20": null
     },
@@ -6513,24 +6513,24 @@
       "marketRegime": "Risk-off",
       "priceAtSelection": 75900,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 6.46,
       "d5": null,
       "d20": null
     },
     {
       "engineVersion": "v0.2",
       "date": "20261209",
-      "symbol": "011200",
-      "name": "HMM",
+      "symbol": "018260",
+      "name": "삼성에스디에스",
       "setup": "Market Leader",
       "bucket": "MARKET_LEADER",
       "strategy": "Confluence · Trend Confirmation",
-      "score": 56.9,
-      "noveltyScore": 15.8,
+      "score": 56.1,
+      "noveltyScore": 10.8,
       "pricedInVerdict": "likely_priced_in",
       "dataCoverage": 77,
-      "marketRegime": "Neutral",
-      "priceAtSelection": 23950,
+      "marketRegime": "Risk-on",
+      "priceAtSelection": 281000,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -6544,12 +6544,12 @@
       "setup": "Discovery",
       "bucket": "DISCOVERY",
       "strategy": "Confluence · Flow Confirmed",
-      "score": 59.7,
+      "score": 55.8,
       "noveltyScore": 15,
       "pricedInVerdict": "partially_priced_in",
       "dataCoverage": 77,
-      "marketRegime": "Neutral",
-      "priceAtSelection": 32200,
+      "marketRegime": "Risk-on",
+      "priceAtSelection": 31450,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -6567,8 +6567,8 @@
       "noveltyScore": 11.5,
       "pricedInVerdict": "unclear",
       "dataCoverage": 77,
-      "marketRegime": "Neutral",
-      "priceAtSelection": 15910,
+      "marketRegime": "Risk-on",
+      "priceAtSelection": 15990,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -6577,17 +6577,17 @@
     {
       "engineVersion": "v0.2",
       "date": "20261209",
-      "symbol": "018260",
-      "name": "삼성에스디에스",
+      "symbol": "005490",
+      "name": "POSCO홀딩스",
       "setup": "Event-Driven",
       "bucket": "EVENT_DRIVEN",
       "strategy": "Confluence · Trend Confirmation",
-      "score": 64.9,
-      "noveltyScore": 14.6,
-      "pricedInVerdict": "likely_priced_in",
+      "score": 43.5,
+      "noveltyScore": 11,
+      "pricedInVerdict": "partially_priced_in",
       "dataCoverage": 77,
-      "marketRegime": "Neutral",
-      "priceAtSelection": 280500,
+      "marketRegime": "Risk-on",
+      "priceAtSelection": 288000,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -6596,17 +6596,17 @@
     {
       "engineVersion": "v0.2",
       "date": "20261209",
-      "symbol": "066970",
-      "name": "엘앤에프",
+      "symbol": "161390",
+      "name": "한국타이어앤테크놀로지",
       "setup": "Inflection",
       "bucket": "INFLECTION",
       "strategy": "New Change",
-      "score": 29.9,
-      "noveltyScore": 13,
+      "score": 40.9,
+      "noveltyScore": 14.5,
       "pricedInVerdict": "not_yet_priced",
       "dataCoverage": 77,
-      "marketRegime": "Neutral",
-      "priceAtSelection": 76700,
+      "marketRegime": "Risk-on",
+      "priceAtSelection": 62200,
       "hasPriceData": true,
       "d1": null,
       "d5": null,

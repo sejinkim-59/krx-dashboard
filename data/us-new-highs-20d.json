@@ -1,249 +1,267 @@
 {
-  "updated_at": "2026-12-08T16:26:13.949Z",
+  "updated_at": "2026-12-09T02:12:06.839Z",
   "universe": "S&P 500",
   "universe_size": 503,
   "window_days": 20,
-  "count": 40,
+  "count": 43,
   "items": [
     {
       "symbol": "CHTR",
-      "close": 181.38,
-      "day_change_pct": 13.35,
-      "pct_above_prior_window": 13.35
-    },
-    {
-      "symbol": "FFIV",
-      "close": 421.825,
-      "day_change_pct": 6.55,
-      "pct_above_prior_window": 6.55
+      "close": 178.39,
+      "day_change_pct": 11.48,
+      "pct_above_prior_window": 11.48
     },
     {
       "symbol": "CSCO",
-      "close": 117.28,
-      "day_change_pct": 6,
-      "pct_above_prior_window": 6
+      "close": 117.01,
+      "day_change_pct": 5.76,
+      "pct_above_prior_window": 5.76
     },
     {
       "symbol": "CMCSA",
-      "close": 27.015,
-      "day_change_pct": 7.37,
-      "pct_above_prior_window": 3.59
+      "close": 27.31,
+      "day_change_pct": 8.55,
+      "pct_above_prior_window": 4.72
     },
     {
-      "symbol": "CVNA",
-      "close": 76.56,
-      "day_change_pct": 2.79,
-      "pct_above_prior_window": 2.79
-    },
-    {
-      "symbol": "FOX",
-      "close": 63.86,
-      "day_change_pct": 2.32,
-      "pct_above_prior_window": 2.32
-    },
-    {
-      "symbol": "FOXA",
-      "close": 71.295,
-      "day_change_pct": 2.14,
-      "pct_above_prior_window": 2.14
-    },
-    {
-      "symbol": "PANW",
-      "close": 475.328,
-      "day_change_pct": 4.44,
-      "pct_above_prior_window": 1.87
+      "symbol": "AXON",
+      "close": 397.42,
+      "day_change_pct": 4.46,
+      "pct_above_prior_window": 4.46
     },
     {
       "symbol": "AKAM",
-      "close": 110.6,
-      "day_change_pct": 3.15,
-      "pct_above_prior_window": 1.64
+      "close": 113.62,
+      "day_change_pct": 5.97,
+      "pct_above_prior_window": 4.41
     },
     {
-      "symbol": "NWS",
-      "close": 30.4,
-      "day_change_pct": 1.74,
-      "pct_above_prior_window": 1.57
-    },
-    {
-      "symbol": "TKO",
-      "close": 213.395,
-      "day_change_pct": 1.48,
-      "pct_above_prior_window": 1.48
-    },
-    {
-      "symbol": "FTNT",
-      "close": 180.46,
-      "day_change_pct": 7.17,
-      "pct_above_prior_window": 1.24
-    },
-    {
-      "symbol": "GEN",
-      "close": 32.66,
-      "day_change_pct": 3.52,
-      "pct_above_prior_window": 1.21
+      "symbol": "FFIV",
+      "close": 412.53,
+      "day_change_pct": 4.21,
+      "pct_above_prior_window": 4.2
     },
     {
       "symbol": "IBM",
-      "close": 277.985,
-      "day_change_pct": 3.69,
+      "close": 286.19,
+      "day_change_pct": 6.76,
+      "pct_above_prior_window": 4.19
+    },
+    {
+      "symbol": "FTNT",
+      "close": 184.56,
+      "day_change_pct": 9.6,
+      "pct_above_prior_window": 3.54
+    },
+    {
+      "symbol": "NDAQ",
+      "close": 116.02,
+      "day_change_pct": 3.26,
+      "pct_above_prior_window": 2.81
+    },
+    {
+      "symbol": "REGN",
+      "close": 1060.48,
+      "day_change_pct": 2.44,
+      "pct_above_prior_window": 2.44
+    },
+    {
+      "symbol": "FOXA",
+      "close": 69.8,
+      "day_change_pct": 2.09,
+      "pct_above_prior_window": 2.02
+    },
+    {
+      "symbol": "FOX",
+      "close": 62.41,
+      "day_change_pct": 1.79,
+      "pct_above_prior_window": 1.79
+    },
+    {
+      "symbol": "GEN",
+      "close": 32.81,
+      "day_change_pct": 3.99,
+      "pct_above_prior_window": 1.67
+    },
+    {
+      "symbol": "OKE",
+      "close": 93.59,
+      "day_change_pct": 1.73,
+      "pct_above_prior_window": 1.55
+    },
+    {
+      "symbol": "CBOE",
+      "close": 388.74,
+      "day_change_pct": 1.36,
+      "pct_above_prior_window": 1.36
+    },
+    {
+      "symbol": "COR",
+      "close": 363.36,
+      "day_change_pct": 1.53,
       "pct_above_prior_window": 1.21
     },
     {
       "symbol": "LDOS",
-      "close": 142.39,
-      "day_change_pct": 3.29,
-      "pct_above_prior_window": 1.11
+      "close": 142.33,
+      "day_change_pct": 3.25,
+      "pct_above_prior_window": 1.07
     },
     {
-      "symbol": "META",
-      "close": 657.8,
-      "day_change_pct": 1.11,
-      "pct_above_prior_window": 1.11
-    },
-    {
-      "symbol": "LYV",
-      "close": 193.57,
-      "day_change_pct": 1.15,
-      "pct_above_prior_window": 1
-    },
-    {
-      "symbol": "REGN",
-      "close": 1045.585,
-      "day_change_pct": 1,
-      "pct_above_prior_window": 1
-    },
-    {
-      "symbol": "NDAQ",
-      "close": 113.78,
-      "day_change_pct": 1.26,
-      "pct_above_prior_window": 0.82
-    },
-    {
-      "symbol": "AXON",
-      "close": 383.52,
-      "day_change_pct": 0.8,
-      "pct_above_prior_window": 0.8
-    },
-    {
-      "symbol": "DDOG",
-      "close": 191.71,
-      "day_change_pct": 9.77,
-      "pct_above_prior_window": 0.62
-    },
-    {
-      "symbol": "COR",
-      "close": 360.93,
-      "day_change_pct": 0.85,
-      "pct_above_prior_window": 0.53
-    },
-    {
-      "symbol": "ADP",
-      "close": 321.68,
-      "day_change_pct": 0.35,
-      "pct_above_prior_window": 0.35
-    },
-    {
-      "symbol": "DGX",
-      "close": 271.56,
-      "day_change_pct": 0.34,
-      "pct_above_prior_window": 0.34
-    },
-    {
-      "symbol": "HST",
-      "close": 26.015,
-      "day_change_pct": 0.64,
-      "pct_above_prior_window": 0.33
-    },
-    {
-      "symbol": "ROP",
-      "close": 494.165,
-      "day_change_pct": 0.92,
-      "pct_above_prior_window": 0.32
-    },
-    {
-      "symbol": "DIS",
-      "close": 133.35,
-      "day_change_pct": 0.31,
-      "pct_above_prior_window": 0.31
-    },
-    {
-      "symbol": "WELL",
-      "close": 255.19,
-      "day_change_pct": 0.28,
-      "pct_above_prior_window": 0.28
-    },
-    {
-      "symbol": "PG",
-      "close": 177.19,
-      "day_change_pct": 0.24,
-      "pct_above_prior_window": 0.24
-    },
-    {
-      "symbol": "TYL",
-      "close": 426.98,
-      "day_change_pct": 0.4,
-      "pct_above_prior_window": 0.19
-    },
-    {
-      "symbol": "OMC",
-      "close": 94.588,
-      "day_change_pct": 0.16,
-      "pct_above_prior_window": 0.16
+      "symbol": "FDS",
+      "close": 338.01,
+      "day_change_pct": 3.2,
+      "pct_above_prior_window": 0.93
     },
     {
       "symbol": "V",
-      "close": 434.06,
-      "day_change_pct": 0.12,
-      "pct_above_prior_window": 0.12
-    },
-    {
-      "symbol": "ILMN",
-      "close": 217.89,
-      "day_change_pct": 2.66,
-      "pct_above_prior_window": 0.09
-    },
-    {
-      "symbol": "PTC",
-      "close": 197.01,
-      "day_change_pct": 0.45,
-      "pct_above_prior_window": 0.07
+      "close": 437.47,
+      "day_change_pct": 0.9,
+      "pct_above_prior_window": 0.9
     },
     {
       "symbol": "TRGP",
-      "close": 312.29,
-      "day_change_pct": 0.94,
-      "pct_above_prior_window": 0.06
+      "close": 314.63,
+      "day_change_pct": 1.7,
+      "pct_above_prior_window": 0.81
     },
     {
-      "symbol": "EW",
-      "close": 107.935,
-      "day_change_pct": 0.05,
-      "pct_above_prior_window": 0.05
-    },
-    {
-      "symbol": "CDW",
-      "close": 184.056,
-      "day_change_pct": 0.01,
-      "pct_above_prior_window": 0.01
+      "symbol": "SPGI",
+      "close": 478.61,
+      "day_change_pct": 0.69,
+      "pct_above_prior_window": 0.69
     },
     {
       "symbol": "MAR",
-      "close": 429.18,
-      "day_change_pct": 0.79,
-      "pct_above_prior_window": 0
+      "close": 432.09,
+      "day_change_pct": 1.47,
+      "pct_above_prior_window": 0.68
     },
     {
-      "symbol": "NWSA",
-      "close": 26.97,
-      "day_change_pct": 1.66,
-      "pct_above_prior_window": 0
+      "symbol": "BR",
+      "close": 196.54,
+      "day_change_pct": 5.24,
+      "pct_above_prior_window": 0.67
     },
     {
-      "symbol": "OKE",
-      "close": 92.16,
-      "day_change_pct": 0.17,
-      "pct_above_prior_window": 0
+      "symbol": "VZ",
+      "close": 49.03,
+      "day_change_pct": 0.64,
+      "pct_above_prior_window": 0.64
+    },
+    {
+      "symbol": "SN",
+      "close": 264.23,
+      "day_change_pct": 0.58,
+      "pct_above_prior_window": 0.58
+    },
+    {
+      "symbol": "OMC",
+      "close": 94.92,
+      "day_change_pct": 0.51,
+      "pct_above_prior_window": 0.51
+    },
+    {
+      "symbol": "HSY",
+      "close": 183.56,
+      "day_change_pct": 0.77,
+      "pct_above_prior_window": 0.43
+    },
+    {
+      "symbol": "MA",
+      "close": 677.43,
+      "day_change_pct": 0.43,
+      "pct_above_prior_window": 0.43
+    },
+    {
+      "symbol": "HST",
+      "close": 26.04,
+      "day_change_pct": 0.74,
+      "pct_above_prior_window": 0.42
+    },
+    {
+      "symbol": "META",
+      "close": 650.6,
+      "day_change_pct": 3.98,
+      "pct_above_prior_window": 0.41
+    },
+    {
+      "symbol": "LYV",
+      "close": 192.35,
+      "day_change_pct": 0.51,
+      "pct_above_prior_window": 0.37
+    },
+    {
+      "symbol": "TKO",
+      "close": 211.05,
+      "day_change_pct": 0.37,
+      "pct_above_prior_window": 0.37
+    },
+    {
+      "symbol": "ADP",
+      "close": 321.71,
+      "day_change_pct": 0.36,
+      "pct_above_prior_window": 0.36
+    },
+    {
+      "symbol": "DGX",
+      "close": 271.62,
+      "day_change_pct": 0.36,
+      "pct_above_prior_window": 0.36
+    },
+    {
+      "symbol": "ICE",
+      "close": 181.1,
+      "day_change_pct": 1.74,
+      "pct_above_prior_window": 0.28
+    },
+    {
+      "symbol": "IDXX",
+      "close": 722.32,
+      "day_change_pct": 0.55,
+      "pct_above_prior_window": 0.18
+    },
+    {
+      "symbol": "PG",
+      "close": 177.08,
+      "day_change_pct": 0.18,
+      "pct_above_prior_window": 0.18
+    },
+    {
+      "symbol": "SCHW",
+      "close": 94.17,
+      "day_change_pct": 3.26,
+      "pct_above_prior_window": 0.12
+    },
+    {
+      "symbol": "DIS",
+      "close": 133.07,
+      "day_change_pct": 0.1,
+      "pct_above_prior_window": 0.1
+    },
+    {
+      "symbol": "WTW",
+      "close": 360.07,
+      "day_change_pct": 0.95,
+      "pct_above_prior_window": 0.06
+    },
+    {
+      "symbol": "CDW",
+      "close": 184.04,
+      "day_change_pct": 0.03,
+      "pct_above_prior_window": 0.03
+    },
+    {
+      "symbol": "DPZ",
+      "close": 363.31,
+      "day_change_pct": 0.02,
+      "pct_above_prior_window": 0.02
+    },
+    {
+      "symbol": "PTC",
+      "close": 196.9,
+      "day_change_pct": 0.4,
+      "pct_above_prior_window": 0.01
     }
   ]
 }
