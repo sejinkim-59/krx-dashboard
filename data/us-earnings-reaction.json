@@ -1,58 +1,39 @@
 {
-  "updated_at": "2026-12-09T14:48:59.244Z",
+  "updated_at": "2026-12-10T05:42:19.402Z",
   "note": "시가총액 20억달러 이상 기업 중 최근 실적 발표 상위 종목. 장전(pre-market) 발표는 D0이, 장후(after-hours) 발표는 D+1이 시장 반응의 핵심 구간입니다. 반응(%)은 D-1 종가 대비 누적 수익률입니다.",
   "min_market_cap": 2000000000,
-  "count": 30,
+  "count": 26,
   "items": [
     {
-      "symbol": "RY",
-      "name": "Royal Bank Of Canada",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 262291243000,
-      "eps": "$2.95",
-      "eps_forecast": "$2.94",
-      "surprise_pct": 0.34,
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
+      "report_date": "2026-12-09",
+      "report_time": "장후",
+      "market_cap": 1489563420000,
+      "eps_forecast": "$3.45",
+      "surprise_pct": null,
       "reaction": {
         "D-1": 0,
-        "D0": -0.48,
-        "D+1": 0.58,
-        "D+2": -0.18,
-        "D+3": 0.58
+        "D0": 1.39,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
       }
     },
     {
-      "symbol": "TD",
-      "name": "Toronto Dominion Bank (The)",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 184030282000,
-      "eps": "$1.74",
-      "eps_forecast": "$1.76",
-      "surprise_pct": -1.14,
+      "symbol": "ADBE",
+      "name": "Adobe Inc.",
+      "report_date": "2026-12-09",
+      "report_time": "장후",
+      "market_cap": 85849735000,
+      "eps_forecast": "$5.11",
+      "surprise_pct": null,
       "reaction": {
         "D-1": 0,
-        "D0": -4.13,
-        "D+1": -4.01,
-        "D+2": -4.79,
-        "D+3": -3.35
-      }
-    },
-    {
-      "symbol": "CM",
-      "name": "Canadian Imperial Bank of Commerce",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 99093324000,
-      "eps": "$1.84",
-      "eps_forecast": "$1.73",
-      "surprise_pct": 6.36,
-      "reaction": {
-        "D-1": 0,
-        "D0": 3.42,
-        "D+1": 3.98,
-        "D+2": 3.52,
-        "D+3": 4.5
+        "D0": -5.66,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
       }
     },
     {
@@ -60,14 +41,14 @@
       "name": "Synopsys, Inc.",
       "report_date": "2026-12-08",
       "report_time": "미상",
-      "market_cap": 76635496000,
+      "market_cap": 80450978000,
       "eps": "$3.38",
       "eps_forecast": "$3.09",
       "surprise_pct": 9.39,
       "reaction": {
         "D-1": 0,
         "D0": 4.98,
-        "D+1": 9.98,
+        "D+1": 14.36,
         "D+2": null,
         "D+3": null
       }
@@ -77,50 +58,16 @@
       "name": "AutoZone, Inc.",
       "report_date": "2026-12-08",
       "report_time": "미상",
-      "market_cap": 52098347000,
+      "market_cap": 48588009000,
       "eps": "$37.51",
       "eps_forecast": "$36.06",
       "surprise_pct": 4.02,
       "reaction": {
         "D-1": 0,
         "D0": -6.74,
-        "D+1": -5.2,
+        "D+1": -4.84,
         "D+2": null,
         "D+3": null
-      }
-    },
-    {
-      "symbol": "VEEV",
-      "name": "Veeva Systems Inc.",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 45776712000,
-      "eps": "$1.79",
-      "eps_forecast": "$1.68",
-      "surprise_pct": 6.55,
-      "reaction": {
-        "D-1": 0,
-        "D0": -1.73,
-        "D+1": 0.93,
-        "D+2": 3.2,
-        "D+3": 2.69
-      }
-    },
-    {
-      "symbol": "KR",
-      "name": "Kroger Company (The)",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 41051820000,
-      "eps": "$1.23",
-      "eps_forecast": "$1.16",
-      "surprise_pct": 6.03,
-      "reaction": {
-        "D-1": 0,
-        "D0": 1.21,
-        "D+1": 5.02,
-        "D+2": 5.05,
-        "D+3": 3.84
       }
     },
     {
@@ -128,50 +75,16 @@
       "name": "Sunbelt Rentals Holdings, Inc.",
       "report_date": "2026-12-08",
       "report_time": "미상",
-      "market_cap": 33043441700,
+      "market_cap": 34342395900,
       "eps": "$1.37",
       "eps_forecast": "$1.16",
       "surprise_pct": 18.1,
       "reaction": {
         "D-1": 0,
         "D0": 3.93,
-        "D+1": 6.32,
+        "D+1": 5.64,
         "D+2": null,
         "D+3": null
-      }
-    },
-    {
-      "symbol": "DG",
-      "name": "Dollar General Corporation",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 29855932400,
-      "eps": "$1.49",
-      "eps_forecast": "$1.41",
-      "surprise_pct": 5.67,
-      "reaction": {
-        "D-1": 0,
-        "D0": 0.53,
-        "D+1": 3.64,
-        "D+2": 4.68,
-        "D+3": 2.54
-      }
-    },
-    {
-      "symbol": "ULTA",
-      "name": "Ulta Beauty, Inc.",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 27813312500,
-      "eps": "$5.90",
-      "eps_forecast": "$5.71",
-      "surprise_pct": 3.33,
-      "reaction": {
-        "D-1": 0,
-        "D0": -1.96,
-        "D+1": 3.81,
-        "D+2": 0.86,
-        "D+3": 2.04
       }
     },
     {
@@ -179,87 +92,31 @@
       "name": "Caseys General Stores, Inc.",
       "report_date": "2026-12-08",
       "report_time": "미상",
-      "market_cap": 26557728800,
+      "market_cap": 26629799900,
       "eps": "$5.95",
       "eps_forecast": "$5.78",
       "surprise_pct": 2.94,
       "reaction": {
         "D-1": 0,
         "D0": 0.27,
-        "D+1": -1.7,
+        "D+1": 2.69,
         "D+2": null,
         "D+3": null
       }
-    },
-    {
-      "symbol": "IOT",
-      "name": "Samsara Inc.",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 25397698600,
-      "eps": "$0.09",
-      "eps_forecast": "$0.03",
-      "surprise_pct": 200,
-      "reaction": {
-        "D-1": 0,
-        "D0": 1.38,
-        "D+1": 4.29,
-        "D+2": 2.18,
-        "D+3": 5.14
-      }
-    },
-    {
-      "symbol": "DOCU",
-      "name": "DocuSign, Inc.",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 16444753900,
-      "eps": "$0.59",
-      "eps_forecast": "$0.53",
-      "surprise_pct": 11.32,
-      "reaction": {
-        "D-1": 0,
-        "D0": -5.4,
-        "D+1": 8.85,
-        "D+2": 8.46,
-        "D+3": 9.45
-      }
-    },
-    {
-      "symbol": "BF.A",
-      "name": "Brown Forman Corporation",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 13765927900,
-      "eps": "$0.48",
-      "eps_forecast": "",
-      "surprise_pct": null,
-      "reaction": null
-    },
-    {
-      "symbol": "BF.B",
-      "name": "Brown Forman Corporation",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 13765927900,
-      "eps": "$0.48",
-      "eps_forecast": "$0.46",
-      "surprise_pct": 4.35,
-      "reaction": null
     },
     {
       "symbol": "SAIL",
       "name": "SailPoint, Inc.",
       "report_date": "2026-12-08",
       "report_time": "미상",
-      "market_cap": 13456387100,
+      "market_cap": 14952175600,
       "eps": "$0.08",
       "eps_forecast": "$0.08",
       "surprise_pct": null,
       "reaction": {
         "D-1": 0,
         "D0": 11.12,
-        "D+1": 4.5,
+        "D+1": 1.57,
         "D+2": null,
         "D+3": null
       }
@@ -269,14 +126,14 @@
       "name": "GameStop Corporation",
       "report_date": "2026-12-08",
       "report_time": "미상",
-      "market_cap": 12965675000,
+      "market_cap": 12819370000,
       "eps": "$0.30",
       "eps_forecast": "$0.20",
       "surprise_pct": 50,
       "reaction": {
         "D-1": 0,
         "D0": -1.13,
-        "D+1": 1.13,
+        "D+1": -1.44,
         "D+2": null,
         "D+3": null
       }
@@ -294,76 +151,8 @@
         "D-1": 0,
         "D0": -0.63,
         "D+1": -6.08,
-        "D+2": -4.85,
+        "D+2": -1.97,
         "D+3": null
-      }
-    },
-    {
-      "symbol": "GWRE",
-      "name": "Guidewire Software, Inc.",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 11891473400,
-      "eps": "$0.45",
-      "eps_forecast": "$0.36",
-      "surprise_pct": 25,
-      "reaction": {
-        "D-1": 0,
-        "D0": -1.24,
-        "D+1": -9.09,
-        "D+2": -8.35,
-        "D+3": -5.94
-      }
-    },
-    {
-      "symbol": "S",
-      "name": "SentinelOne, Inc.",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 11684151300,
-      "eps": "($0.09)",
-      "eps_forecast": "($0.11)",
-      "surprise_pct": 18.18,
-      "reaction": {
-        "D-1": 0,
-        "D0": 3.71,
-        "D+1": 24.42,
-        "D+2": 25.71,
-        "D+3": 31.41
-      }
-    },
-    {
-      "symbol": "COO",
-      "name": "The Cooper Companies, Inc. ",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 11397908500,
-      "eps": "$1.08",
-      "eps_forecast": "$1.07",
-      "surprise_pct": 0.93,
-      "reaction": {
-        "D-1": 0,
-        "D0": -2.96,
-        "D+1": 2.55,
-        "D+2": 3.75,
-        "D+3": 0.67
-      }
-    },
-    {
-      "symbol": "HRL",
-      "name": "Hormel Foods Corporation",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 10677374000,
-      "eps": "$0.34",
-      "eps_forecast": "$0.38",
-      "surprise_pct": -10.53,
-      "reaction": {
-        "D-1": 0,
-        "D0": -11.6,
-        "D+1": -8.02,
-        "D+2": -10.1,
-        "D+3": -12.1
       }
     },
     {
@@ -371,14 +160,47 @@
       "name": "lululemon athletica inc.",
       "report_date": "2026-12-08",
       "report_time": "미상",
-      "market_cap": 10231009300,
+      "market_cap": 10149701600,
       "eps": "$1.18",
       "eps_forecast": "$0.99",
       "surprise_pct": 19.19,
       "reaction": {
         "D-1": 0,
         "D0": -0.79,
-        "D+1": -2.79,
+        "D+1": 2.84,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "CHWY",
+      "name": "Chewy, Inc.",
+      "report_date": "2026-12-09",
+      "report_time": "장전",
+      "market_cap": 8267643400,
+      "eps_forecast": "$0.19",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": 28.25,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "CNM",
+      "name": "Core & Main, Inc.",
+      "report_date": "2026-12-08",
+      "report_time": "미상",
+      "market_cap": 7621666800,
+      "eps": "$0.89",
+      "eps_forecast": "$0.86",
+      "surprise_pct": 3.49,
+      "reaction": {
+        "D-1": 0,
+        "D0": 3.57,
+        "D+1": 3.49,
         "D+2": null,
         "D+3": null
       }
@@ -388,84 +210,32 @@
       "name": "Navan, Inc.",
       "report_date": "2026-12-08",
       "report_time": "미상",
-      "market_cap": 7606590500,
+      "market_cap": 7486801900,
       "eps": "$0.04",
       "eps_forecast": "($0.01)",
       "surprise_pct": 500,
       "reaction": {
         "D-1": 0,
         "D0": -1.57,
-        "D+1": 18.66,
+        "D+1": 15.85,
         "D+2": null,
         "D+3": null
       }
     },
     {
-      "symbol": "TTAN",
-      "name": "ServiceTitan, Inc.",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 7458898400,
-      "eps": "($0.26)",
-      "eps_forecast": "($0.20)",
-      "surprise_pct": -30,
-      "reaction": {
-        "D-1": 0,
-        "D0": -8.88,
-        "D+1": -1.52,
-        "D+2": -0.45,
-        "D+3": -1.21
-      }
-    },
-    {
-      "symbol": "CNM",
-      "name": "Core & Main, Inc.",
-      "report_date": "2026-12-08",
-      "report_time": "미상",
-      "market_cap": 7358785000,
-      "eps": "$0.89",
-      "eps_forecast": "$0.86",
-      "surprise_pct": 3.49,
-      "reaction": {
-        "D-1": 0,
-        "D0": 3.57,
-        "D+1": 5.02,
-        "D+2": null,
-        "D+3": null
-      }
-    },
-    {
-      "symbol": "SAIC",
-      "name": "Science Applications International Corporation",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 7010758700,
-      "eps": "$3.07",
-      "eps_forecast": "$2.33",
-      "surprise_pct": 31.76,
-      "reaction": {
-        "D-1": 0,
-        "D0": 12.78,
-        "D+1": 13.11,
-        "D+2": 11.33,
-        "D+3": 11.36
-      }
-    },
-    {
-      "symbol": "VSXY",
-      "name": "Victorias Secret & Co.",
-      "report_date": "2026-12-03",
-      "report_time": "미상",
-      "market_cap": 6529996300,
-      "eps": "$0",
-      "eps_forecast": "$0.05",
+      "symbol": "CPB",
+      "name": "The Campbell's Company",
+      "report_date": "2026-12-09",
+      "report_time": "장전",
+      "market_cap": 6802733600,
+      "eps_forecast": "$0.44",
       "surprise_pct": null,
       "reaction": {
         "D-1": 0,
-        "D0": -28.32,
-        "D+1": -21.43,
-        "D+2": -17.15,
-        "D+3": -15.39
+        "D0": -4.3,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
       }
     },
     {
@@ -473,33 +243,201 @@
       "name": "Ollie's Bargain Outlet Holdings, Inc.",
       "report_date": "2026-12-08",
       "report_time": "미상",
-      "market_cap": 5496504300,
+      "market_cap": 5516701200,
       "eps": "$0.80",
       "eps_forecast": "$0.77",
       "surprise_pct": 3.9,
       "reaction": {
         "D-1": 0,
         "D0": 0.37,
-        "D+1": 1.02,
+        "D+1": 4.21,
         "D+2": null,
         "D+3": null
       }
     },
     {
-      "symbol": "PATH",
-      "name": "UiPath, Inc.",
-      "report_date": "2026-12-03",
+      "symbol": "AVAV",
+      "name": "AeroVironment, Inc.",
+      "report_date": "2026-12-08",
       "report_time": "미상",
-      "market_cap": 5393958400,
-      "eps": "$0.13",
-      "eps_forecast": "$0.10",
-      "surprise_pct": 30,
+      "market_cap": 5317878300,
+      "eps": "$0.89",
+      "eps_forecast": "$0.46",
+      "surprise_pct": 93.48,
       "reaction": {
         "D-1": 0,
-        "D0": -4.12,
-        "D+1": -12.27,
-        "D+2": -13.28,
-        "D+3": -13.03
+        "D0": 5.07,
+        "D+1": 40.63,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "BRZE",
+      "name": "Braze, Inc.",
+      "report_date": "2026-12-08",
+      "report_time": "미상",
+      "market_cap": 5297577500,
+      "eps": "($0.15)",
+      "eps_forecast": "($0.22)",
+      "surprise_pct": 31.82,
+      "reaction": {
+        "D-1": 0,
+        "D0": 0.09,
+        "D+1": 0.24,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "MTN",
+      "name": "Vail Resorts, Inc.",
+      "report_date": "2026-12-09",
+      "report_time": "장후",
+      "market_cap": 4915806700,
+      "eps_forecast": "($5.42)",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": -0.35,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "KFY",
+      "name": "Korn Ferry ",
+      "report_date": "2026-12-08",
+      "report_time": "미상",
+      "market_cap": 3991525630,
+      "eps": "$1.42",
+      "eps_forecast": "$1.36",
+      "surprise_pct": 4.41,
+      "reaction": {
+        "D-1": 0,
+        "D0": 1.29,
+        "D+1": -3.5,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "ASO",
+      "name": "Academy Sports and Outdoors, Inc.",
+      "report_date": "2026-12-08",
+      "report_time": "미상",
+      "market_cap": 3706433540,
+      "eps": "$1.18",
+      "eps_forecast": "$1.22",
+      "surprise_pct": -3.28,
+      "reaction": {
+        "D-1": 0,
+        "D0": -2.97,
+        "D+1": 1.18,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "BRC",
+      "name": "Brady Corporation",
+      "report_date": "2026-12-08",
+      "report_time": "미상",
+      "market_cap": 3684402180,
+      "eps": "$1.60",
+      "eps_forecast": "",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": 1.97,
+        "D+1": -5.06,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "THO",
+      "name": "Thor Industries, Inc.",
+      "report_date": "2026-12-08",
+      "report_time": "미상",
+      "market_cap": 3525059840,
+      "eps": "$0.03",
+      "eps_forecast": "$0.17",
+      "surprise_pct": -82.35,
+      "reaction": {
+        "D-1": 0,
+        "D0": -7.17,
+        "D+1": -2.92,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "UNFI",
+      "name": "United Natural Foods, Inc.",
+      "report_date": "2026-12-08",
+      "report_time": "미상",
+      "market_cap": 3340463100,
+      "eps": "$0.81",
+      "eps_forecast": "$0.67",
+      "surprise_pct": 20.9,
+      "reaction": {
+        "D-1": 0,
+        "D0": 13.85,
+        "D+1": 14.29,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "KEN",
+      "name": "Kenon Holdings Ltd.",
+      "report_date": "2026-12-09",
+      "report_time": "미상",
+      "market_cap": 3334937340,
+      "eps_forecast": "",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": -2.05,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "WLY",
+      "name": "John Wiley & Sons, Inc.",
+      "report_date": "2026-12-08",
+      "report_time": "미상",
+      "market_cap": 2706714620,
+      "eps": "$1.19",
+      "eps_forecast": "$1.24",
+      "surprise_pct": -4.03,
+      "reaction": {
+        "D-1": 0,
+        "D0": 13.33,
+        "D+1": 3.57,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "WLYB",
+      "name": "John Wiley & Sons, Inc.",
+      "report_date": "2026-12-08",
+      "report_time": "미상",
+      "market_cap": 2706714620,
+      "eps": "$1.19",
+      "eps_forecast": "",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": 12.93,
+        "D+1": 3.65,
+        "D+2": null,
+        "D+3": null
       }
     }
   ]

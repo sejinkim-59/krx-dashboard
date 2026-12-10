@@ -4159,7 +4159,7 @@
       "hasPriceData": true,
       "d1": 3.33,
       "d5": 1.85,
-      "d20": null
+      "d20": -9.37
     },
     {
       "engineVersion": "v0.2",
@@ -4178,7 +4178,7 @@
       "hasPriceData": true,
       "d1": 0.92,
       "d5": 1.31,
-      "d20": null
+      "d20": 4.73
     },
     {
       "engineVersion": "v0.2",
@@ -4197,7 +4197,7 @@
       "hasPriceData": true,
       "d1": 0.49,
       "d5": 0,
-      "d20": null
+      "d20": 8.09
     },
     {
       "engineVersion": "v0.2",
@@ -4216,7 +4216,7 @@
       "hasPriceData": true,
       "d1": -1.6,
       "d5": -3.94,
-      "d20": null
+      "d20": 1.23
     },
     {
       "engineVersion": "v0.2",
@@ -4235,7 +4235,7 @@
       "hasPriceData": true,
       "d1": 3.88,
       "d5": -10.85,
-      "d20": null
+      "d20": -0.13
     },
     {
       "engineVersion": "v0.2",
@@ -6532,7 +6532,7 @@
       "marketRegime": "Neutral",
       "priceAtSelection": 276500,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 5.61,
       "d5": null,
       "d20": null
     },
@@ -6551,7 +6551,7 @@
       "marketRegime": "Neutral",
       "priceAtSelection": 31600,
       "hasPriceData": true,
-      "d1": null,
+      "d1": -1.27,
       "d5": null,
       "d20": null
     },
@@ -6570,7 +6570,7 @@
       "marketRegime": "Neutral",
       "priceAtSelection": 26850,
       "hasPriceData": true,
-      "d1": null,
+      "d1": -2.61,
       "d5": null,
       "d20": null
     },
@@ -6589,7 +6589,7 @@
       "marketRegime": "Neutral",
       "priceAtSelection": 20850,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 9.11,
       "d5": null,
       "d20": null
     },
@@ -6607,6 +6607,101 @@
       "dataCoverage": 77,
       "marketRegime": "Neutral",
       "priceAtSelection": 62000,
+      "hasPriceData": true,
+      "d1": -1.29,
+      "d5": null,
+      "d20": null
+    },
+    {
+      "engineVersion": "v0.2",
+      "date": "20261210",
+      "symbol": "018260",
+      "name": "삼성에스디에스",
+      "setup": "Market Leader",
+      "bucket": "MARKET_LEADER",
+      "strategy": "Confluence · Trend Confirmation",
+      "score": 60,
+      "noveltyScore": 10.8,
+      "pricedInVerdict": "likely_priced_in",
+      "dataCoverage": 77,
+      "marketRegime": "Neutral",
+      "priceAtSelection": 292000,
+      "hasPriceData": true,
+      "d1": null,
+      "d5": null,
+      "d20": null
+    },
+    {
+      "engineVersion": "v0.2",
+      "date": "20261210",
+      "symbol": "280360",
+      "name": "롯데웰푸드",
+      "setup": "Discovery",
+      "bucket": "DISCOVERY",
+      "strategy": "Confluence · Trend Confirmation",
+      "score": 47.5,
+      "noveltyScore": 10.6,
+      "pricedInVerdict": "unclear",
+      "dataCoverage": 77,
+      "marketRegime": "Neutral",
+      "priceAtSelection": 145200,
+      "hasPriceData": true,
+      "d1": null,
+      "d5": null,
+      "d20": null
+    },
+    {
+      "engineVersion": "v0.2",
+      "date": "20261210",
+      "symbol": "004020",
+      "name": "현대제철",
+      "setup": "Discovery",
+      "bucket": "DISCOVERY",
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 52.7,
+      "noveltyScore": 12.6,
+      "pricedInVerdict": "partially_priced_in",
+      "dataCoverage": 77,
+      "marketRegime": "Neutral",
+      "priceAtSelection": 31200,
+      "hasPriceData": true,
+      "d1": null,
+      "d5": null,
+      "d20": null
+    },
+    {
+      "engineVersion": "v0.2",
+      "date": "20261210",
+      "symbol": "115180",
+      "name": "큐리언트",
+      "setup": "Event-Driven",
+      "bucket": "EVENT_DRIVEN",
+      "strategy": "Confluence · Trend Confirmation",
+      "score": 33,
+      "noveltyScore": 6.8,
+      "pricedInVerdict": "likely_priced_in",
+      "dataCoverage": 85,
+      "marketRegime": "Neutral",
+      "priceAtSelection": 22750,
+      "hasPriceData": true,
+      "d1": null,
+      "d5": null,
+      "d20": null
+    },
+    {
+      "engineVersion": "v0.2",
+      "date": "20261210",
+      "symbol": "161390",
+      "name": "한국타이어앤테크놀로지",
+      "setup": "Inflection",
+      "bucket": "INFLECTION",
+      "strategy": "New Change",
+      "score": 40.9,
+      "noveltyScore": 14.5,
+      "pricedInVerdict": "not_yet_priced",
+      "dataCoverage": 77,
+      "marketRegime": "Neutral",
+      "priceAtSelection": 61200,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
