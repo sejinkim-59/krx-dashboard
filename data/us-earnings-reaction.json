@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-10T21:24:32.470Z",
+  "updated_at": "2026-12-11T11:07:24.174Z",
   "note": "시가총액 20억달러 이상 기업 중 최근 실적 발표 상위 종목. 장전(pre-market) 발표는 D0이, 장후(after-hours) 발표는 D+1이 시장 반응의 핵심 구간입니다. 반응(%)은 D-1 종가 대비 누적 수익률입니다.",
   "min_market_cap": 2000000000,
-  "count": 25,
+  "count": 30,
   "items": [
     {
       "symbol": "AVGO",
@@ -17,6 +17,23 @@
         "D-1": 0,
         "D0": 1.39,
         "D+1": 3.4,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "COST",
+      "name": "Costco Wholesale Corporation",
+      "report_date": "2026-12-10",
+      "report_time": "장후",
+      "market_cap": 479133598000,
+      "eps": "$4.34",
+      "eps_forecast": "$4.92",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": -1.38,
+        "D+1": null,
         "D+2": null,
         "D+3": null
       }
@@ -69,6 +86,23 @@
         "D0": -6.74,
         "D+1": -4.84,
         "D+2": -2.32,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "CIEN",
+      "name": "Ciena Corporation",
+      "report_date": "2026-12-10",
+      "report_time": "장전",
+      "market_cap": 37472903000,
+      "eps": "$0.64",
+      "eps_forecast": "$1.76",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": -11.61,
+        "D+1": null,
+        "D+2": null,
         "D+3": null
       }
     },
@@ -277,6 +311,23 @@
       }
     },
     {
+      "symbol": "BIRK",
+      "name": "Birkenstock Holding plc",
+      "report_date": "2026-12-10",
+      "report_time": "장전",
+      "market_cap": 5366601700,
+      "eps": "$0.60",
+      "eps_forecast": "$0.51",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": -23.05,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
       "symbol": "BRZE",
       "name": "Braze, Inc.",
       "report_date": "2026-12-08",
@@ -306,6 +357,23 @@
         "D-1": 0,
         "D0": -0.35,
         "D+1": -4.16,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "PL",
+      "name": "Planet Labs PBC",
+      "report_date": "2026-12-10",
+      "report_time": "장후",
+      "market_cap": 4300683300,
+      "eps": "($0.19)",
+      "eps_forecast": "($0.08)",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": 4.57,
+        "D+1": null,
         "D+2": null,
         "D+3": null
       }
@@ -341,6 +409,23 @@
         "D0": 1.29,
         "D+1": -3.5,
         "D+2": -7.12,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "FIZZ",
+      "name": "National Beverage Corp.",
+      "report_date": "2026-12-10",
+      "report_time": "미상",
+      "market_cap": 3782994430,
+      "eps": "$0.49",
+      "eps_forecast": "",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": -1.98,
+        "D+1": null,
+        "D+2": null,
         "D+3": null
       }
     },
@@ -396,6 +481,23 @@
       }
     },
     {
+      "symbol": "UEC",
+      "name": "Uranium Energy Corp.",
+      "report_date": "2026-12-10",
+      "report_time": "장전",
+      "market_cap": 2973508100,
+      "eps": "($0.02)",
+      "eps_forecast": "($0.09)",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": -15.83,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
       "symbol": "WLY",
       "name": "John Wiley & Sons, Inc.",
       "report_date": "2026-12-08",
@@ -409,23 +511,6 @@
         "D0": 13.33,
         "D+1": 3.57,
         "D+2": 1.49,
-        "D+3": null
-      }
-    },
-    {
-      "symbol": "WLYB",
-      "name": "John Wiley & Sons, Inc.",
-      "report_date": "2026-12-08",
-      "report_time": "미상",
-      "market_cap": 2473709820,
-      "eps": "$1.19",
-      "eps_forecast": "",
-      "surprise_pct": null,
-      "reaction": {
-        "D-1": 0,
-        "D0": 12.93,
-        "D+1": 3.65,
-        "D+2": 1.83,
         "D+3": null
       }
     }

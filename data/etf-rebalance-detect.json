@@ -1,8 +1,335 @@
 {
-  "updated_at": "2026-12-10T21:29:25.892Z",
+  "updated_at": "2026-12-11T11:09:41.306Z",
   "note": "국내 섹터·테마 ETF 상위 25종목의 전일 스냅샷 대비 구성종목 변화 감지. 신규 편입·편출 종목과 비중 1.5%p 이상 변동 종목을 표시합니다. (첫 실행 시에는 비교 대상이 없어 결과가 비어있습니다)",
   "universe_size": 25,
   "has_baseline": true,
-  "changed_etf_count": 0,
-  "items": []
+  "changed_etf_count": 4,
+  "items": [
+    {
+      "code": "445290",
+      "name": "KODEX 로봇액티브",
+      "trd_dt": "2026-12-10",
+      "prev_trd_dt": "2026-12-09",
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "name": "삼현",
+          "prev_weight": 4.33,
+          "curr_weight": 5.83,
+          "delta": 1.5
+        }
+      ]
+    },
+    {
+      "code": "462330",
+      "name": "KODEX 2차전지산업레버리지",
+      "trd_dt": "2026-12-10",
+      "prev_trd_dt": "2026-12-09",
+      "added": [
+        {
+          "name": "에코프로   F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "에코프로비 F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "SK이노베이 F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "포스코퓨처 F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "LG화학     F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "에코프로머 F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "POSCO 홀딩 F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "LG에너지솔 F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "엘앤에프   F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "SKC        F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "SK아이이테 F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "삼성SDI    F 202701 (  10)",
+          "weight": null
+        }
+      ],
+      "removed": [
+        {
+          "name": "엔켐",
+          "weight": 0.26
+        },
+        {
+          "name": "2026-12 에코프로개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 에코프로비엠개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 SK이노베이션개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 포스코퓨처엠개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 LG화학개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 에코프로머티개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 POSCO홀딩스개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 LG에너지솔루션개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 엘앤에프개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 SKC개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 SK아이이테크놀로지개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 삼성SDI개별선물",
+          "weight": null
+        }
+      ],
+      "changed": [
+        {
+          "name": "원화현금",
+          "prev_weight": -28.52,
+          "curr_weight": -30.59,
+          "delta": -2.07
+        }
+      ]
+    },
+    {
+      "code": "494310",
+      "name": "KODEX 반도체레버리지",
+      "trd_dt": "2026-12-10",
+      "prev_trd_dt": "2026-12-09",
+      "added": [
+        {
+          "name": "삼성전자   F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "원익IPS    F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "한미반도체 F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "HPSP       F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "주성엔지니 F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "피에스케이 F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "리노공업   F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "유진테크   F 202701 (  10)",
+          "weight": null
+        },
+        {
+          "name": "SK하이닉스 F 202701 (  10)",
+          "weight": null
+        }
+      ],
+      "removed": [
+        {
+          "name": "2026-12 삼성전자개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 원익IPS개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 한미반도체개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 HPSP개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 주성엔지니어링개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 피에스케이개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 리노공업개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 유진테크개별선물",
+          "weight": null
+        },
+        {
+          "name": "2026-12 SK하이닉스개별선물",
+          "weight": null
+        }
+      ],
+      "changed": [
+        {
+          "name": "원화현금",
+          "prev_weight": -21.88,
+          "curr_weight": -19.13,
+          "delta": 2.75
+        },
+        {
+          "name": "KODEX 반도체",
+          "prev_weight": 27.84,
+          "curr_weight": 29.34,
+          "delta": 1.5
+        }
+      ]
+    },
+    {
+      "code": "488080",
+      "name": "TIGER 반도체TOP10레버리지",
+      "trd_dt": "2026-12-10",
+      "prev_trd_dt": "2026-12-09",
+      "added": [
+        {
+          "name": "삼성전자선물2701",
+          "weight": null
+        },
+        {
+          "name": "이수페타시스선물2701",
+          "weight": null
+        },
+        {
+          "name": "리노공업선물2701",
+          "weight": null
+        },
+        {
+          "name": "주성엔지니어링선물2701",
+          "weight": null
+        },
+        {
+          "name": "한미반도체선물2701",
+          "weight": null
+        },
+        {
+          "name": "원익IPS선물2701",
+          "weight": null
+        },
+        {
+          "name": "SK스퀘어선물2701",
+          "weight": null
+        },
+        {
+          "name": "이오테크닉스선물2701",
+          "weight": null
+        },
+        {
+          "name": "SK하이닉스선물2701",
+          "weight": null
+        }
+      ],
+      "removed": [
+        {
+          "name": "삼성전자선물2612",
+          "weight": null
+        },
+        {
+          "name": "이수페타시스선물2612",
+          "weight": null
+        },
+        {
+          "name": "리노공업선물2612",
+          "weight": null
+        },
+        {
+          "name": "주성엔지니어링선물2612",
+          "weight": null
+        },
+        {
+          "name": "한미반도체선물2612",
+          "weight": null
+        },
+        {
+          "name": "원익IPS선물2612",
+          "weight": null
+        },
+        {
+          "name": "SK스퀘어선물2612",
+          "weight": null
+        },
+        {
+          "name": "이오테크닉스선물2612",
+          "weight": null
+        },
+        {
+          "name": "SK하이닉스선물2612",
+          "weight": null
+        }
+      ],
+      "changed": [
+        {
+          "name": "TIGER 반도체TOP10",
+          "prev_weight": 36.89,
+          "curr_weight": 46.72,
+          "delta": 9.83
+        },
+        {
+          "name": "원화현금",
+          "prev_weight": -50.2,
+          "curr_weight": -53.53,
+          "delta": -3.33
+        }
+      ]
+    }
+  ]
 }
