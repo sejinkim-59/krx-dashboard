@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:06:52.208Z",
+  "updated_at": "2026-12-12T20:04:17.953Z",
   "trade_date": "20261211",
   "note": "거래대금 상위 60종목(코스피+코스닥) 중 공매도 거래대금 비중 상위. 공매도 비중 = 당일 공매도 거래대금 / 당일 총 거래대금 x 100.",
   "universe_size": 59,
@@ -8,9 +8,9 @@
       "symbol": "042700",
       "name": "한미반도체",
       "market": "STK",
-      "short_sell_value": 106373806750,
+      "short_sell_value": 106382814550,
       "total_trade_value": 225360101400,
-      "short_ratio_pct": 47.2
+      "short_ratio_pct": 47.21
     },
     {
       "symbol": "207940",
@@ -24,9 +24,17 @@
       "symbol": "010120",
       "name": "LS ELECTRIC",
       "market": "STK",
-      "short_sell_value": 18703456700,
+      "short_sell_value": 18708247500,
       "total_trade_value": 89875067800,
-      "short_ratio_pct": 20.81
+      "short_ratio_pct": 20.82
+    },
+    {
+      "symbol": "353200",
+      "name": "대덕전자",
+      "market": "STK",
+      "short_sell_value": 23944200550,
+      "total_trade_value": 122483541750,
+      "short_ratio_pct": 19.55
     },
     {
       "symbol": "373220",
@@ -35,14 +43,6 @@
       "short_sell_value": 16391895000,
       "total_trade_value": 83922941000,
       "short_ratio_pct": 19.53
-    },
-    {
-      "symbol": "353200",
-      "name": "대덕전자",
-      "market": "STK",
-      "short_sell_value": 23912310550,
-      "total_trade_value": 122483541750,
-      "short_ratio_pct": 19.52
     },
     {
       "symbol": "011070",
@@ -56,41 +56,41 @@
       "symbol": "267260",
       "name": "HD현대일렉트릭",
       "market": "STK",
-      "short_sell_value": 33776641000,
+      "short_sell_value": 33780269000,
       "total_trade_value": 183434434750,
-      "short_ratio_pct": 18.41
-    },
-    {
-      "symbol": "035420",
-      "name": "NAVER",
-      "market": "STK",
-      "short_sell_value": 19915095450,
-      "total_trade_value": 115689405650,
-      "short_ratio_pct": 17.21
-    },
-    {
-      "symbol": "055550",
-      "name": "신한지주",
-      "market": "STK",
-      "short_sell_value": 21584238350,
-      "total_trade_value": 132656505231,
-      "short_ratio_pct": 16.27
+      "short_ratio_pct": 18.42
     },
     {
       "symbol": "034020",
       "name": "두산에너빌리티",
       "market": "STK",
-      "short_sell_value": 14572100775,
+      "short_sell_value": 15880537125,
       "total_trade_value": 90743921650,
-      "short_ratio_pct": 16.06
+      "short_ratio_pct": 17.5
+    },
+    {
+      "symbol": "035420",
+      "name": "NAVER",
+      "market": "STK",
+      "short_sell_value": 19921626750,
+      "total_trade_value": 115689405650,
+      "short_ratio_pct": 17.22
+    },
+    {
+      "symbol": "055550",
+      "name": "신한지주",
+      "market": "STK",
+      "short_sell_value": 21703525450,
+      "total_trade_value": 132656505231,
+      "short_ratio_pct": 16.36
     },
     {
       "symbol": "036930",
       "name": "주성엔지니어링",
       "market": "KSQ",
-      "short_sell_value": 28168413350,
+      "short_sell_value": 28177664550,
       "total_trade_value": 178948774200,
-      "short_ratio_pct": 15.74
+      "short_ratio_pct": 15.75
     },
     {
       "symbol": "005490",
@@ -120,9 +120,9 @@
       "symbol": "005380",
       "name": "현대차",
       "market": "STK",
-      "short_sell_value": 20759349250,
+      "short_sell_value": 20811177750,
       "total_trade_value": 164682558000,
-      "short_ratio_pct": 12.61
+      "short_ratio_pct": 12.64
     },
     {
       "symbol": "058470",
@@ -160,9 +160,9 @@
       "symbol": "277810",
       "name": "레인보우로보틱스",
       "market": "KSQ",
-      "short_sell_value": 12444016500,
+      "short_sell_value": 12468546500,
       "total_trade_value": 119097398500,
-      "short_ratio_pct": 10.45
+      "short_ratio_pct": 10.47
     },
     {
       "symbol": "005830",
@@ -184,33 +184,33 @@
       "symbol": "000660",
       "name": "SK하이닉스",
       "market": "STK",
-      "short_sell_value": 316332401500,
+      "short_sell_value": 327812994500,
       "total_trade_value": 3562639802635,
-      "short_ratio_pct": 8.88
+      "short_ratio_pct": 9.2
     },
     {
       "symbol": "012330",
       "name": "현대모비스",
       "market": "STK",
-      "short_sell_value": 18478076500,
+      "short_sell_value": 18500887500,
       "total_trade_value": 222679499750,
-      "short_ratio_pct": 8.3
+      "short_ratio_pct": 8.31
     },
     {
       "symbol": "402340",
       "name": "SK스퀘어",
       "market": "STK",
-      "short_sell_value": 23067884500,
+      "short_sell_value": 23531077500,
       "total_trade_value": 297097500500,
-      "short_ratio_pct": 7.76
+      "short_ratio_pct": 7.92
     },
     {
       "symbol": "009150",
       "name": "삼성전기",
       "market": "STK",
-      "short_sell_value": 36348097000,
+      "short_sell_value": 36869072000,
       "total_trade_value": 493965942000,
-      "short_ratio_pct": 7.36
+      "short_ratio_pct": 7.46
     },
     {
       "symbol": "000810",
@@ -224,9 +224,9 @@
       "symbol": "086790",
       "name": "하나금융지주",
       "market": "STK",
-      "short_sell_value": 8601037400,
+      "short_sell_value": 8633142900,
       "total_trade_value": 124205305200,
-      "short_ratio_pct": 6.92
+      "short_ratio_pct": 6.95
     },
     {
       "symbol": "066570",
@@ -240,9 +240,9 @@
       "symbol": "012450",
       "name": "한화에어로스페이스",
       "market": "STK",
-      "short_sell_value": 6548196000,
+      "short_sell_value": 7920914000,
       "total_trade_value": 116652946131,
-      "short_ratio_pct": 5.61
+      "short_ratio_pct": 6.79
     },
     {
       "symbol": "028260",
@@ -256,15 +256,15 @@
       "symbol": "028050",
       "name": "삼성E&A",
       "market": "STK",
-      "short_sell_value": 5598159000,
+      "short_sell_value": 5614913500,
       "total_trade_value": 100454933354,
-      "short_ratio_pct": 5.57
+      "short_ratio_pct": 5.59
     },
     {
       "symbol": "006400",
       "name": "삼성SDI",
       "market": "STK",
-      "short_sell_value": 8071024250,
+      "short_sell_value": 8074668750,
       "total_trade_value": 153571988500,
       "short_ratio_pct": 5.26
     },
@@ -272,9 +272,9 @@
       "symbol": "034730",
       "name": "SK",
       "market": "STK",
-      "short_sell_value": 4713677000,
+      "short_sell_value": 4720626000,
       "total_trade_value": 91386831000,
-      "short_ratio_pct": 5.16
+      "short_ratio_pct": 5.17
     },
     {
       "symbol": "180640",
