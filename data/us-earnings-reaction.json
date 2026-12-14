@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T08:32:17.137Z",
+  "updated_at": "2026-12-14T00:07:31.402Z",
   "note": "시가총액 20억달러 이상 기업 중 최근 실적 발표 상위 종목. 장전(pre-market) 발표는 D0이, 장후(after-hours) 발표는 D+1이 시장 반응의 핵심 구간입니다. 반응(%)은 D-1 종가 대비 누적 수익률입니다.",
   "min_market_cap": 2000000000,
   "count": 30,
@@ -155,23 +155,6 @@
         "D+1": 1.57,
         "D+2": -0.81,
         "D+3": 4.41
-      }
-    },
-    {
-      "symbol": "TOL",
-      "name": "Toll Brothers, Inc.",
-      "report_date": "2026-12-07",
-      "report_time": "미상",
-      "market_cap": 12763281400,
-      "eps": "$4.11",
-      "eps_forecast": "$4.88",
-      "surprise_pct": -15.78,
-      "reaction": {
-        "D-1": 0,
-        "D0": -0.63,
-        "D+1": -6.08,
-        "D+2": -1.97,
-        "D+3": -4.84
       }
     },
     {
@@ -512,6 +495,23 @@
         "D+1": -14,
         "D+2": null,
         "D+3": null
+      }
+    },
+    {
+      "symbol": "WLY",
+      "name": "John Wiley & Sons, Inc.",
+      "report_date": "2026-12-08",
+      "report_time": "미상",
+      "market_cap": 2404841220,
+      "eps": "$1.19",
+      "eps_forecast": "$1.24",
+      "surprise_pct": -4.03,
+      "reaction": {
+        "D-1": 0,
+        "D0": 13.33,
+        "D+1": 3.57,
+        "D+2": 1.49,
+        "D+3": -1.32
       }
     }
   ]
