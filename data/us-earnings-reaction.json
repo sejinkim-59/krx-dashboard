@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T05:42:20.427Z",
+  "updated_at": "2026-12-16T16:50:15.385Z",
   "note": "시가총액 20억달러 이상 기업 중 최근 실적 발표 상위 종목. 장전(pre-market) 발표는 D0이, 장후(after-hours) 발표는 D+1이 시장 반응의 핵심 구간입니다. 반응(%)은 D-1 종가 대비 누적 수익률입니다.",
   "min_market_cap": 2000000000,
-  "count": 14,
+  "count": 13,
   "items": [
     {
       "symbol": "COST",
@@ -18,7 +18,7 @@
         "D0": -1.38,
         "D+1": -2.99,
         "D+2": -4.13,
-        "D+3": null
+        "D+3": -6.42
       }
     },
     {
@@ -26,32 +26,15 @@
       "name": "Oracle Corporation",
       "report_date": "2026-12-14",
       "report_time": "미상",
-      "market_cap": 298140369000,
+      "market_cap": 327531069000,
       "eps": "$1.68",
       "eps_forecast": "$1.56",
       "surprise_pct": 7.69,
       "reaction": {
         "D-1": 0,
         "D0": 1.46,
-        "D+1": null,
-        "D+2": null,
-        "D+3": null
-      }
-    },
-    {
-      "symbol": "BHP",
-      "name": "BHP Group Limited",
-      "report_date": "2026-12-15",
-      "report_time": "미상",
-      "market_cap": 181143077000,
-      "eps": "N/A",
-      "eps_forecast": "",
-      "surprise_pct": null,
-      "reaction": {
-        "D-1": 0,
-        "D0": null,
-        "D+1": null,
-        "D+2": null,
+        "D+1": 11.46,
+        "D+2": 12.49,
         "D+3": null
       }
     },
@@ -59,15 +42,15 @@
       "symbol": "HEI",
       "name": "Heico Corporation",
       "report_date": "2026-12-15",
-      "report_time": "장후",
-      "market_cap": 51010056000,
-      "eps": "$1.33",
+      "report_time": "미상",
+      "market_cap": 49963274000,
+      "eps": "$1.77",
       "eps_forecast": "$1.62",
-      "surprise_pct": null,
+      "surprise_pct": 9.26,
       "reaction": {
         "D-1": 0,
-        "D0": null,
-        "D+1": null,
+        "D0": -2.05,
+        "D+1": -8.79,
         "D+2": null,
         "D+3": null
       }
@@ -76,9 +59,9 @@
       "symbol": "HEI.A",
       "name": "Heico Corporation",
       "report_date": "2026-12-15",
-      "report_time": "장후",
-      "market_cap": 51010056000,
-      "eps": "$1.33",
+      "report_time": "미상",
+      "market_cap": 49963274000,
+      "eps": "$1.77",
       "eps_forecast": "",
       "surprise_pct": null,
       "reaction": null
@@ -97,22 +80,22 @@
         "D0": -11.61,
         "D+1": -8.04,
         "D+2": -5.41,
-        "D+3": null
+        "D+3": -6.99
       }
     },
     {
       "symbol": "NDSN",
       "name": "Nordson Corporation",
       "report_date": "2026-12-15",
-      "report_time": "장후",
-      "market_cap": 18075557900,
-      "eps": "$3.03",
+      "report_time": "미상",
+      "market_cap": 17773111300,
+      "eps": "$3.52",
       "eps_forecast": "$3.46",
-      "surprise_pct": null,
+      "surprise_pct": 1.73,
       "reaction": {
         "D-1": 0,
-        "D0": null,
-        "D+1": null,
+        "D0": -1.67,
+        "D+1": -0.24,
         "D+2": null,
         "D+3": null
       }
@@ -122,15 +105,15 @@
       "name": "Abivax SA",
       "report_date": "2026-12-14",
       "report_time": "미상",
-      "market_cap": 6218577900,
+      "market_cap": 6745591300,
       "eps": "($0.93)",
       "eps_forecast": "($1.27)",
       "surprise_pct": 26.77,
       "reaction": {
         "D-1": 0,
         "D0": -1.01,
-        "D+1": null,
-        "D+2": null,
+        "D+1": 7.37,
+        "D+2": 3.97,
         "D+3": null
       }
     },
@@ -148,7 +131,7 @@
         "D0": 4.57,
         "D+1": 0.25,
         "D+2": -0.34,
-        "D+3": null
+        "D+3": 0.08
       }
     },
     {
@@ -165,7 +148,7 @@
         "D0": -23.05,
         "D+1": -22.37,
         "D+2": -23.97,
-        "D+3": null
+        "D+3": -26.62
       }
     },
     {
@@ -182,7 +165,7 @@
         "D0": -0.73,
         "D+1": 1.55,
         "D+2": 3.62,
-        "D+3": null
+        "D+3": 3.89
       }
     },
     {
@@ -199,22 +182,22 @@
         "D0": -1.98,
         "D+1": -12.92,
         "D+2": -14.01,
-        "D+3": null
+        "D+3": -10.39
       }
     },
     {
       "symbol": "WOR",
       "name": "Worthington Enterprises, Inc.",
       "report_date": "2026-12-15",
-      "report_time": "장후",
-      "market_cap": 2720121090,
-      "eps": "$0.65",
+      "report_time": "미상",
+      "market_cap": 2674802180,
+      "eps": "$0.90",
       "eps_forecast": "$0.70",
-      "surprise_pct": null,
+      "surprise_pct": 28.57,
       "reaction": {
         "D-1": 0,
-        "D0": null,
-        "D+1": null,
+        "D0": -1.67,
+        "D+1": 14.7,
         "D+2": null,
         "D+3": null
       }
@@ -233,7 +216,7 @@
         "D0": -15.83,
         "D+1": -14,
         "D+2": -10.5,
-        "D+3": null
+        "D+3": -13.83
       }
     }
   ]

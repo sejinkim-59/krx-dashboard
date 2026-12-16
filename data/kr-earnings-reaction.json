@@ -1,12 +1,24 @@
 {
-  "updated_at": "2026-12-16T05:45:12.883Z",
+  "updated_at": "2026-12-16T16:52:38.471Z",
   "note": "최근 21일 영업(잠정)실적 공정공시 기준. 반응(%)은 공시일 이후 첫 거래일(D0) 기준 D-1 종가 대비 누적 수익률.",
   "range": {
-    "from": "20261125",
-    "to": "20261216"
+    "from": "20261126",
+    "to": "20261217"
   },
-  "count": 12,
+  "count": 13,
   "items": [
+    {
+      "corp_name": "HD한국조선해양",
+      "stock_code": "009540",
+      "rcept_dt": "20261216",
+      "reaction": null
+    },
+    {
+      "corp_name": "HD현대중공업",
+      "stock_code": "329180",
+      "rcept_dt": "20261216",
+      "reaction": null
+    },
     {
       "corp_name": "이마트",
       "stock_code": "139480",
@@ -151,20 +163,6 @@
         "D+2": 0,
         "D+3": -1.11,
         "D+4": 1.01
-      }
-    },
-    {
-      "corp_name": "지역난방공사",
-      "stock_code": "071320",
-      "rcept_dt": "20261125",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125800333",
-      "reaction": {
-        "D-1": 0,
-        "D0": 0.47,
-        "D+1": 0.47,
-        "D+2": 1.1,
-        "D+3": 3.31,
-        "D+4": 3
       }
     }
   ]
