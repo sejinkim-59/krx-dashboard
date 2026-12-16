@@ -1,32 +1,15 @@
 {
-  "updated_at": "2026-12-15T11:55:29.373Z",
+  "updated_at": "2026-12-16T05:42:20.427Z",
   "note": "시가총액 20억달러 이상 기업 중 최근 실적 발표 상위 종목. 장전(pre-market) 발표는 D0이, 장후(after-hours) 발표는 D+1이 시장 반응의 핵심 구간입니다. 반응(%)은 D-1 종가 대비 누적 수익률입니다.",
   "min_market_cap": 2000000000,
   "count": 14,
   "items": [
     {
-      "symbol": "AVGO",
-      "name": "Broadcom Inc.",
-      "report_date": "2026-12-09",
-      "report_time": "미상",
-      "market_cap": 1674589370000,
-      "eps": "$3.60",
-      "eps_forecast": "$3.45",
-      "surprise_pct": 4.35,
-      "reaction": {
-        "D-1": 0,
-        "D0": 1.39,
-        "D+1": 3.4,
-        "D+2": 12.42,
-        "D+3": 11.56
-      }
-    },
-    {
       "symbol": "COST",
       "name": "Costco Wholesale Corporation",
       "report_date": "2026-12-10",
       "report_time": "미상",
-      "market_cap": 465505550000,
+      "market_cap": 460037784000,
       "eps": "$4.93",
       "eps_forecast": "$4.92",
       "surprise_pct": 0.2,
@@ -42,11 +25,11 @@
       "symbol": "ORCL",
       "name": "Oracle Corporation",
       "report_date": "2026-12-14",
-      "report_time": "장후",
-      "market_cap": 293846680000,
-      "eps": "$1.95",
+      "report_time": "미상",
+      "market_cap": 298140369000,
+      "eps": "$1.68",
       "eps_forecast": "$1.56",
-      "surprise_pct": null,
+      "surprise_pct": 7.69,
       "reaction": {
         "D-1": 0,
         "D0": 1.46,
@@ -56,28 +39,56 @@
       }
     },
     {
-      "symbol": "ADBE",
-      "name": "Adobe Inc.",
-      "report_date": "2026-12-09",
+      "symbol": "BHP",
+      "name": "BHP Group Limited",
+      "report_date": "2026-12-15",
       "report_time": "미상",
-      "market_cap": 80910787000,
-      "eps": "$5.14",
-      "eps_forecast": "$5.11",
-      "surprise_pct": 0.59,
+      "market_cap": 181143077000,
+      "eps": "N/A",
+      "eps_forecast": "",
+      "surprise_pct": null,
       "reaction": {
         "D-1": 0,
-        "D0": -5.66,
-        "D+1": -7.51,
-        "D+2": -5.75,
-        "D+3": -7.09
+        "D0": null,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
       }
+    },
+    {
+      "symbol": "HEI",
+      "name": "Heico Corporation",
+      "report_date": "2026-12-15",
+      "report_time": "장후",
+      "market_cap": 51010056000,
+      "eps": "$1.33",
+      "eps_forecast": "$1.62",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": null,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "HEI.A",
+      "name": "Heico Corporation",
+      "report_date": "2026-12-15",
+      "report_time": "장후",
+      "market_cap": 51010056000,
+      "eps": "$1.33",
+      "eps_forecast": "",
+      "surprise_pct": null,
+      "reaction": null
     },
     {
       "symbol": "CIEN",
       "name": "Ciena Corporation",
       "report_date": "2026-12-10",
       "report_time": "미상",
-      "market_cap": 34460889000,
+      "market_cap": 35432108000,
       "eps": "$1.60",
       "eps_forecast": "$1.77",
       "surprise_pct": -9.6,
@@ -90,48 +101,31 @@
       }
     },
     {
-      "symbol": "CHWY",
-      "name": "Chewy, Inc.",
-      "report_date": "2026-12-09",
-      "report_time": "미상",
-      "market_cap": 10496387100,
-      "eps": "$0.19",
-      "eps_forecast": "$0.19",
+      "symbol": "NDSN",
+      "name": "Nordson Corporation",
+      "report_date": "2026-12-15",
+      "report_time": "장후",
+      "market_cap": 18075557900,
+      "eps": "$3.03",
+      "eps_forecast": "$3.46",
       "surprise_pct": null,
       "reaction": {
         "D-1": 0,
-        "D0": 28.25,
-        "D+1": 25.33,
-        "D+2": 29.9,
-        "D+3": 33.98
-      }
-    },
-    {
-      "symbol": "CPB",
-      "name": "The Campbell's Company",
-      "report_date": "2026-12-09",
-      "report_time": "미상",
-      "market_cap": 6520570900,
-      "eps": "$0.45",
-      "eps_forecast": "$0.44",
-      "surprise_pct": 2.27,
-      "reaction": {
-        "D-1": 0,
-        "D0": -4.3,
-        "D+1": -3.59,
-        "D+2": -4.38,
-        "D+3": -7.28
+        "D0": null,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
       }
     },
     {
       "symbol": "ABVX",
       "name": "Abivax SA",
       "report_date": "2026-12-14",
-      "report_time": "장후",
-      "market_cap": 6282273300,
-      "eps": "($2.45)",
+      "report_time": "미상",
+      "market_cap": 6218577900,
+      "eps": "($0.93)",
       "eps_forecast": "($1.27)",
-      "surprise_pct": null,
+      "surprise_pct": 26.77,
       "reaction": {
         "D-1": 0,
         "D0": -1.01,
@@ -141,28 +135,11 @@
       }
     },
     {
-      "symbol": "MTN",
-      "name": "Vail Resorts, Inc.",
-      "report_date": "2026-12-09",
-      "report_time": "미상",
-      "market_cap": 4722438700,
-      "eps": "($5.83)",
-      "eps_forecast": "($5.42)",
-      "surprise_pct": -7.56,
-      "reaction": {
-        "D-1": 0,
-        "D0": -0.35,
-        "D+1": -4.16,
-        "D+2": -3.94,
-        "D+3": -4.74
-      }
-    },
-    {
       "symbol": "PL",
       "name": "Planet Labs PBC",
       "report_date": "2026-12-10",
       "report_time": "미상",
-      "market_cap": 4350181400,
+      "market_cap": 4324484100,
       "eps": "($0.05)",
       "eps_forecast": "($0.08)",
       "surprise_pct": 37.5,
@@ -179,7 +156,7 @@
       "name": "Birkenstock Holding plc",
       "report_date": "2026-12-10",
       "report_time": "미상",
-      "market_cap": 4166134020,
+      "market_cap": 4080268540,
       "eps": "$0.60",
       "eps_forecast": "$0.51",
       "surprise_pct": 17.65,
@@ -196,7 +173,7 @@
       "name": "Kenon Holdings Ltd.",
       "report_date": "2026-12-10",
       "report_time": "미상",
-      "market_cap": 3317220610,
+      "market_cap": 3384961540,
       "eps": "$1.13",
       "eps_forecast": "",
       "surprise_pct": null,
@@ -213,7 +190,7 @@
       "name": "National Beverage Corp.",
       "report_date": "2026-12-10",
       "report_time": "미상",
-      "market_cap": 3294322430,
+      "market_cap": 3253131780,
       "eps": "$0.36",
       "eps_forecast": "",
       "surprise_pct": null,
@@ -226,11 +203,28 @@
       }
     },
     {
+      "symbol": "WOR",
+      "name": "Worthington Enterprises, Inc.",
+      "report_date": "2026-12-15",
+      "report_time": "장후",
+      "market_cap": 2720121090,
+      "eps": "$0.65",
+      "eps_forecast": "$0.70",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": null,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
+      }
+    },
+    {
       "symbol": "UEC",
       "name": "Uranium Energy Corp.",
       "report_date": "2026-12-10",
       "report_time": "미상",
-      "market_cap": 2557568000,
+      "market_cap": 2661655040,
       "eps": "($0.09)",
       "eps_forecast": "($0.04)",
       "surprise_pct": -125,

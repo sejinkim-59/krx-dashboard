@@ -4729,7 +4729,7 @@
       "hasPriceData": true,
       "d1": 0.68,
       "d5": -0.45,
-      "d20": null
+      "d20": 2.03
     },
     {
       "engineVersion": "v0.2",
@@ -4748,7 +4748,7 @@
       "hasPriceData": true,
       "d1": 0.39,
       "d5": -5.75,
-      "d20": null
+      "d20": -6.14
     },
     {
       "engineVersion": "v0.2",
@@ -4767,7 +4767,7 @@
       "hasPriceData": true,
       "d1": 2.74,
       "d5": 3.71,
-      "d20": null
+      "d20": -3.95
     },
     {
       "engineVersion": "v0.2",
@@ -4786,7 +4786,7 @@
       "hasPriceData": true,
       "d1": -0.63,
       "d5": -4.22,
-      "d20": null
+      "d20": -7.34
     },
     {
       "engineVersion": "v0.2",
@@ -4805,7 +4805,7 @@
       "hasPriceData": true,
       "d1": -2.01,
       "d5": 3.01,
-      "d20": null
+      "d20": -1
     },
     {
       "engineVersion": "v0.2",
@@ -6533,7 +6533,7 @@
       "priceAtSelection": 276500,
       "hasPriceData": true,
       "d1": 5.61,
-      "d5": null,
+      "d5": -1.08,
       "d20": null
     },
     {
@@ -6552,7 +6552,7 @@
       "priceAtSelection": 31600,
       "hasPriceData": true,
       "d1": -1.27,
-      "d5": null,
+      "d5": -6.17,
       "d20": null
     },
     {
@@ -6571,7 +6571,7 @@
       "priceAtSelection": 26850,
       "hasPriceData": true,
       "d1": -2.61,
-      "d5": null,
+      "d5": -5.59,
       "d20": null
     },
     {
@@ -6590,7 +6590,7 @@
       "priceAtSelection": 20850,
       "hasPriceData": true,
       "d1": 9.11,
-      "d5": null,
+      "d5": -10.84,
       "d20": null
     },
     {
@@ -6609,7 +6609,7 @@
       "priceAtSelection": 62000,
       "hasPriceData": true,
       "d1": -1.29,
-      "d5": null,
+      "d5": 3.55,
       "d20": null
     },
     {
@@ -7007,7 +7007,7 @@
       "marketRegime": "Risk-off",
       "priceAtSelection": 392500,
       "hasPriceData": true,
-      "d1": null,
+      "d1": -2.42,
       "d5": null,
       "d20": null
     },
@@ -7026,7 +7026,7 @@
       "marketRegime": "Risk-off",
       "priceAtSelection": 47000,
       "hasPriceData": true,
-      "d1": null,
+      "d1": -1.28,
       "d5": null,
       "d20": null
     },
@@ -7045,7 +7045,7 @@
       "marketRegime": "Risk-off",
       "priceAtSelection": 51000,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 1.76,
       "d5": null,
       "d20": null
     },
@@ -7064,7 +7064,7 @@
       "marketRegime": "Risk-off",
       "priceAtSelection": 120100,
       "hasPriceData": true,
-      "d1": null,
+      "d1": -6.91,
       "d5": null,
       "d20": null
     },
@@ -7082,6 +7082,101 @@
       "dataCoverage": 77,
       "marketRegime": "Risk-off",
       "priceAtSelection": 206000,
+      "hasPriceData": true,
+      "d1": -2.18,
+      "d5": null,
+      "d20": null
+    },
+    {
+      "engineVersion": "v0.2",
+      "date": "20261216",
+      "symbol": "012330",
+      "name": "현대모비스",
+      "setup": "Market Leader",
+      "bucket": "MARKET_LEADER",
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 41.3,
+      "noveltyScore": 8.8,
+      "pricedInVerdict": "partially_priced_in",
+      "dataCoverage": 77,
+      "marketRegime": "Risk-off",
+      "priceAtSelection": 383000,
+      "hasPriceData": true,
+      "d1": null,
+      "d5": null,
+      "d20": null
+    },
+    {
+      "engineVersion": "v0.2",
+      "date": "20261216",
+      "symbol": "226950",
+      "name": "올릭스",
+      "setup": "Discovery",
+      "bucket": "DISCOVERY",
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 62.9,
+      "noveltyScore": 15.5,
+      "pricedInVerdict": "partially_priced_in",
+      "dataCoverage": 85,
+      "marketRegime": "Risk-off",
+      "priceAtSelection": 111900,
+      "hasPriceData": true,
+      "d1": null,
+      "d5": null,
+      "d20": null
+    },
+    {
+      "engineVersion": "v0.2",
+      "date": "20261216",
+      "symbol": "272450",
+      "name": "진에어",
+      "setup": "Discovery",
+      "bucket": "DISCOVERY",
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 51.9,
+      "noveltyScore": 9,
+      "pricedInVerdict": "partially_priced_in",
+      "dataCoverage": 77,
+      "marketRegime": "Risk-off",
+      "priceAtSelection": 9060,
+      "hasPriceData": true,
+      "d1": null,
+      "d5": null,
+      "d20": null
+    },
+    {
+      "engineVersion": "v0.2",
+      "date": "20261216",
+      "symbol": "448900",
+      "name": "한국피아이엠",
+      "setup": "Event-Driven",
+      "bucket": "EVENT_DRIVEN",
+      "strategy": "Confluence · Trend Confirmation",
+      "score": 42.6,
+      "noveltyScore": 6,
+      "pricedInVerdict": "likely_priced_in",
+      "dataCoverage": 85,
+      "marketRegime": "Risk-off",
+      "priceAtSelection": 82800,
+      "hasPriceData": true,
+      "d1": null,
+      "d5": null,
+      "d20": null
+    },
+    {
+      "engineVersion": "v0.2",
+      "date": "20261216",
+      "symbol": "030200",
+      "name": "KT",
+      "setup": "Inflection",
+      "bucket": "INFLECTION",
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 38.2,
+      "noveltyScore": 10,
+      "pricedInVerdict": "not_yet_priced",
+      "dataCoverage": 77,
+      "marketRegime": "Risk-off",
+      "priceAtSelection": 46400,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
