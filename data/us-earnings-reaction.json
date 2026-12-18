@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:30:32.921Z",
+  "updated_at": "2026-12-18T05:53:28.708Z",
   "note": "시가총액 20억달러 이상 기업 중 최근 실적 발표 상위 종목. 장전(pre-market) 발표는 D0이, 장후(after-hours) 발표는 D+1이 시장 반응의 핵심 구간입니다. 반응(%)은 D-1 종가 대비 누적 수익률입니다.",
   "min_market_cap": 2000000000,
   "count": 20,
@@ -10,6 +10,7 @@
       "report_date": "2026-12-17",
       "report_time": "장후",
       "market_cap": 908226790000,
+      "eps": "$4.61",
       "eps_forecast": "$38.22",
       "surprise_pct": null,
       "reaction": {
@@ -43,6 +44,7 @@
       "report_date": "2026-12-17",
       "report_time": "장전",
       "market_cap": 148199981000,
+      "eps": "$3.94",
       "eps_forecast": "$3.90",
       "surprise_pct": null,
       "reaction": {
@@ -59,6 +61,7 @@
       "report_date": "2026-12-17",
       "report_time": "장전",
       "market_cap": 86399566000,
+      "eps": "$1.21",
       "eps_forecast": "$1.36",
       "surprise_pct": null,
       "reaction": {
@@ -75,6 +78,7 @@
       "report_date": "2026-12-17",
       "report_time": "장후",
       "market_cap": 49891525000,
+      "eps": "$0.53",
       "eps_forecast": "$0.36",
       "surprise_pct": null,
       "reaction": {
@@ -181,6 +185,7 @@
       "report_date": "2026-12-17",
       "report_time": "장전",
       "market_cap": 16195673100,
+      "eps": "$1.10",
       "eps_forecast": "$0.95",
       "surprise_pct": null,
       "reaction": {
@@ -214,6 +219,7 @@
       "report_date": "2026-12-17",
       "report_time": "장전",
       "market_cap": 10669488100,
+      "eps": "$4.51",
       "eps_forecast": "$5.03",
       "surprise_pct": null,
       "reaction": {
@@ -247,6 +253,7 @@
       "report_date": "2026-12-17",
       "report_time": "장전",
       "market_cap": 7014813700,
+      "eps": "$0.51",
       "eps_forecast": "$0.40",
       "surprise_pct": null,
       "reaction": {
@@ -263,6 +270,7 @@
       "report_date": "2026-12-17",
       "report_time": "장후",
       "market_cap": 6716932100,
+      "eps": "$0.04",
       "eps_forecast": "$0.04",
       "surprise_pct": null,
       "reaction": {
@@ -287,7 +295,7 @@
         "D0": -1.01,
         "D+1": 7.37,
         "D+2": 5.57,
-        "D+3": 10.1
+        "D+3": null
       }
     },
     {
