@@ -4919,7 +4919,7 @@
       "hasPriceData": true,
       "d1": 1.25,
       "d5": 11.92,
-      "d20": null
+      "d20": 23.84
     },
     {
       "engineVersion": "v0.2",
@@ -4938,7 +4938,7 @@
       "hasPriceData": true,
       "d1": -7.07,
       "d5": -11.21,
-      "d20": null
+      "d20": -11.55
     },
     {
       "engineVersion": "v0.2",
@@ -4957,7 +4957,7 @@
       "hasPriceData": true,
       "d1": -5.01,
       "d5": 0.97,
-      "d20": null
+      "d20": -21.28
     },
     {
       "engineVersion": "v0.2",
@@ -4976,7 +4976,7 @@
       "hasPriceData": true,
       "d1": -4.49,
       "d5": -1.12,
-      "d20": null
+      "d20": -8.29
     },
     {
       "engineVersion": "v0.2",
@@ -6723,7 +6723,7 @@
       "priceAtSelection": 216000,
       "hasPriceData": true,
       "d1": 1.16,
-      "d5": null,
+      "d5": 0.93,
       "d20": null
     },
     {
@@ -6742,7 +6742,7 @@
       "priceAtSelection": 86600,
       "hasPriceData": true,
       "d1": 4.5,
-      "d5": null,
+      "d5": 0.92,
       "d20": null
     },
     {
@@ -6761,7 +6761,7 @@
       "priceAtSelection": 210000,
       "hasPriceData": true,
       "d1": 2.14,
-      "d5": null,
+      "d5": -3.57,
       "d20": null
     },
     {
@@ -6780,7 +6780,7 @@
       "priceAtSelection": 19820,
       "hasPriceData": true,
       "d1": -5.2,
-      "d5": null,
+      "d5": 10.75,
       "d20": null
     },
     {
@@ -6799,7 +6799,7 @@
       "priceAtSelection": 200500,
       "hasPriceData": true,
       "d1": 1.75,
-      "d5": null,
+      "d5": -1.2,
       "d20": null
     },
     {
@@ -7197,7 +7197,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 989000,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 0,
       "d5": null,
       "d20": null
     },
@@ -7216,7 +7216,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 236500,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 0.63,
       "d5": null,
       "d20": null
     },
@@ -7235,7 +7235,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 17200,
       "hasPriceData": true,
-      "d1": null,
+      "d1": -3.84,
       "d5": null,
       "d20": null
     },
@@ -7254,7 +7254,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 45950,
       "hasPriceData": true,
-      "d1": null,
+      "d1": -1.09,
       "d5": null,
       "d20": null
     },
@@ -7273,24 +7273,24 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 156200,
       "hasPriceData": true,
-      "d1": null,
+      "d1": -1.34,
       "d5": null,
       "d20": null
     },
     {
       "engineVersion": "v0.2",
       "date": "20261218",
-      "symbol": "267260",
-      "name": "HD현대일렉트릭",
+      "symbol": "009150",
+      "name": "삼성전기",
       "setup": "Market Leader",
       "bucket": "MARKET_LEADER",
       "strategy": "Flow Confirmed",
-      "score": 35.7,
-      "noveltyScore": 5.5,
+      "score": 39,
+      "noveltyScore": 4,
       "pricedInVerdict": "partially_priced_in",
       "dataCoverage": 77,
       "marketRegime": "Risk-on",
-      "priceAtSelection": 551000,
+      "priceAtSelection": 989000,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -7303,13 +7303,13 @@
       "name": "키움증권",
       "setup": "Discovery",
       "bucket": "DISCOVERY",
-      "strategy": "Confluence · New Change",
-      "score": 39.9,
-      "noveltyScore": 15,
+      "strategy": "Confluence · Trend Confirmation",
+      "score": 41.2,
+      "noveltyScore": 13,
       "pricedInVerdict": "partially_priced_in",
       "dataCoverage": 77,
       "marketRegime": "Risk-on",
-      "priceAtSelection": 232500,
+      "priceAtSelection": 238000,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -7322,13 +7322,13 @@
       "name": "KT",
       "setup": "Discovery",
       "bucket": "DISCOVERY",
-      "strategy": "Event Driven",
-      "score": 15.6,
-      "noveltyScore": 3.6,
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 26,
+      "noveltyScore": 7.6,
       "pricedInVerdict": "not_yet_priced",
       "dataCoverage": 77,
       "marketRegime": "Risk-on",
-      "priceAtSelection": 45700,
+      "priceAtSelection": 45450,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -7342,12 +7342,12 @@
       "setup": "Event-Driven",
       "bucket": "EVENT_DRIVEN",
       "strategy": "Confluence · Trend Confirmation",
-      "score": 48.5,
+      "score": 40.2,
       "noveltyScore": 8,
       "pricedInVerdict": "likely_priced_in",
       "dataCoverage": 85,
       "marketRegime": "Risk-on",
-      "priceAtSelection": 92700,
+      "priceAtSelection": 90800,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -7356,17 +7356,17 @@
     {
       "engineVersion": "v0.2",
       "date": "20261218",
-      "symbol": "036930",
-      "name": "주성엔지니어링",
+      "symbol": "005830",
+      "name": "DB손해보험",
       "setup": "Inflection",
       "bucket": "INFLECTION",
       "strategy": "Flow Confirmed",
-      "score": 35.1,
-      "noveltyScore": 10,
+      "score": 33.8,
+      "noveltyScore": 13,
       "pricedInVerdict": "not_yet_priced",
       "dataCoverage": 77,
       "marketRegime": "Risk-on",
-      "priceAtSelection": 154100,
+      "priceAtSelection": 166700,
       "hasPriceData": true,
       "d1": null,
       "d5": null,

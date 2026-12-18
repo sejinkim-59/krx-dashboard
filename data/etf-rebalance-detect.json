@@ -1,8 +1,82 @@
 {
-  "updated_at": "2026-12-17T21:07:49.181Z",
+  "updated_at": "2026-12-18T00:36:56.437Z",
   "note": "국내 섹터·테마 ETF 상위 25종목의 전일 스냅샷 대비 구성종목 변화 감지. 신규 편입·편출 종목과 비중 1.5%p 이상 변동 종목을 표시합니다. (첫 실행 시에는 비교 대상이 없어 결과가 비어있습니다)",
   "universe_size": 25,
   "has_baseline": true,
-  "changed_etf_count": 0,
-  "items": []
+  "changed_etf_count": 2,
+  "items": [
+    {
+      "code": "0061Z0",
+      "name": "RISE 단기특수은행채액티브",
+      "trd_dt": "2026-12-17",
+      "prev_trd_dt": "2026-12-16",
+      "added": [
+        {
+          "name": "신한카드 20260724-153-25",
+          "weight": null
+        },
+        {
+          "name": "아이엠증권 20261216-1-26(단)",
+          "weight": null
+        }
+      ],
+      "removed": [
+        {
+          "name": "메리츠금융지주 20260916-91-1(단)",
+          "weight": null
+        },
+        {
+          "name": "아이비케이투자증권 20261215-1-10(단)",
+          "weight": null
+        },
+        {
+          "name": "아이엠증권 20261215-1-24(단)",
+          "weight": null
+        },
+        {
+          "name": "한국투자증권 20251217-364-110",
+          "weight": null
+        },
+        {
+          "name": "한국투자증권 20251217-364-111",
+          "weight": null
+        },
+        {
+          "name": "한국투자증권 20251217-364-97",
+          "weight": null
+        },
+        {
+          "name": "한화투자증권 20251217-364-13",
+          "weight": null
+        },
+        {
+          "name": "현대차증권 20251217-364-9",
+          "weight": null
+        }
+      ],
+      "changed": []
+    },
+    {
+      "code": "488080",
+      "name": "TIGER 반도체TOP10레버리지",
+      "trd_dt": "2026-12-17",
+      "prev_trd_dt": "2026-12-16",
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "name": "원화현금",
+          "prev_weight": -45.93,
+          "curr_weight": -49.31,
+          "delta": -3.38
+        },
+        {
+          "name": "TIGER 반도체TOP10",
+          "prev_weight": 35.73,
+          "curr_weight": 37.97,
+          "delta": 2.24
+        }
+      ]
+    }
+  ]
 }
