@@ -1,54 +1,54 @@
 {
-  "updated_at": "2026-12-18T12:09:55.494Z",
-  "summary": "전일 미국 증시는 S&P500 3.19% 상승, 나스닥 4.14% 상승, 다우 2.21% 상승으로 마감했습니다.",
+  "updated_at": "2026-12-18T17:55:35.002Z",
+  "summary": "전일 미국 증시는 S&P500 1.24% 상승, 나스닥 1.25% 상승, 다우 1.33% 상승으로 마감했습니다. VIX는 하락하며 위험선호 심리가 회복됐습니다.",
   "instruments": [
     {
       "symbol": "^GSPC",
       "label": "S&P 500",
-      "last": 7196.60009765625,
-      "change_pct": 3.19
+      "last": 7285.8701171875,
+      "change_pct": 1.24
     },
     {
       "symbol": "^IXIC",
       "label": "나스닥종합",
-      "last": 24420.1796875,
-      "change_pct": 4.14
+      "last": 24726.23046875,
+      "change_pct": 1.25
     },
     {
       "symbol": "^DJI",
       "label": "다우존스",
-      "last": 48973.7890625,
-      "change_pct": 2.21
+      "last": 49625.8515625,
+      "change_pct": 1.33
     },
     {
       "symbol": "^VIX",
       "label": "VIX(변동성지수)",
-      "last": 20.809999465942383,
-      "change_pct": 2.11
+      "last": 18.010000228881836,
+      "change_pct": -11.63
     },
     {
       "symbol": "^TNX",
       "label": "美 10년물 국채금리",
-      "last": 4.9710001945495605,
-      "change_pct": 1.55
+      "last": 4.9830002784729,
+      "change_pct": 0.24
     },
     {
       "symbol": "KRW=X",
       "label": "원/달러 환율",
-      "last": 1346.280029296875,
-      "change_pct": -0.51
+      "last": 1341.6500244140625,
+      "change_pct": -0.85
     },
     {
       "symbol": "CL=F",
       "label": "WTI 원유",
-      "last": 80.20999908447266,
-      "change_pct": -1.59
+      "last": 81.16999816894531,
+      "change_pct": -0.42
     },
     {
       "symbol": "GC=F",
       "label": "금 선물",
-      "last": 3666.10009765625,
-      "change_pct": -1.83
+      "last": 3673.199951171875,
+      "change_pct": -1.64
     }
   ]
 }
