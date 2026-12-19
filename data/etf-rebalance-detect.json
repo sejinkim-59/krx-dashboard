@@ -1,8 +1,105 @@
 {
-  "updated_at": "2026-12-18T21:51:55.055Z",
+  "updated_at": "2026-12-19T01:14:22.903Z",
   "note": "국내 섹터·테마 ETF 상위 25종목의 전일 스냅샷 대비 구성종목 변화 감지. 신규 편입·편출 종목과 비중 1.5%p 이상 변동 종목을 표시합니다. (첫 실행 시에는 비교 대상이 없어 결과가 비어있습니다)",
   "universe_size": 25,
   "has_baseline": true,
-  "changed_etf_count": 0,
-  "items": []
+  "changed_etf_count": 3,
+  "items": [
+    {
+      "code": "0177R0",
+      "name": "TIGER 반도체TOP10커버드콜액티브",
+      "trd_dt": "2026-12-18",
+      "prev_trd_dt": "2026-12-17",
+      "added": [
+        {
+          "name": "코스피위클리M C 2612W3   800.0",
+          "weight": null
+        },
+        {
+          "name": "코스피위클리M C 2612W3   810.0",
+          "weight": null
+        },
+        {
+          "name": "코스피위클리M C 2612W3   820.0",
+          "weight": null
+        }
+      ],
+      "removed": [
+        {
+          "name": "코스피위클리 C 2612W3   800.0",
+          "weight": null
+        },
+        {
+          "name": "코스피위클리 C 2612W3   810.0",
+          "weight": null
+        }
+      ],
+      "changed": []
+    },
+    {
+      "code": "0061Z0",
+      "name": "RISE 단기특수은행채액티브",
+      "trd_dt": "2026-12-18",
+      "prev_trd_dt": "2026-12-17",
+      "added": [
+        {
+          "name": "신한투자증권 20260626-181-37",
+          "weight": null
+        },
+        {
+          "name": "아이비케이캐피탈 20260824-128-11",
+          "weight": null
+        },
+        {
+          "name": "아이엠증권 20261217-1-28(단)",
+          "weight": null
+        },
+        {
+          "name": "키움에프앤아이 20251222-364-17",
+          "weight": null
+        }
+      ],
+      "removed": [
+        {
+          "name": "아이엠증권 20261216-1-26(단)",
+          "weight": null
+        }
+      ],
+      "changed": []
+    },
+    {
+      "code": "488080",
+      "name": "TIGER 반도체TOP10레버리지",
+      "trd_dt": "2026-12-18",
+      "prev_trd_dt": "2026-12-17",
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "name": "원화현금",
+          "prev_weight": -49.31,
+          "curr_weight": -46.8,
+          "delta": 2.51
+        },
+        {
+          "name": "삼성전자",
+          "prev_weight": 33.89,
+          "curr_weight": 31.64,
+          "delta": -2.25
+        },
+        {
+          "name": "SK하이닉스",
+          "prev_weight": 36.76,
+          "curr_weight": 34.52,
+          "delta": -2.24
+        },
+        {
+          "name": "SK스퀘어",
+          "prev_weight": 30.61,
+          "curr_weight": 28.43,
+          "delta": -2.18
+        }
+      ]
+    }
+  ]
 }
