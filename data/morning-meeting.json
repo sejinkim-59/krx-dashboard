@@ -1,6 +1,6 @@
 {
-  "date": "20261219",
-  "generated_at": "2026-12-19T13:14:50.828Z",
+  "date": "20261220",
+  "generated_at": "2026-12-19T17:46:23.752Z",
   "engineVersion": "v0.2",
   "objective": "NEW INFORMATION + CHANGE + CATALYST + CONFIRMATION — 오늘 새롭게 연구할 가치가 생긴 종목을 조기 발견",
   "methodologyNote": "시장/섹터 상대강도는 공식 지수가 아니라 가격 데이터 보유 종목의 동일가중 평균(proxy)입니다. Earnings/Revision Factor는 컨센서스 Provider 미연결로 항상 제외(MISSING_DATA)됩니다. 시총 순위는 KIS 시세를 조회한 종목(관심종목 + Discovery 추가조회) 안에서의 순위입니다. 수급 전환의 발생 시점은 \"최근 3거래일 vs 직전 5거래일\" 창 비교라 일 단위 날짜가 아닌 창 단위입니다. 종목 단위로 연결되지 않은 Catalyst: Investor Relations 일정, Large Contract(단일판매·공급계약), Index Rebalancing (정기변경 월 주기만 수집, 종목별 편입·편출 예고 없음), Major Customer Event, Policy Event, Share Cancellation(소각).",
@@ -23,7 +23,7 @@
     "technicalCoverageCount": 110,
     "discoveryPreScreenCount": 359,
     "discoveryEnrichedCount": 60,
-    "signalCount": 101,
+    "signalCount": 102,
     "passedRiskCount": 40,
     "rejectedCount": 0
   },
@@ -32,7 +32,7 @@
       "bucket": "MARKET_LEADER",
       "label": "Market Leader",
       "requested": 1,
-      "qualifiedCount": 8,
+      "qualifiedCount": 7,
       "picks": [
         {
           "symbol": "009150",
@@ -130,7 +130,7 @@
       "bucket": "DISCOVERY",
       "label": "Discovery",
       "requested": 2,
-      "qualifiedCount": 25,
+      "qualifiedCount": 26,
       "picks": [
         {
           "symbol": "039490",
@@ -342,7 +342,7 @@
       "bucket": "EVENT_DRIVEN",
       "label": "Event-Driven",
       "requested": 1,
-      "qualifiedCount": 4,
+      "qualifiedCount": 3,
       "picks": [
         {
           "symbol": "448900",
@@ -1165,51 +1165,6 @@
       ]
     },
     {
-      "symbol": "329180",
-      "name": "HD현대중공업",
-      "sector": "운송장비·부품",
-      "bucket": null,
-      "strategy": "Confluence · Trend Confirmation",
-      "score": 32.7,
-      "discoveryScore": 32.7,
-      "dataCoverage": 77,
-      "confidence": "Normal",
-      "independentConfirmations": 3,
-      "confirmationSources": [
-        "price",
-        "event"
-      ],
-      "newSignalCount": 3,
-      "tier": 1,
-      "marketCapRank": 20,
-      "isLargeCap": true,
-      "whatChanged": [
-        "종가가 MA20 위로 회복 (2026-12-08, 8거래일 전)",
-        "거래량 20일 평균 대비 2.4배로 급증 (2026-12-18, 0거래일 전)",
-        "새 정보: 실적 공시(20261216) 후 누적 +3.4% (2거래일 전)"
-      ],
-      "pricedInVerdict": "partially_priced_in",
-      "gateFails": [],
-      "risk": {
-        "decision": "PASS",
-        "reason": "특이 리스크 없음"
-      },
-      "topEvidence": "종가가 MA20 위로 회복 (2026-12-08, 8거래일 전)",
-      "scoreBreakdown": [
-        "Novelty 6.8/25",
-        "Catalyst 2.4/12",
-        "Technical 12/15",
-        "Flow 0/15",
-        "Relative Strength 4/10"
-      ],
-      "signalTypes": [
-        "Leader 후보",
-        "Novelty",
-        "Technical",
-        "Catalyst"
-      ]
-    },
-    {
       "symbol": "448900",
       "name": "한국피아이엠",
       "sector": "운송장비·부품",
@@ -1679,7 +1634,7 @@
       ],
       "newSignalCount": 3,
       "tier": 2,
-      "marketCapRank": 33,
+      "marketCapRank": 32,
       "isLargeCap": false,
       "whatChanged": [
         "종가가 MA20 위로 회복 (2026-12-16, 2거래일 전)",
@@ -1724,7 +1679,7 @@
       ],
       "newSignalCount": 2,
       "tier": 2,
-      "marketCapRank": 25,
+      "marketCapRank": 24,
       "isLargeCap": true,
       "whatChanged": [
         "거래량 20일 평균 대비 2.1배로 급증 (2026-12-10, 6거래일 전)",
@@ -2012,6 +1967,51 @@
         "Novelty",
         "Technical",
         "Flow"
+      ]
+    },
+    {
+      "symbol": "052690",
+      "name": "한전기술",
+      "sector": "일반서비스",
+      "bucket": null,
+      "strategy": "Confluence · Trend Confirmation",
+      "score": 41.6,
+      "discoveryScore": 33.6,
+      "dataCoverage": 77,
+      "confidence": "Normal",
+      "independentConfirmations": 4,
+      "confirmationSources": [
+        "price",
+        "flow"
+      ],
+      "newSignalCount": 2,
+      "tier": 2,
+      "marketCapRank": 71,
+      "isLargeCap": false,
+      "whatChanged": [
+        "거래량 20일 평균 대비 2.7배로 급증 (2026-12-18, 0거래일 전)",
+        "기관합계 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 기관합계 매수 전환을 5일 수익률 +11.7%, 거래량 2.7배가 확인)"
+      ],
+      "pricedInVerdict": "partially_priced_in",
+      "gateFails": [],
+      "risk": {
+        "decision": "PASS",
+        "reason": "특이 리스크 없음"
+      },
+      "topEvidence": "거래량 20일 평균 대비 2.7배로 급증 (2026-12-18, 0거래일 전)",
+      "scoreBreakdown": [
+        "Novelty 9/25",
+        "Catalyst 0/12",
+        "Technical 9/15",
+        "Flow 7/15",
+        "Relative Strength 7/10"
+      ],
+      "signalTypes": [
+        "Discovery 후보",
+        "Novelty",
+        "Technical",
+        "Flow",
+        "Relative Strength"
       ]
     }
   ]
