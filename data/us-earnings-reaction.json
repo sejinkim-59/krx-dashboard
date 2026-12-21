@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T22:49:57.929Z",
+  "updated_at": "2026-12-21T01:59:31.538Z",
   "note": "시가총액 20억달러 이상 기업 중 최근 실적 발표 상위 종목. 장전(pre-market) 발표는 D0이, 장후(after-hours) 발표는 D+1이 시장 반응의 핵심 구간입니다. 반응(%)은 D-1 종가 대비 누적 수익률입니다.",
   "min_market_cap": 2000000000,
-  "count": 22,
+  "count": 20,
   "items": [
     {
       "symbol": "MU",
@@ -19,23 +19,6 @@
         "D+1": 0.57,
         "D+2": null,
         "D+3": null
-      }
-    },
-    {
-      "symbol": "ORCL",
-      "name": "Oracle Corporation",
-      "report_date": "2026-12-14",
-      "report_time": "미상",
-      "market_cap": 376765022000,
-      "eps": "$1.68",
-      "eps_forecast": "$1.56",
-      "surprise_pct": 7.69,
-      "reaction": {
-        "D-1": 0,
-        "D0": 1.46,
-        "D+1": 11.46,
-        "D+2": 15.68,
-        "D+3": 23.49
       }
     },
     {
@@ -296,23 +279,6 @@
         "D+1": 21.91,
         "D+2": null,
         "D+3": null
-      }
-    },
-    {
-      "symbol": "ABVX",
-      "name": "Abivax SA",
-      "report_date": "2026-12-14",
-      "report_time": "미상",
-      "market_cap": 6916608500,
-      "eps": "($0.93)",
-      "eps_forecast": "($1.27)",
-      "surprise_pct": 26.77,
-      "reaction": {
-        "D-1": 0,
-        "D0": -1.01,
-        "D+1": 7.37,
-        "D+2": 5.57,
-        "D+3": 10.1
       }
     },
     {

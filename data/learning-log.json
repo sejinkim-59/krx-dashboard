@@ -5147,7 +5147,7 @@
       "hasPriceData": true,
       "d1": 1.93,
       "d5": 11.07,
-      "d20": null
+      "d20": 21.62
     },
     {
       "engineVersion": "v0.2",
@@ -5166,7 +5166,7 @@
       "hasPriceData": true,
       "d1": -0.19,
       "d5": -1.48,
-      "d20": null
+      "d20": -5.01
     },
     {
       "engineVersion": "v0.2",
@@ -5185,7 +5185,7 @@
       "hasPriceData": true,
       "d1": 1.2,
       "d5": 6.67,
-      "d20": null
+      "d20": -15.74
     },
     {
       "engineVersion": "v0.2",
@@ -5204,7 +5204,7 @@
       "hasPriceData": true,
       "d1": 1.76,
       "d5": 4.4,
-      "d20": null
+      "d20": -3.79
     },
     {
       "engineVersion": "v0.2",
@@ -6913,7 +6913,7 @@
       "priceAtSelection": 390500,
       "hasPriceData": true,
       "d1": 0.51,
-      "d5": null,
+      "d5": 14.21,
       "d20": null
     },
     {
@@ -6932,7 +6932,7 @@
       "priceAtSelection": 82500,
       "hasPriceData": true,
       "d1": 2.18,
-      "d5": null,
+      "d5": -2.3,
       "d20": null
     },
     {
@@ -6951,7 +6951,7 @@
       "priceAtSelection": 18850,
       "hasPriceData": true,
       "d1": -4.67,
-      "d5": null,
+      "d5": -6.37,
       "d20": null
     },
     {
@@ -6970,7 +6970,7 @@
       "priceAtSelection": 278000,
       "hasPriceData": true,
       "d1": -1.62,
-      "d5": null,
+      "d5": 0,
       "d20": null
     },
     {
@@ -6989,7 +6989,7 @@
       "priceAtSelection": 207000,
       "hasPriceData": true,
       "d1": -0.48,
-      "d5": null,
+      "d5": -5.41,
       "d20": null
     },
     {
@@ -7292,7 +7292,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 980000,
       "hasPriceData": true,
-      "d1": null,
+      "d1": -0.05,
       "d5": null,
       "d20": null
     },
@@ -7311,7 +7311,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 240500,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 2.29,
       "d5": null,
       "d20": null
     },
@@ -7330,7 +7330,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 46050,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 1.41,
       "d5": null,
       "d20": null
     },
@@ -7349,7 +7349,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 88900,
       "hasPriceData": true,
-      "d1": null,
+      "d1": -2.92,
       "d5": null,
       "d20": null
     },
@@ -7368,7 +7368,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 3860,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 0.91,
       "d5": null,
       "d20": null
     },
@@ -7565,17 +7565,17 @@
     {
       "engineVersion": "v0.2",
       "date": "20261221",
-      "symbol": "009150",
-      "name": "삼성전기",
+      "symbol": "032830",
+      "name": "삼성생명",
       "setup": "Market Leader",
       "bucket": "MARKET_LEADER",
-      "strategy": "Flow Confirmed",
-      "score": 39,
-      "noveltyScore": 4,
+      "strategy": "Confluence · New Change",
+      "score": 61.7,
+      "noveltyScore": 21.5,
       "pricedInVerdict": "partially_priced_in",
       "dataCoverage": 77,
       "marketRegime": "Risk-on",
-      "priceAtSelection": 977000,
+      "priceAtSelection": 270500,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -7594,7 +7594,7 @@
       "pricedInVerdict": "partially_priced_in",
       "dataCoverage": 77,
       "marketRegime": "Risk-on",
-      "priceAtSelection": 236500,
+      "priceAtSelection": 246000,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -7613,7 +7613,7 @@
       "pricedInVerdict": "not_yet_priced",
       "dataCoverage": 77,
       "marketRegime": "Risk-on",
-      "priceAtSelection": 45850,
+      "priceAtSelection": 46700,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -7627,12 +7627,12 @@
       "setup": "Event-Driven",
       "bucket": "EVENT_DRIVEN",
       "strategy": "Confluence · Trend Confirmation",
-      "score": 40.2,
-      "noveltyScore": 8,
+      "score": 37.9,
+      "noveltyScore": 6,
       "pricedInVerdict": "likely_priced_in",
       "dataCoverage": 85,
       "marketRegime": "Risk-on",
-      "priceAtSelection": 88900,
+      "priceAtSelection": 86300,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -7641,17 +7641,17 @@
     {
       "engineVersion": "v0.2",
       "date": "20261221",
-      "symbol": "088350",
-      "name": "한화생명",
+      "symbol": "356860",
+      "name": "티엘비",
       "setup": "Inflection",
       "bucket": "INFLECTION",
-      "strategy": "New Change",
-      "score": 36.4,
-      "noveltyScore": 15,
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 46.2,
+      "noveltyScore": 10.6,
       "pricedInVerdict": "not_yet_priced",
       "dataCoverage": 77,
       "marketRegime": "Risk-on",
-      "priceAtSelection": 3845,
+      "priceAtSelection": 44700,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
