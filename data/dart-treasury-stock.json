@@ -1,10 +1,22 @@
 {
-  "updated_at": "2026-12-23T07:41:36.918Z",
+  "updated_at": "2026-12-23T15:35:55.804Z",
   "range": {
-    "from": "20261209",
-    "to": "20261223"
+    "from": "20261210",
+    "to": "20261224"
   },
   "items": [
+    {
+      "corp_name": "그린플러스",
+      "stock_code": "186230",
+      "rcept_no": "20261223000709",
+      "rcept_dt": "20261223",
+      "type": "취득",
+      "period_start": "2026년 12월 29일",
+      "period_end": "2026년 12월 29일",
+      "purpose": "상환전환우선주 상환에 따른 자기주식 취득",
+      "method": "장외 직접매수",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000709"
+    },
     {
       "corp_name": "와이엠텍",
       "stock_code": "273640",
@@ -16,6 +28,30 @@
       "purpose": "주주가치 제고 및 주가안정화",
       "method": "코스닥 시장을 통한 장내 직접 취득",
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000126"
+    },
+    {
+      "corp_name": "한화솔루션",
+      "stock_code": "009830",
+      "rcept_no": "20261223000695",
+      "rcept_dt": "20261223",
+      "type": "처분",
+      "period_start": "2027년 01월 05일",
+      "period_end": "2027년 02월 26일",
+      "purpose": "주식기준보상(RSU제도)에 따른 주식의 지급",
+      "method": null,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000695"
+    },
+    {
+      "corp_name": "SK증권",
+      "stock_code": "001510",
+      "rcept_no": "20261223000667",
+      "rcept_dt": "20261223",
+      "type": "처분",
+      "period_start": "2026년 12월 28일",
+      "period_end": "2026년 12월 28일",
+      "purpose": "직원 대상 자기주식 지급",
+      "method": null,
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000667"
     },
     {
       "corp_name": "한화에어로스페이스",
@@ -580,66 +616,6 @@
       "purpose": "임원 성과보상 지급",
       "method": null,
       "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000443"
-    },
-    {
-      "corp_name": "미원홀딩스",
-      "stock_code": "107590",
-      "rcept_no": "20261209800262",
-      "rcept_dt": "20261209",
-      "type": "취득",
-      "period_start": null,
-      "period_end": null,
-      "purpose": null,
-      "method": null,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800262"
-    },
-    {
-      "corp_name": "동남합성",
-      "stock_code": "023450",
-      "rcept_no": "20261209000147",
-      "rcept_dt": "20261209",
-      "type": "취득",
-      "period_start": "2026년 12월 10일",
-      "period_end": "2027년 03월 09일",
-      "purpose": "소각 및 우리사주조합 양도",
-      "method": "유가증권시장을 통한 매수",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000147"
-    },
-    {
-      "corp_name": "플래티어",
-      "stock_code": "367000",
-      "rcept_no": "20261209000506",
-      "rcept_dt": "20261209",
-      "type": "처분",
-      "period_start": "2026년 12월 10일",
-      "period_end": "2026년 12월 31일",
-      "purpose": "RSU 지급에 따른 자기주식의 교부",
-      "method": null,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000506"
-    },
-    {
-      "corp_name": "케이씨피드",
-      "stock_code": "025880",
-      "rcept_no": "20261209000330",
-      "rcept_dt": "20261209",
-      "type": "처분",
-      "period_start": "2026년 12월 15일",
-      "period_end": "2026년 12월 24일",
-      "purpose": "직원 주식보상 지급(RSA, 양도제한조건부주식)",
-      "method": null,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000330"
-    },
-    {
-      "corp_name": "하이젠알앤엠",
-      "stock_code": "160190",
-      "rcept_no": "20261209000289",
-      "rcept_dt": "20261209",
-      "type": "처분",
-      "period_start": "2026년 12월 21일",
-      "period_end": "2026년 12월 31일",
-      "purpose": "주식기준보상으로써 양도제한조건부주식(RSU) 부여에 따른 자기주식 교부",
-      "method": null,
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000289"
     }
   ]
 }
