@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-22T15:20:06.473Z",
+  "updated_at": "2026-12-23T01:22:43.802Z",
   "note": "시가총액 20억달러 이상 기업 중 최근 실적 발표 상위 종목. 장전(pre-market) 발표는 D0이, 장후(after-hours) 발표는 D+1이 시장 반응의 핵심 구간입니다. 반응(%)은 D-1 종가 대비 누적 수익률입니다.",
   "min_market_cap": 2000000000,
-  "count": 16,
+  "count": 13,
   "items": [
     {
       "symbol": "MU",
       "name": "Micron Technology, Inc.",
       "report_date": "2026-12-17",
       "report_time": "미상",
-      "market_cap": 913414750000,
+      "market_cap": 904524070000,
       "eps": "$39.65",
       "eps_forecast": "$38.23",
       "surprise_pct": 3.71,
@@ -18,7 +18,7 @@
         "D0": 7.24,
         "D+1": 0.57,
         "D+2": -0.22,
-        "D+3": -3.87
+        "D+3": null
       }
     },
     {
@@ -26,7 +26,7 @@
       "name": "Accenture plc",
       "report_date": "2026-12-17",
       "report_time": "미상",
-      "market_cap": 149054718000,
+      "market_cap": 146746606000,
       "eps": "$4.06",
       "eps_forecast": "$3.90",
       "surprise_pct": 4.1,
@@ -35,7 +35,23 @@
         "D0": -3.13,
         "D+1": 0.57,
         "D+2": -0.99,
-        "D+3": 1.04
+        "D+3": null
+      }
+    },
+    {
+      "symbol": "BHP",
+      "name": "BHP Group Limited",
+      "report_date": "2026-12-22",
+      "report_time": "미상",
+      "market_cap": 95178826000,
+      "eps_forecast": "",
+      "surprise_pct": null,
+      "reaction": {
+        "D-1": 0,
+        "D0": null,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
       }
     },
     {
@@ -43,7 +59,7 @@
       "name": "Cintas Corporation",
       "report_date": "2026-12-17",
       "report_time": "미상",
-      "market_cap": 89139388000,
+      "market_cap": 88571568000,
       "eps": "$1.41",
       "eps_forecast": "$1.36",
       "surprise_pct": 3.68,
@@ -52,7 +68,7 @@
         "D0": 3.58,
         "D+1": 3.17,
         "D+2": 2.51,
-        "D+3": 3.64
+        "D+3": null
       }
     },
     {
@@ -60,7 +76,7 @@
       "name": "Nike, Inc.",
       "report_date": "2026-12-17",
       "report_time": "미상",
-      "market_cap": 47158555000,
+      "market_cap": 48109154000,
       "eps": "$0.37",
       "eps_forecast": "$0.36",
       "surprise_pct": 2.78,
@@ -69,7 +85,7 @@
         "D0": 1.25,
         "D+1": -5.48,
         "D+2": -3.57,
-        "D+3": -4.17
+        "D+3": null
       }
     },
     {
@@ -85,25 +101,24 @@
         "D-1": 0,
         "D0": 6.51,
         "D+1": 5.96,
-        "D+2": 4.36,
+        "D+2": null,
         "D+3": null
       }
     },
     {
-      "symbol": "JBL",
-      "name": "Jabil Inc.",
-      "report_date": "2026-12-16",
-      "report_time": "미상",
-      "market_cap": 31968800800,
-      "eps": "$4.41",
-      "eps_forecast": "$3.54",
-      "surprise_pct": 24.58,
+      "symbol": "PAYX",
+      "name": "Paychex, Inc.",
+      "report_date": "2026-12-22",
+      "report_time": "장전",
+      "market_cap": 38253662000,
+      "eps_forecast": "$1.29",
+      "surprise_pct": null,
       "reaction": {
         "D-1": 0,
-        "D0": 20.99,
-        "D+1": 29.65,
-        "D+2": 31.74,
-        "D+3": 31.11
+        "D0": null,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
       }
     },
     {
@@ -119,7 +134,7 @@
         "D-1": 0,
         "D0": 5.99,
         "D+1": 4.44,
-        "D+2": 5.6,
+        "D+2": null,
         "D+3": null
       }
     },
@@ -128,7 +143,7 @@
       "name": "General Mills, Inc.",
       "report_date": "2026-12-17",
       "report_time": "미상",
-      "market_cap": 16009261100,
+      "market_cap": 16084145200,
       "eps": "$1.06",
       "eps_forecast": "$0.95",
       "surprise_pct": 11.58,
@@ -137,52 +152,7 @@
         "D0": 1.68,
         "D+1": -1.19,
         "D+2": -0.73,
-        "D+3": 0.99
-      }
-    },
-    {
-      "symbol": "LEN",
-      "name": "Lennar Corporation",
-      "report_date": "2026-12-16",
-      "report_time": "미상",
-      "market_cap": 14959167500,
-      "eps": "$0.79",
-      "eps_forecast": "$1.44",
-      "surprise_pct": -45.14,
-      "reaction": {
-        "D-1": 0,
-        "D0": -2.14,
-        "D+1": -7.51,
-        "D+2": -10.41,
-        "D+3": -12.01
-      }
-    },
-    {
-      "symbol": "LEN.B",
-      "name": "Lennar Corporation",
-      "report_date": "2026-12-16",
-      "report_time": "미상",
-      "market_cap": 14959167500,
-      "eps": "$0.79",
-      "eps_forecast": "",
-      "surprise_pct": null,
-      "reaction": null
-    },
-    {
-      "symbol": "KEP",
-      "name": "Korea Electric Power Corporation",
-      "report_date": "2026-12-16",
-      "report_time": "미상",
-      "market_cap": 12890638300,
-      "eps": "$0.46",
-      "eps_forecast": "$1.17",
-      "surprise_pct": -60.68,
-      "reaction": {
-        "D-1": 0,
-        "D0": -0.2,
-        "D+1": 2.47,
-        "D+2": -3.75,
-        "D+3": -0.89
+        "D+3": null
       }
     },
     {
@@ -190,7 +160,7 @@
       "name": "FactSet Research Systems Inc.",
       "report_date": "2026-12-17",
       "report_time": "미상",
-      "market_cap": 10704053200,
+      "market_cap": 10679716900,
       "eps": "$5.25",
       "eps_forecast": "$5.03",
       "surprise_pct": 4.37,
@@ -199,7 +169,7 @@
         "D0": -2.38,
         "D+1": 0.32,
         "D+2": 0.1,
-        "D+3": 2.95
+        "D+3": null
       }
     },
     {
@@ -207,7 +177,7 @@
       "name": "CarMax Inc",
       "report_date": "2026-12-17",
       "report_time": "미상",
-      "market_cap": 8552054300,
+      "market_cap": 8363270100,
       "eps": "$0.76",
       "eps_forecast": "$0.40",
       "surprise_pct": 90,
@@ -216,24 +186,7 @@
         "D0": 13.9,
         "D+1": 21.91,
         "D+2": 19.22,
-        "D+3": 20.5
-      }
-    },
-    {
-      "symbol": "TTC",
-      "name": "Toro Company (The)",
-      "report_date": "2026-12-16",
-      "report_time": "미상",
-      "market_cap": 8478866900,
-      "eps": "$1.03",
-      "eps_forecast": "$0.97",
-      "surprise_pct": 6.19,
-      "reaction": {
-        "D-1": 0,
-        "D0": -3.43,
-        "D+1": -3.87,
-        "D+2": -4.05,
-        "D+3": -8.51
+        "D+3": null
       }
     },
     {
@@ -241,7 +194,7 @@
       "name": "BlackBerry Limited",
       "report_date": "2026-12-17",
       "report_time": "미상",
-      "market_cap": 7485373400,
+      "market_cap": 7834588200,
       "eps": "$0.08",
       "eps_forecast": "$0.04",
       "surprise_pct": 100,
@@ -250,24 +203,23 @@
         "D0": 2.36,
         "D+1": 11.19,
         "D+2": 17.05,
-        "D+3": 16.26
+        "D+3": null
       }
     },
     {
-      "symbol": "ABM",
-      "name": "ABM Industries Incorporated",
-      "report_date": "2026-12-16",
-      "report_time": "미상",
-      "market_cap": 3067766780,
-      "eps": "$1.34",
-      "eps_forecast": "$1.24",
-      "surprise_pct": 8.06,
+      "symbol": "KBH",
+      "name": "KB Home",
+      "report_date": "2026-12-22",
+      "report_time": "장후",
+      "market_cap": 2290755070,
+      "eps_forecast": "$1.17",
+      "surprise_pct": null,
       "reaction": {
         "D-1": 0,
-        "D0": -2.53,
-        "D+1": 0.86,
-        "D+2": 2.97,
-        "D+3": -0.42
+        "D0": null,
+        "D+1": null,
+        "D+2": null,
+        "D+3": null
       }
     }
   ]
