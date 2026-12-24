@@ -5394,7 +5394,7 @@
       "hasPriceData": true,
       "d1": -1.06,
       "d5": -5.74,
-      "d20": null
+      "d20": -10.6
     },
     {
       "engineVersion": "v0.2",
@@ -5413,7 +5413,7 @@
       "hasPriceData": true,
       "d1": -0.63,
       "d5": -0.84,
-      "d20": null
+      "d20": -1.27
     },
     {
       "engineVersion": "v0.2",
@@ -5432,7 +5432,7 @@
       "hasPriceData": true,
       "d1": -3.41,
       "d5": 2.94,
-      "d20": null
+      "d20": -12.63
     },
     {
       "engineVersion": "v0.2",
@@ -5451,7 +5451,7 @@
       "hasPriceData": true,
       "d1": 5.19,
       "d5": 19.02,
-      "d20": null
+      "d20": 11.7
     },
     {
       "engineVersion": "v0.2",
@@ -5470,7 +5470,7 @@
       "hasPriceData": true,
       "d1": 0.73,
       "d5": -3.42,
-      "d20": null
+      "d20": -8.55
     },
     {
       "engineVersion": "v0.2",
@@ -7198,7 +7198,7 @@
       "priceAtSelection": 989000,
       "hasPriceData": true,
       "d1": 0,
-      "d5": null,
+      "d5": -5.66,
       "d20": null
     },
     {
@@ -7217,7 +7217,7 @@
       "priceAtSelection": 236500,
       "hasPriceData": true,
       "d1": 0.63,
-      "d5": null,
+      "d5": 8.67,
       "d20": null
     },
     {
@@ -7236,7 +7236,7 @@
       "priceAtSelection": 17200,
       "hasPriceData": true,
       "d1": -3.84,
-      "d5": null,
+      "d5": -5.35,
       "d20": null
     },
     {
@@ -7255,7 +7255,7 @@
       "priceAtSelection": 45950,
       "hasPriceData": true,
       "d1": -1.09,
-      "d5": null,
+      "d5": 4.57,
       "d20": null
     },
     {
@@ -7274,7 +7274,7 @@
       "priceAtSelection": 156200,
       "hasPriceData": true,
       "d1": -1.34,
-      "d5": null,
+      "d5": -8.71,
       "d20": null
     },
     {
@@ -7767,7 +7767,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 279500,
       "hasPriceData": true,
-      "d1": null,
+      "d1": -0.54,
       "d5": null,
       "d20": null
     },
@@ -7786,7 +7786,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 32250,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 0.31,
       "d5": null,
       "d20": null
     },
@@ -7805,7 +7805,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 251000,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 2.39,
       "d5": null,
       "d20": null
     },
@@ -7824,7 +7824,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 81000,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 5.19,
       "d5": null,
       "d20": null
     },
@@ -7843,43 +7843,24 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 437000,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 0.11,
       "d5": null,
       "d20": null
     },
     {
       "engineVersion": "v0.2",
       "date": "20261224",
-      "symbol": "032830",
-      "name": "삼성생명",
+      "symbol": "028260",
+      "name": "삼성물산",
       "setup": "Market Leader",
       "bucket": "MARKET_LEADER",
-      "strategy": "Confluence · New Change",
-      "score": 62.5,
-      "noveltyScore": 19.1,
+      "strategy": "Confluence · Trend Confirmation",
+      "score": 59.7,
+      "noveltyScore": 14,
       "pricedInVerdict": "partially_priced_in",
       "dataCoverage": 77,
-      "marketRegime": "Neutral",
-      "priceAtSelection": 280500,
-      "hasPriceData": true,
-      "d1": null,
-      "d5": null,
-      "d20": null
-    },
-    {
-      "engineVersion": "v0.2",
-      "date": "20261224",
-      "symbol": "081660",
-      "name": "미스토홀딩스",
-      "setup": "Discovery",
-      "bucket": "DISCOVERY",
-      "strategy": "Confluence · Flow Confirmed",
-      "score": 36.2,
-      "noveltyScore": 11.5,
-      "pricedInVerdict": "unclear",
-      "dataCoverage": 77,
-      "marketRegime": "Neutral",
-      "priceAtSelection": 32400,
+      "marketRegime": "Risk-on",
+      "priceAtSelection": 324000,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -7893,12 +7874,31 @@
       "setup": "Discovery",
       "bucket": "DISCOVERY",
       "strategy": "Confluence · Trend Confirmation",
-      "score": 41.4,
+      "score": 45.3,
       "noveltyScore": 7.5,
       "pricedInVerdict": "partially_priced_in",
       "dataCoverage": 77,
-      "marketRegime": "Neutral",
-      "priceAtSelection": 249500,
+      "marketRegime": "Risk-on",
+      "priceAtSelection": 257000,
+      "hasPriceData": true,
+      "d1": null,
+      "d5": null,
+      "d20": null
+    },
+    {
+      "engineVersion": "v0.2",
+      "date": "20261224",
+      "symbol": "059210",
+      "name": "메타바이오메드",
+      "setup": "Discovery",
+      "bucket": "DISCOVERY",
+      "strategy": "Confluence · Trend Confirmation",
+      "score": 36.9,
+      "noveltyScore": 6,
+      "pricedInVerdict": "partially_priced_in",
+      "dataCoverage": 77,
+      "marketRegime": "Risk-on",
+      "priceAtSelection": 4365,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -7912,12 +7912,12 @@
       "setup": "Event-Driven",
       "bucket": "EVENT_DRIVEN",
       "strategy": "Confluence · Trend Confirmation",
-      "score": 34.4,
-      "noveltyScore": 3,
+      "score": 32.6,
+      "noveltyScore": 1.5,
       "pricedInVerdict": "partially_priced_in",
       "dataCoverage": 85,
-      "marketRegime": "Neutral",
-      "priceAtSelection": 81000,
+      "marketRegime": "Risk-on",
+      "priceAtSelection": 85200,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -7926,17 +7926,17 @@
     {
       "engineVersion": "v0.2",
       "date": "20261224",
-      "symbol": "079550",
-      "name": "LIG디펜스앤에어로스페이스",
+      "symbol": "139480",
+      "name": "이마트",
       "setup": "Inflection",
       "bucket": "INFLECTION",
-      "strategy": "Flow Confirmed",
-      "score": 45.5,
-      "noveltyScore": 10,
+      "strategy": "Confluence · Trend Confirmation",
+      "score": 48.1,
+      "noveltyScore": 14,
       "pricedInVerdict": "not_yet_priced",
       "dataCoverage": 77,
-      "marketRegime": "Neutral",
-      "priceAtSelection": 437000,
+      "marketRegime": "Risk-on",
+      "priceAtSelection": 72600,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
