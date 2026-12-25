@@ -1,6 +1,6 @@
 {
   "date": "20261225",
-  "generated_at": "2026-12-24T21:12:46.913Z",
+  "generated_at": "2026-12-25T01:43:23.823Z",
   "engineVersion": "v0.2",
   "objective": "NEW INFORMATION + CHANGE + CATALYST + CONFIRMATION — 오늘 새롭게 연구할 가치가 생긴 종목을 조기 발견",
   "methodologyNote": "시장/섹터 상대강도는 공식 지수가 아니라 가격 데이터 보유 종목의 동일가중 평균(proxy)입니다. Earnings/Revision Factor는 컨센서스 Provider 미연결로 항상 제외(MISSING_DATA)됩니다. 시총 순위는 KIS 시세를 조회한 종목(관심종목 + Discovery 추가조회) 안에서의 순위입니다. 수급 전환의 발생 시점은 \"최근 3거래일 vs 직전 5거래일\" 창 비교라 일 단위 날짜가 아닌 창 단위입니다. 종목 단위로 연결되지 않은 Catalyst: Investor Relations 일정, Large Contract(단일판매·공급계약), Index Rebalancing (정기변경 월 주기만 수집, 종목별 편입·편출 예고 없음), Major Customer Event, Policy Event, Share Cancellation(소각).",
@@ -23,8 +23,8 @@
     "technicalCoverageCount": 110,
     "discoveryPreScreenCount": 382,
     "discoveryEnrichedCount": 60,
-    "signalCount": 106,
-    "passedRiskCount": 34,
+    "signalCount": 104,
+    "passedRiskCount": 35,
     "rejectedCount": 0
   },
   "dailyOutput": [
@@ -32,7 +32,7 @@
       "bucket": "MARKET_LEADER",
       "label": "Market Leader",
       "requested": 1,
-      "qualifiedCount": 7,
+      "qualifiedCount": 8,
       "picks": [
         {
           "symbol": "028260",
@@ -367,7 +367,7 @@
       "bucket": "EVENT_DRIVEN",
       "label": "Event-Driven",
       "requested": 1,
-      "qualifiedCount": 7,
+      "qualifiedCount": 8,
       "picks": [
         {
           "symbol": "448900",
@@ -392,7 +392,7 @@
           "whatChanged": [
             "거래량 20일 평균 대비 4.7배로 급증 (2026-12-16, 6거래일 전)"
           ],
-          "whyNow": "가장 최근 변화가 6거래일 전 발생 (Novelty low) · 7거래일 안에 확인 이벤트: 무상증자 1주당 2주 — 배정기준일 2027년 01월 04일, 신주상장 2027년 01월 29일",
+          "whyNow": "가장 최근 변화가 6거래일 전 발생 (Novelty low) · 6거래일 안에 확인 이벤트: 무상증자 1주당 2주 — 배정기준일 2027년 01월 04일, 신주상장 2027년 01월 29일",
           "whyNotPriced": "변화 발생(2026-12-16) 이후 +1.2%, 20일 +60.8%, 60일 +66.3% — 이미 일부 반영됐을 가능성 (추격 주의)",
           "confirmation": "Technical[price]: 6/10 + Relative Strength[price]: 6/10 + Corporate[event]: 무상증자 배정비율 200% (기존 1주당 2주) + Catalyst[event]: 무상증자 배정기준일·신주상장 임박",
           "invalidation": "Corporate Action 일정 정정·철회 공시",
@@ -450,7 +450,7 @@
           "setup": "Event-Driven · Confluence · Trend Confirmation",
           "reason": "거래량 20일 평균 대비 4.7배로 급증 (2026-12-16, 6거래일 전)",
           "evidence": [
-            "WHY NOW: 가장 최근 변화가 6거래일 전 발생 (Novelty low) · 7거래일 안에 확인 이벤트: 무상증자 1주당 2주 — 배정기준일 2027년 01월 04일, 신주상장 2027년 01월 29일",
+            "WHY NOW: 가장 최근 변화가 6거래일 전 발생 (Novelty low) · 6거래일 안에 확인 이벤트: 무상증자 1주당 2주 — 배정기준일 2027년 01월 04일, 신주상장 2027년 01월 29일",
             "WHY NOT PRICED: 변화 발생(2026-12-16) 이후 +1.2%, 20일 +60.8%, 60일 +66.3% — 이미 일부 반영됐을 가능성 (추격 주의)",
             "CONFIRMS: Technical[price]: 6/10 + Relative Strength[price]: 6/10 + Corporate[event]: 무상증자 배정비율 200% (기존 1주당 2주) + Catalyst[event]: 무상증자 배정기준일·신주상장 임박",
             "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -2.101%)",
@@ -462,7 +462,7 @@
           "counterEvidence": [
             "Priced-in: 변화 발생(2026-12-16) 이후 +1.2%, 20일 +60.8%, 60일 +66.3% — 이미 일부 반영됐을 가능성 (추격 주의)"
           ],
-          "watch": "무상증자 1주당 2주 — 배정기준일 2027년 01월 04일, 신주상장 2027년 01월 29일 (7거래일 후)",
+          "watch": "무상증자 1주당 2주 — 배정기준일 2027년 01월 04일, 신주상장 2027년 01월 29일 (6거래일 후)",
           "riskDecision": "WATCH",
           "scoreBreakdown": [
             "Novelty 1.5/25",
@@ -481,7 +481,7 @@
       "bucket": "INFLECTION",
       "label": "Inflection",
       "requested": 1,
-      "qualifiedCount": 17,
+      "qualifiedCount": 18,
       "picks": [
         {
           "symbol": "207940",
@@ -941,7 +941,7 @@
       "whatChanged": [
         "거래량 20일 평균 대비 4.7배로 급증 (2026-12-16, 6거래일 전)"
       ],
-      "whyNow": "가장 최근 변화가 6거래일 전 발생 (Novelty low) · 7거래일 안에 확인 이벤트: 무상증자 1주당 2주 — 배정기준일 2027년 01월 04일, 신주상장 2027년 01월 29일",
+      "whyNow": "가장 최근 변화가 6거래일 전 발생 (Novelty low) · 6거래일 안에 확인 이벤트: 무상증자 1주당 2주 — 배정기준일 2027년 01월 04일, 신주상장 2027년 01월 29일",
       "whyNotPriced": "변화 발생(2026-12-16) 이후 +1.2%, 20일 +60.8%, 60일 +66.3% — 이미 일부 반영됐을 가능성 (추격 주의)",
       "confirmation": "Technical[price]: 6/10 + Relative Strength[price]: 6/10 + Corporate[event]: 무상증자 배정비율 200% (기존 1주당 2주) + Catalyst[event]: 무상증자 배정기준일·신주상장 임박",
       "invalidation": "Corporate Action 일정 정정·철회 공시",
@@ -999,7 +999,7 @@
       "setup": "Event-Driven · Confluence · Trend Confirmation",
       "reason": "거래량 20일 평균 대비 4.7배로 급증 (2026-12-16, 6거래일 전)",
       "evidence": [
-        "WHY NOW: 가장 최근 변화가 6거래일 전 발생 (Novelty low) · 7거래일 안에 확인 이벤트: 무상증자 1주당 2주 — 배정기준일 2027년 01월 04일, 신주상장 2027년 01월 29일",
+        "WHY NOW: 가장 최근 변화가 6거래일 전 발생 (Novelty low) · 6거래일 안에 확인 이벤트: 무상증자 1주당 2주 — 배정기준일 2027년 01월 04일, 신주상장 2027년 01월 29일",
         "WHY NOT PRICED: 변화 발생(2026-12-16) 이후 +1.2%, 20일 +60.8%, 60일 +66.3% — 이미 일부 반영됐을 가능성 (추격 주의)",
         "CONFIRMS: Technical[price]: 6/10 + Relative Strength[price]: 6/10 + Corporate[event]: 무상증자 배정비율 200% (기존 1주당 2주) + Catalyst[event]: 무상증자 배정기준일·신주상장 임박",
         "EVENT: 개인 매수→매도 전환 (변화폭 시총 대비 -2.101%)",
@@ -1011,7 +1011,7 @@
       "counterEvidence": [
         "Priced-in: 변화 발생(2026-12-16) 이후 +1.2%, 20일 +60.8%, 60일 +66.3% — 이미 일부 반영됐을 가능성 (추격 주의)"
       ],
-      "watch": "무상증자 1주당 2주 — 배정기준일 2027년 01월 04일, 신주상장 2027년 01월 29일 (7거래일 후)",
+      "watch": "무상증자 1주당 2주 — 배정기준일 2027년 01월 04일, 신주상장 2027년 01월 29일 (6거래일 후)",
       "riskDecision": "WATCH",
       "scoreBreakdown": [
         "Novelty 1.5/25",
@@ -1290,14 +1290,13 @@
         "price",
         "event"
       ],
-      "newSignalCount": 3,
+      "newSignalCount": 2,
       "tier": 1,
       "marketCapRank": 59,
       "isLargeCap": false,
       "whatChanged": [
         "MA20이 MA60을 상향돌파 (2026-12-17, 5거래일 전)",
-        "거래량 20일 평균 대비 2.3배로 급증 (2026-12-15, 7거래일 전)",
-        "새 정보: 자사주 취득 2026년 12월 18일 ~ 2027년 03월 17일 (장내 매수) (5거래일 전)"
+        "거래량 20일 평균 대비 2.3배로 급증 (2026-12-15, 7거래일 전)"
       ],
       "pricedInVerdict": "partially_priced_in",
       "gateFails": [],
@@ -1344,7 +1343,7 @@
       "whatChanged": [
         "MA20이 MA60을 상향돌파 (2026-12-10, 10거래일 전)",
         "거래량 20일 평균 대비 15.1배로 급증 (2026-12-21, 3거래일 전)",
-        "새 정보: 자사주 취득 2026년 12월 22일 ~ 2027년 01월 11일 (공개매수) (3거래일 전)"
+        "새 정보: 자사주 취득 2026년 12월 22일 ~ 2027년 01월 11일 (공개매수) (4거래일 전)"
       ],
       "pricedInVerdict": "partially_priced_in",
       "gateFails": [],
@@ -1365,6 +1364,49 @@
         "Novelty",
         "Technical",
         "Flow",
+        "Catalyst"
+      ]
+    },
+    {
+      "symbol": "005930",
+      "name": "삼성전자",
+      "sector": "반도체",
+      "bucket": null,
+      "strategy": "Trend Confirmation",
+      "score": 22.6,
+      "discoveryScore": 22.6,
+      "dataCoverage": 77,
+      "confidence": "Normal",
+      "independentConfirmations": 2,
+      "confirmationSources": [
+        "price",
+        "event"
+      ],
+      "newSignalCount": 2,
+      "tier": 1,
+      "marketCapRank": 1,
+      "isLargeCap": true,
+      "whatChanged": [
+        "종가가 MA20 위로 회복 (2026-12-24, 0거래일 전)",
+        "새 정보: TIGER 반도체TOP10레버리지 비중 +2.82%p (2026-12-24) (0거래일 전)"
+      ],
+      "pricedInVerdict": "not_yet_priced",
+      "gateFails": [],
+      "risk": {
+        "decision": "PASS",
+        "reason": "특이 리스크 없음"
+      },
+      "topEvidence": "종가가 MA20 위로 회복 (2026-12-24, 0거래일 전)",
+      "scoreBreakdown": [
+        "Novelty 6/25",
+        "Catalyst 2.4/12",
+        "Technical 6/15",
+        "Flow 3/15",
+        "Relative Strength 0/10"
+      ],
+      "signalTypes": [
+        "Leader 후보",
+        "Novelty",
         "Catalyst"
       ]
     },
@@ -1994,51 +2036,6 @@
         "Novelty",
         "Technical",
         "Flow"
-      ]
-    },
-    {
-      "symbol": "001430",
-      "name": "세아베스틸지주",
-      "sector": "금속",
-      "bucket": null,
-      "strategy": "Confluence · Trend Confirmation",
-      "score": 44.8,
-      "discoveryScore": 36.8,
-      "dataCoverage": 77,
-      "confidence": "Normal",
-      "independentConfirmations": 4,
-      "confirmationSources": [
-        "price",
-        "flow"
-      ],
-      "newSignalCount": 2,
-      "tier": 2,
-      "marketCapRank": 87,
-      "isLargeCap": false,
-      "whatChanged": [
-        "MA20이 MA60을 상향돌파 (2026-12-18, 4거래일 전)",
-        "거래량 20일 평균 대비 2.1배로 급증 (2026-12-14, 8거래일 전)"
-      ],
-      "pricedInVerdict": "partially_priced_in",
-      "gateFails": [],
-      "risk": {
-        "decision": "PASS",
-        "reason": "특이 리스크 없음"
-      },
-      "topEvidence": "MA20이 MA60을 상향돌파 (2026-12-18, 4거래일 전)",
-      "scoreBreakdown": [
-        "Novelty 7.5/25",
-        "Catalyst 0/12",
-        "Technical 12/15",
-        "Flow 5/15",
-        "Relative Strength 10/10"
-      ],
-      "signalTypes": [
-        "Discovery 후보",
-        "Novelty",
-        "Technical",
-        "Flow",
-        "Relative Strength"
       ]
     }
   ]
