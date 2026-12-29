@@ -5774,7 +5774,7 @@
       "hasPriceData": true,
       "d1": 2.42,
       "d5": -4.28,
-      "d20": null
+      "d20": -5.16
     },
     {
       "engineVersion": "v0.2",
@@ -5793,7 +5793,7 @@
       "hasPriceData": true,
       "d1": 5.18,
       "d5": 6.37,
-      "d20": null
+      "d20": 12.53
     },
     {
       "engineVersion": "v0.2",
@@ -5812,7 +5812,7 @@
       "hasPriceData": true,
       "d1": -0.12,
       "d5": -3.6,
-      "d20": null
+      "d20": -4.72
     },
     {
       "engineVersion": "v0.2",
@@ -5831,7 +5831,7 @@
       "hasPriceData": true,
       "d1": 0.73,
       "d5": -2.12,
-      "d20": null
+      "d20": 19.27
     },
     {
       "engineVersion": "v0.2",
@@ -5850,7 +5850,7 @@
       "hasPriceData": true,
       "d1": 2.84,
       "d5": 19.05,
-      "d20": null
+      "d20": 38.78
     },
     {
       "engineVersion": "v0.2",
@@ -7578,7 +7578,7 @@
       "priceAtSelection": 283500,
       "hasPriceData": true,
       "d1": -2.82,
-      "d5": null,
+      "d5": -4.06,
       "d20": null
     },
     {
@@ -7597,7 +7597,7 @@
       "priceAtSelection": 251500,
       "hasPriceData": true,
       "d1": -0.6,
-      "d5": null,
+      "d5": -7.16,
       "d20": null
     },
     {
@@ -7616,7 +7616,7 @@
       "priceAtSelection": 46550,
       "hasPriceData": true,
       "d1": 0.54,
-      "d5": null,
+      "d5": 0.64,
       "d20": null
     },
     {
@@ -7635,7 +7635,7 @@
       "priceAtSelection": 83900,
       "hasPriceData": true,
       "d1": -2.5,
-      "d5": null,
+      "d5": 8.7,
       "d20": null
     },
     {
@@ -7654,7 +7654,7 @@
       "priceAtSelection": 156800,
       "hasPriceData": true,
       "d1": -5.99,
-      "d5": null,
+      "d5": -12.56,
       "d20": null
     },
     {
@@ -8052,7 +8052,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 1454000,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 0.55,
       "d5": null,
       "d20": null
     },
@@ -8071,7 +8071,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 25300,
       "hasPriceData": true,
-      "d1": null,
+      "d1": -1.78,
       "d5": null,
       "d20": null
     },
@@ -8090,7 +8090,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 47200,
       "hasPriceData": true,
-      "d1": null,
+      "d1": -0.74,
       "d5": null,
       "d20": null
     },
@@ -8109,7 +8109,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 86200,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 5.8,
       "d5": null,
       "d20": null
     },
@@ -8128,7 +8128,7 @@
       "marketRegime": "Risk-on",
       "priceAtSelection": 30200,
       "hasPriceData": true,
-      "d1": null,
+      "d1": 4.47,
       "d5": null,
       "d20": null
     },
@@ -8139,9 +8139,9 @@
       "name": "삼성바이오로직스",
       "setup": "Market Leader",
       "bucket": "MARKET_LEADER",
-      "strategy": "Confluence · New Change",
-      "score": 56.6,
-      "noveltyScore": 17.6,
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 55.3,
+      "noveltyScore": 13.6,
       "pricedInVerdict": "unclear",
       "dataCoverage": 77,
       "marketRegime": "Neutral",
@@ -8159,12 +8159,12 @@
       "setup": "Discovery",
       "bucket": "DISCOVERY",
       "strategy": "Confluence · Trend Confirmation",
-      "score": 52.9,
-      "noveltyScore": 15,
+      "score": 42.4,
+      "noveltyScore": 9,
       "pricedInVerdict": "partially_priced_in",
       "dataCoverage": 85,
       "marketRegime": "Neutral",
-      "priceAtSelection": 25650,
+      "priceAtSelection": 24850,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -8177,13 +8177,13 @@
       "name": "KT",
       "setup": "Discovery",
       "bucket": "DISCOVERY",
-      "strategy": "Confluence · Trend Confirmation",
-      "score": 36.6,
+      "strategy": "Flow Confirmed",
+      "score": 27.5,
       "noveltyScore": 5.8,
       "pricedInVerdict": "not_yet_priced",
       "dataCoverage": 77,
       "marketRegime": "Neutral",
-      "priceAtSelection": 47450,
+      "priceAtSelection": 46850,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -8197,12 +8197,12 @@
       "setup": "Event-Driven",
       "bucket": "EVENT_DRIVEN",
       "strategy": "Confluence · Trend Confirmation",
-      "score": 32.6,
-      "noveltyScore": 1.5,
+      "score": 45.5,
+      "noveltyScore": 5.5,
       "pricedInVerdict": "partially_priced_in",
       "dataCoverage": 85,
       "marketRegime": "Neutral",
-      "priceAtSelection": 86200,
+      "priceAtSelection": 91200,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -8215,13 +8215,13 @@
       "name": "GS건설",
       "setup": "Inflection",
       "bucket": "INFLECTION",
-      "strategy": "New Change",
-      "score": 40.6,
-      "noveltyScore": 14,
+      "strategy": "Confluence · New Change",
+      "score": 47.1,
+      "noveltyScore": 16,
       "pricedInVerdict": "not_yet_priced",
       "dataCoverage": 77,
       "marketRegime": "Neutral",
-      "priceAtSelection": 30300,
+      "priceAtSelection": 31550,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
