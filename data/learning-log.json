@@ -5869,7 +5869,7 @@
       "hasPriceData": true,
       "d1": -1.81,
       "d5": 6.15,
-      "d20": null
+      "d20": -6.33
     },
     {
       "engineVersion": "v0.2",
@@ -5888,7 +5888,7 @@
       "hasPriceData": true,
       "d1": 1.54,
       "d5": -2.48,
-      "d20": null
+      "d20": -3.78
     },
     {
       "engineVersion": "v0.2",
@@ -5907,7 +5907,7 @@
       "hasPriceData": true,
       "d1": 0.57,
       "d5": -1.22,
-      "d20": null
+      "d20": 20.5
     },
     {
       "engineVersion": "v0.2",
@@ -5926,7 +5926,7 @@
       "hasPriceData": true,
       "d1": -0.31,
       "d5": 3.49,
-      "d20": null
+      "d20": 7.6
     },
     {
       "engineVersion": "v0.2",
@@ -5945,7 +5945,7 @@
       "hasPriceData": true,
       "d1": -2.51,
       "d5": 0.5,
-      "d20": null
+      "d20": -8.91
     },
     {
       "engineVersion": "v0.2",
@@ -7673,7 +7673,7 @@
       "priceAtSelection": 276000,
       "hasPriceData": true,
       "d1": 2.54,
-      "d5": null,
+      "d5": -3.62,
       "d20": null
     },
     {
@@ -7692,7 +7692,7 @@
       "priceAtSelection": 250000,
       "hasPriceData": true,
       "d1": 0.2,
-      "d5": null,
+      "d5": -10.6,
       "d20": null
     },
     {
@@ -7711,7 +7711,7 @@
       "priceAtSelection": 4540,
       "hasPriceData": true,
       "d1": -4.52,
-      "d5": null,
+      "d5": -4.52,
       "d20": null
     },
     {
@@ -7730,7 +7730,7 @@
       "priceAtSelection": 82100,
       "hasPriceData": true,
       "d1": -0.49,
-      "d5": null,
+      "d5": -60.9,
       "d20": null
     },
     {
@@ -7749,7 +7749,7 @@
       "priceAtSelection": 16010,
       "hasPriceData": true,
       "d1": 1.69,
-      "d5": null,
+      "d5": -0.94,
       "d20": null
     },
     {
@@ -8142,10 +8142,10 @@
       "strategy": "Confluence · Flow Confirmed",
       "score": 50.6,
       "noveltyScore": 14,
-      "pricedInVerdict": "partially_priced_in",
+      "pricedInVerdict": "not_yet_priced",
       "dataCoverage": 77,
       "marketRegime": "Neutral",
-      "priceAtSelection": 161600,
+      "priceAtSelection": 155700,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -8164,7 +8164,7 @@
       "pricedInVerdict": "partially_priced_in",
       "dataCoverage": 85,
       "marketRegime": "Neutral",
-      "priceAtSelection": 25500,
+      "priceAtSelection": 25800,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -8173,17 +8173,17 @@
     {
       "engineVersion": "v0.2",
       "date": "20261230",
-      "symbol": "039490",
-      "name": "키움증권",
+      "symbol": "078600",
+      "name": "대주전자재료",
       "setup": "Discovery",
       "bucket": "DISCOVERY",
-      "strategy": "Trend Confirmation",
-      "score": 20.6,
-      "noveltyScore": 4.5,
-      "pricedInVerdict": "not_yet_priced",
+      "strategy": "Confluence · Flow Confirmed",
+      "score": 57.1,
+      "noveltyScore": 13,
+      "pricedInVerdict": "unclear",
       "dataCoverage": 77,
       "marketRegime": "Neutral",
-      "priceAtSelection": 238500,
+      "priceAtSelection": 118900,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -8202,7 +8202,7 @@
       "pricedInVerdict": "partially_priced_in",
       "dataCoverage": 85,
       "marketRegime": "Neutral",
-      "priceAtSelection": 30000,
+      "priceAtSelection": 32100,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
@@ -8216,12 +8216,12 @@
       "setup": "Inflection",
       "bucket": "INFLECTION",
       "strategy": "Confluence · New Change",
-      "score": 58.4,
-      "noveltyScore": 23,
+      "score": 49.4,
+      "noveltyScore": 19,
       "pricedInVerdict": "not_yet_priced",
       "dataCoverage": 77,
       "marketRegime": "Neutral",
-      "priceAtSelection": 64900,
+      "priceAtSelection": 64100,
       "hasPriceData": true,
       "d1": null,
       "d5": null,
