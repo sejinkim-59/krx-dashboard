@@ -1,45 +1,57 @@
 {
-  "updated_at": "2026-12-31T16:07:04.213Z",
+  "updated_at": "2026-12-31T21:56:17.931Z",
   "universe": "S&P 500",
   "universe_size": 503,
   "window_days": 20,
-  "count": 6,
+  "count": 8,
   "items": [
     {
       "symbol": "FCX",
-      "close": 56.41,
-      "day_change_pct": 12.75,
-      "pct_above_prior_window": 4.35
+      "close": 56.3,
+      "day_change_pct": 12.53,
+      "pct_above_prior_window": 4.14
     },
     {
       "symbol": "CHRW",
-      "close": 149.9,
-      "day_change_pct": 3.08,
-      "pct_above_prior_window": 1.46
+      "close": 150.23,
+      "day_change_pct": 3.31,
+      "pct_above_prior_window": 1.68
+    },
+    {
+      "symbol": "GDDY",
+      "close": 106.46,
+      "day_change_pct": 0.93,
+      "pct_above_prior_window": 0.93
     },
     {
       "symbol": "MPC",
-      "close": 381.13,
-      "day_change_pct": 1.33,
-      "pct_above_prior_window": 1.21
+      "close": 379.12,
+      "day_change_pct": 0.79,
+      "pct_above_prior_window": 0.68
     },
     {
-      "symbol": "VLO",
-      "close": 379.19,
-      "day_change_pct": 1.08,
-      "pct_above_prior_window": 0.39
-    },
-    {
-      "symbol": "DDOG",
-      "close": 204.835,
-      "day_change_pct": 1.18,
+      "symbol": "CVX",
+      "close": 215.87,
+      "day_change_pct": 1.29,
       "pct_above_prior_window": 0.34
     },
     {
-      "symbol": "CME",
-      "close": 324.765,
-      "day_change_pct": 0.17,
-      "pct_above_prior_window": 0.17
+      "symbol": "XOM",
+      "close": 163.73,
+      "day_change_pct": 1.19,
+      "pct_above_prior_window": 0.26
+    },
+    {
+      "symbol": "VLO",
+      "close": 378.55,
+      "day_change_pct": 0.91,
+      "pct_above_prior_window": 0.22
+    },
+    {
+      "symbol": "FFIV",
+      "close": 466.28,
+      "day_change_pct": 0.1,
+      "pct_above_prior_window": 0.1
     }
   ]
 }
