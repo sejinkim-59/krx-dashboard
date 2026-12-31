@@ -1,16 +1,16 @@
 {
   "date": "20261231",
-  "generated_at": "2026-12-30T19:20:55.159Z",
+  "generated_at": "2026-12-31T00:52:00.022Z",
   "engineVersion": "v0.2",
   "objective": "NEW INFORMATION + CHANGE + CATALYST + CONFIRMATION — 오늘 새롭게 연구할 가치가 생긴 종목을 조기 발견",
   "methodologyNote": "시장/섹터 상대강도는 공식 지수가 아니라 가격 데이터 보유 종목의 동일가중 평균(proxy)입니다. Earnings/Revision Factor는 컨센서스 Provider 미연결로 항상 제외(MISSING_DATA)됩니다. 시총 순위는 KIS 시세를 조회한 종목(관심종목 + Discovery 추가조회) 안에서의 순위입니다. 수급 전환의 발생 시점은 \"최근 3거래일 vs 직전 5거래일\" 창 비교라 일 단위 날짜가 아닌 창 단위입니다. 종목 단위로 연결되지 않은 Catalyst: Investor Relations 일정, Large Contract(단일판매·공급계약), Index Rebalancing (정기변경 월 주기만 수집, 종목별 편입·편출 예고 없음), Major Customer Event, Policy Event, Share Cancellation(소각).",
   "marketRegime": {
     "state": "Risk-off",
     "evidence": [
-      "VIX +9.45%",
-      "S&P500 -1.03%",
-      "NASDAQ -1.19%",
-      "USD/KRW -0.18%"
+      "VIX +8.17%",
+      "S&P500 -0.84%",
+      "NASDAQ -0.83%",
+      "USD/KRW +0.21%"
     ],
     "strategyPreference": [
       "EVENT_DRIVEN",
@@ -25,8 +25,8 @@
     "technicalCoverageCount": 109,
     "discoveryPreScreenCount": 424,
     "discoveryEnrichedCount": 60,
-    "signalCount": 110,
-    "passedRiskCount": 52,
+    "signalCount": 108,
+    "passedRiskCount": 51,
     "rejectedCount": 1
   },
   "dailyOutput": [
@@ -34,7 +34,7 @@
       "bucket": "MARKET_LEADER",
       "label": "Market Leader",
       "requested": 1,
-      "qualifiedCount": 10,
+      "qualifiedCount": 9,
       "picks": [
         {
           "symbol": "207940",
@@ -427,134 +427,104 @@
       "bucket": "EVENT_DRIVEN",
       "label": "Event-Driven",
       "requested": 1,
-      "qualifiedCount": 3,
+      "qualifiedCount": 1,
       "picks": [
         {
-          "symbol": "009540",
-          "company": "HD한국조선해양",
+          "symbol": "059210",
+          "company": "메타바이오메드",
           "bucket": "EVENT_DRIVEN",
           "bucketLabel": "Event-Driven",
-          "strategy": "Confluence · Trend Confirmation",
-          "score": 55.8,
-          "noveltyScore": 17.3,
+          "strategy": "Trend Confirmation",
+          "score": 20.6,
+          "noveltyScore": 1.5,
           "catalystScore": 2.4,
-          "technicalScore": 12,
-          "flowScore": 7,
+          "technicalScore": 6,
+          "flowScore": 0,
           "revisionScore": null,
-          "relativeStrengthScore": 4.3,
+          "relativeStrengthScore": 6,
           "dataCoverage": 77,
           "confidence": "Normal",
-          "independentConfirmations": 4,
+          "independentConfirmations": 2,
           "confirmationSources": [
             "price",
-            "flow",
             "event"
           ],
           "whatChanged": [
-            "MA20이 MA60을 상향돌파 (2026-12-28, 2거래일 전)",
-            "종가가 MA20 위로 회복 (2026-12-18, 7거래일 전)",
-            "거래량 20일 평균 대비 2.6배로 급증 (2026-12-15, 10거래일 전)",
-            "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +2.6%가 확인)"
+            "거래량 20일 평균 대비 15.1배로 급증 (2026-12-21, 6거래일 전)"
           ],
-          "whyNow": "가장 최근 변화가 최근 3거래일 안 발생 (Novelty high)",
-          "whyNotPriced": "변화 발생(2026-12-15) 이후 +4.6%, 20일 +14.0%, 60일 -16.1% — 변화 대비 가격 반응이 아직 제한적",
-          "confirmation": "Novelty[price]: MA20이 MA60 상향돌파 + Technical[price]: 8/10 + Flow[flow]: 외국인 매수 전환 + 5일 수익률 +2.6% 확인 + Catalyst[event]: 최근 실적발표 후 양(+)의 가격 반응",
-          "invalidation": "MA20(257,975원)이 MA60(251,708원) 아래로 재이탈 / 외국인 순매도 재전환",
+          "whyNow": "가장 최근 변화가 6거래일 전 발생 (Novelty low)",
+          "whyNotPriced": "변화 발생(2026-12-21) 이후 +3.1%, 20일 +29.3%, 60일 +21.0% — 이미 일부 반영됐을 가능성 (추격 주의)",
+          "confirmation": "Relative Strength[price]: 6/10 + Catalyst[event]: 자사주 취득 기간 진행 중",
+          "invalidation": "현재 Confirmation 근거 Factor 반전 시",
           "risks": "특이 리스크 없음",
           "catalysts": [
-            "실적 공시(20261216) 후 누적 +3.3%"
+            "자사주 취득 2026년 12월 22일 ~ 2027년 01월 11일 (공개매수)"
           ],
           "sources": [
             "KIS OHLCV",
-            "KRX 투자자별 매매동향",
-            "DART+KRX"
+            "DART"
           ],
           "pricedIn": {
-            "verdict": "not_yet_priced",
+            "verdict": "partially_priced_in",
             "facts": [
-              "변화 발생(2026-12-15) 이후 +4.6%",
-              "20일 +14.0%",
-              "60일 -16.1%",
-              "52주 고점 대비 -44.0%",
-              "거래량 20일 평균 0.5배",
-              "실적 반응 누적 +3.3%"
+              "변화 발생(2026-12-21) 이후 +3.1%",
+              "20일 +29.3%",
+              "60일 +21.0%",
+              "52주 고점 대비 -17.7%",
+              "거래량 20일 평균 0.2배"
             ]
           },
-          "crowdingPenalty": null,
-          "marketCapRank": 28,
-          "flowEvents": [
-            "EVENT: 외국인 매도→매수 전환 (변화폭 시총 대비 0.144%)"
-          ],
-          "flowInterpretation": "bullish",
+          "crowdingPenalty": {
+            "total": 12,
+            "items": [
+              {
+                "reason": "최근 20일 급등",
+                "points": 8
+              },
+              {
+                "reason": "신호 노후화 (6거래일+ 경과)",
+                "points": 4
+              }
+            ]
+          },
+          "marketCapRank": 105,
+          "flowEvents": [],
+          "flowInterpretation": "neutral",
           "noveltyEvents": [
-            {
-              "id": "ma20CrossAboveMa60",
-              "label": "MA20이 MA60 상향돌파",
-              "previousState": "below",
-              "currentState": "above",
-              "changeDate": "2026-12-28",
-              "daysSinceChange": 2,
-              "band": "high",
-              "points": 10
-            },
-            {
-              "id": "priceCrossAboveMa20",
-              "label": "주가 MA20 회복",
-              "previousState": "below",
-              "currentState": "above",
-              "changeDate": "2026-12-18",
-              "daysSinceChange": 7,
-              "band": "low",
-              "points": 1.8
-            },
             {
               "id": "volumeSpike",
               "label": "거래량 20일 평균 대비 급증",
               "previousState": "normal",
-              "currentState": "2.6x",
-              "changeDate": "2026-12-15",
-              "daysSinceChange": 10,
-              "ratio": 2.62770276709182,
+              "currentState": "15.1x",
+              "changeDate": "2026-12-21",
+              "daysSinceChange": 6,
+              "ratio": 15.064617329531249,
               "band": "low",
               "points": 1.5
-            },
-            {
-              "id": "flowReversal",
-              "label": "외국인/기관 수급 매수 전환 (가격·거래량 확인)",
-              "previousState": "순매도",
-              "currentState": "순매수",
-              "changeDate": null,
-              "daysSinceChange": 1,
-              "approx": true,
-              "detail": "외국인",
-              "band": "high",
-              "points": 4
             }
           ],
-          "setup": "Event-Driven · Confluence · Trend Confirmation",
-          "reason": "MA20이 MA60을 상향돌파 (2026-12-28, 2거래일 전)",
+          "setup": "Event-Driven · Trend Confirmation",
+          "reason": "거래량 20일 평균 대비 15.1배로 급증 (2026-12-21, 6거래일 전)",
           "evidence": [
-            "WHY NOW: 가장 최근 변화가 최근 3거래일 안 발생 (Novelty high)",
-            "WHY NOT PRICED: 변화 발생(2026-12-15) 이후 +4.6%, 20일 +14.0%, 60일 -16.1% — 변화 대비 가격 반응이 아직 제한적",
-            "CHANGED: 종가가 MA20 위로 회복 (2026-12-18, 7거래일 전)",
-            "CHANGED: 거래량 20일 평균 대비 2.6배로 급증 (2026-12-15, 10거래일 전)",
-            "CHANGED: 외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +2.6%가 확인)",
-            "CONFIRMS: Novelty[price]: MA20이 MA60 상향돌파 + Technical[price]: 8/10 + Flow[flow]: 외국인 매수 전환 + 5일 수익률 +2.6% 확인 + Catalyst[event]: 최근 실적발표 후 양(+)의 가격 반응",
-            "EVENT: 외국인 매도→매수 전환 (변화폭 시총 대비 0.144%)",
-            "INTERPRETATION: Bullish — 외국인 매수 전환을 5일 수익률 +2.6%가 확인",
-            "CATALYST: 실적 공시(20261216) 후 누적 +3.3%"
+            "WHY NOW: 가장 최근 변화가 6거래일 전 발생 (Novelty low)",
+            "WHY NOT PRICED: 변화 발생(2026-12-21) 이후 +3.1%, 20일 +29.3%, 60일 +21.0% — 이미 일부 반영됐을 가능성 (추격 주의)",
+            "CONFIRMS: Relative Strength[price]: 6/10 + Catalyst[event]: 자사주 취득 기간 진행 중",
+            "CATALYST: 자사주 취득 2026년 12월 22일 ~ 2027년 01월 11일 (공개매수)"
           ],
-          "counterEvidence": [],
-          "watch": "외국인 순매수가 다음 3거래일 지속되는지",
+          "counterEvidence": [
+            "Priced-in: 변화 발생(2026-12-21) 이후 +3.1%, 20일 +29.3%, 60일 +21.0% — 이미 일부 반영됐을 가능성 (추격 주의)",
+            "DATA GAP: 자사주 취득 — 수집 필드에 금액이 없어 시총 대비 비율 계산 불가, Corporate 점수 미반영"
+          ],
+          "watch": "급증한 거래량이 20일 평균 이상으로 유지되는지",
           "riskDecision": "PASS",
           "scoreBreakdown": [
-            "Novelty 17.3/25",
+            "Novelty 1.5/25",
             "Catalyst 2.4/12",
-            "Technical 12/15",
-            "Flow 7/15",
-            "Relative Strength 4.3/10"
+            "Technical 6/15",
+            "Flow 0/15",
+            "Relative Strength 6/10"
           ],
-          "priority": 55.8
+          "priority": 20.6
         }
       ],
       "emptyReason": null
@@ -1075,131 +1045,101 @@
       "priority": 68.8
     },
     {
-      "symbol": "009540",
-      "company": "HD한국조선해양",
+      "symbol": "059210",
+      "company": "메타바이오메드",
       "bucket": "EVENT_DRIVEN",
       "bucketLabel": "Event-Driven",
-      "strategy": "Confluence · Trend Confirmation",
-      "score": 55.8,
-      "noveltyScore": 17.3,
+      "strategy": "Trend Confirmation",
+      "score": 20.6,
+      "noveltyScore": 1.5,
       "catalystScore": 2.4,
-      "technicalScore": 12,
-      "flowScore": 7,
+      "technicalScore": 6,
+      "flowScore": 0,
       "revisionScore": null,
-      "relativeStrengthScore": 4.3,
+      "relativeStrengthScore": 6,
       "dataCoverage": 77,
       "confidence": "Normal",
-      "independentConfirmations": 4,
+      "independentConfirmations": 2,
       "confirmationSources": [
         "price",
-        "flow",
         "event"
       ],
       "whatChanged": [
-        "MA20이 MA60을 상향돌파 (2026-12-28, 2거래일 전)",
-        "종가가 MA20 위로 회복 (2026-12-18, 7거래일 전)",
-        "거래량 20일 평균 대비 2.6배로 급증 (2026-12-15, 10거래일 전)",
-        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +2.6%가 확인)"
+        "거래량 20일 평균 대비 15.1배로 급증 (2026-12-21, 6거래일 전)"
       ],
-      "whyNow": "가장 최근 변화가 최근 3거래일 안 발생 (Novelty high)",
-      "whyNotPriced": "변화 발생(2026-12-15) 이후 +4.6%, 20일 +14.0%, 60일 -16.1% — 변화 대비 가격 반응이 아직 제한적",
-      "confirmation": "Novelty[price]: MA20이 MA60 상향돌파 + Technical[price]: 8/10 + Flow[flow]: 외국인 매수 전환 + 5일 수익률 +2.6% 확인 + Catalyst[event]: 최근 실적발표 후 양(+)의 가격 반응",
-      "invalidation": "MA20(257,975원)이 MA60(251,708원) 아래로 재이탈 / 외국인 순매도 재전환",
+      "whyNow": "가장 최근 변화가 6거래일 전 발생 (Novelty low)",
+      "whyNotPriced": "변화 발생(2026-12-21) 이후 +3.1%, 20일 +29.3%, 60일 +21.0% — 이미 일부 반영됐을 가능성 (추격 주의)",
+      "confirmation": "Relative Strength[price]: 6/10 + Catalyst[event]: 자사주 취득 기간 진행 중",
+      "invalidation": "현재 Confirmation 근거 Factor 반전 시",
       "risks": "특이 리스크 없음",
       "catalysts": [
-        "실적 공시(20261216) 후 누적 +3.3%"
+        "자사주 취득 2026년 12월 22일 ~ 2027년 01월 11일 (공개매수)"
       ],
       "sources": [
         "KIS OHLCV",
-        "KRX 투자자별 매매동향",
-        "DART+KRX"
+        "DART"
       ],
       "pricedIn": {
-        "verdict": "not_yet_priced",
+        "verdict": "partially_priced_in",
         "facts": [
-          "변화 발생(2026-12-15) 이후 +4.6%",
-          "20일 +14.0%",
-          "60일 -16.1%",
-          "52주 고점 대비 -44.0%",
-          "거래량 20일 평균 0.5배",
-          "실적 반응 누적 +3.3%"
+          "변화 발생(2026-12-21) 이후 +3.1%",
+          "20일 +29.3%",
+          "60일 +21.0%",
+          "52주 고점 대비 -17.7%",
+          "거래량 20일 평균 0.2배"
         ]
       },
-      "crowdingPenalty": null,
-      "marketCapRank": 28,
-      "flowEvents": [
-        "EVENT: 외국인 매도→매수 전환 (변화폭 시총 대비 0.144%)"
-      ],
-      "flowInterpretation": "bullish",
+      "crowdingPenalty": {
+        "total": 12,
+        "items": [
+          {
+            "reason": "최근 20일 급등",
+            "points": 8
+          },
+          {
+            "reason": "신호 노후화 (6거래일+ 경과)",
+            "points": 4
+          }
+        ]
+      },
+      "marketCapRank": 105,
+      "flowEvents": [],
+      "flowInterpretation": "neutral",
       "noveltyEvents": [
-        {
-          "id": "ma20CrossAboveMa60",
-          "label": "MA20이 MA60 상향돌파",
-          "previousState": "below",
-          "currentState": "above",
-          "changeDate": "2026-12-28",
-          "daysSinceChange": 2,
-          "band": "high",
-          "points": 10
-        },
-        {
-          "id": "priceCrossAboveMa20",
-          "label": "주가 MA20 회복",
-          "previousState": "below",
-          "currentState": "above",
-          "changeDate": "2026-12-18",
-          "daysSinceChange": 7,
-          "band": "low",
-          "points": 1.8
-        },
         {
           "id": "volumeSpike",
           "label": "거래량 20일 평균 대비 급증",
           "previousState": "normal",
-          "currentState": "2.6x",
-          "changeDate": "2026-12-15",
-          "daysSinceChange": 10,
-          "ratio": 2.62770276709182,
+          "currentState": "15.1x",
+          "changeDate": "2026-12-21",
+          "daysSinceChange": 6,
+          "ratio": 15.064617329531249,
           "band": "low",
           "points": 1.5
-        },
-        {
-          "id": "flowReversal",
-          "label": "외국인/기관 수급 매수 전환 (가격·거래량 확인)",
-          "previousState": "순매도",
-          "currentState": "순매수",
-          "changeDate": null,
-          "daysSinceChange": 1,
-          "approx": true,
-          "detail": "외국인",
-          "band": "high",
-          "points": 4
         }
       ],
-      "setup": "Event-Driven · Confluence · Trend Confirmation",
-      "reason": "MA20이 MA60을 상향돌파 (2026-12-28, 2거래일 전)",
+      "setup": "Event-Driven · Trend Confirmation",
+      "reason": "거래량 20일 평균 대비 15.1배로 급증 (2026-12-21, 6거래일 전)",
       "evidence": [
-        "WHY NOW: 가장 최근 변화가 최근 3거래일 안 발생 (Novelty high)",
-        "WHY NOT PRICED: 변화 발생(2026-12-15) 이후 +4.6%, 20일 +14.0%, 60일 -16.1% — 변화 대비 가격 반응이 아직 제한적",
-        "CHANGED: 종가가 MA20 위로 회복 (2026-12-18, 7거래일 전)",
-        "CHANGED: 거래량 20일 평균 대비 2.6배로 급증 (2026-12-15, 10거래일 전)",
-        "CHANGED: 외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +2.6%가 확인)",
-        "CONFIRMS: Novelty[price]: MA20이 MA60 상향돌파 + Technical[price]: 8/10 + Flow[flow]: 외국인 매수 전환 + 5일 수익률 +2.6% 확인 + Catalyst[event]: 최근 실적발표 후 양(+)의 가격 반응",
-        "EVENT: 외국인 매도→매수 전환 (변화폭 시총 대비 0.144%)",
-        "INTERPRETATION: Bullish — 외국인 매수 전환을 5일 수익률 +2.6%가 확인",
-        "CATALYST: 실적 공시(20261216) 후 누적 +3.3%"
+        "WHY NOW: 가장 최근 변화가 6거래일 전 발생 (Novelty low)",
+        "WHY NOT PRICED: 변화 발생(2026-12-21) 이후 +3.1%, 20일 +29.3%, 60일 +21.0% — 이미 일부 반영됐을 가능성 (추격 주의)",
+        "CONFIRMS: Relative Strength[price]: 6/10 + Catalyst[event]: 자사주 취득 기간 진행 중",
+        "CATALYST: 자사주 취득 2026년 12월 22일 ~ 2027년 01월 11일 (공개매수)"
       ],
-      "counterEvidence": [],
-      "watch": "외국인 순매수가 다음 3거래일 지속되는지",
+      "counterEvidence": [
+        "Priced-in: 변화 발생(2026-12-21) 이후 +3.1%, 20일 +29.3%, 60일 +21.0% — 이미 일부 반영됐을 가능성 (추격 주의)",
+        "DATA GAP: 자사주 취득 — 수집 필드에 금액이 없어 시총 대비 비율 계산 불가, Corporate 점수 미반영"
+      ],
+      "watch": "급증한 거래량이 20일 평균 이상으로 유지되는지",
       "riskDecision": "PASS",
       "scoreBreakdown": [
-        "Novelty 17.3/25",
+        "Novelty 1.5/25",
         "Catalyst 2.4/12",
-        "Technical 12/15",
-        "Flow 7/15",
-        "Relative Strength 4.3/10"
+        "Technical 6/15",
+        "Flow 0/15",
+        "Relative Strength 6/10"
       ],
-      "priority": 55.8
+      "priority": 20.6
     },
     {
       "symbol": "103590",
@@ -1339,54 +1279,6 @@
     }
   ],
   "candidateQueue": [
-    {
-      "symbol": "009540",
-      "name": "HD한국조선해양",
-      "sector": "조선",
-      "bucket": "EVENT_DRIVEN",
-      "strategy": "Confluence · Trend Confirmation",
-      "score": 55.8,
-      "discoveryScore": 55.8,
-      "dataCoverage": 77,
-      "confidence": "Normal",
-      "independentConfirmations": 4,
-      "confirmationSources": [
-        "price",
-        "flow",
-        "event"
-      ],
-      "newSignalCount": 4,
-      "tier": 1,
-      "marketCapRank": 28,
-      "isLargeCap": true,
-      "whatChanged": [
-        "MA20이 MA60을 상향돌파 (2026-12-28, 2거래일 전)",
-        "종가가 MA20 위로 회복 (2026-12-18, 7거래일 전)",
-        "거래량 20일 평균 대비 2.6배로 급증 (2026-12-15, 10거래일 전)",
-        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +2.6%가 확인)"
-      ],
-      "pricedInVerdict": "not_yet_priced",
-      "gateFails": [],
-      "risk": {
-        "decision": "PASS",
-        "reason": "특이 리스크 없음"
-      },
-      "topEvidence": "MA20이 MA60을 상향돌파 (2026-12-28, 2거래일 전)",
-      "scoreBreakdown": [
-        "Novelty 17.3/25",
-        "Catalyst 2.4/12",
-        "Technical 12/15",
-        "Flow 7/15",
-        "Relative Strength 4.3/10"
-      ],
-      "signalTypes": [
-        "Event-Driven",
-        "Novelty",
-        "Technical",
-        "Flow",
-        "Catalyst"
-      ]
-    },
     {
       "symbol": "247540",
       "name": "에코프로비엠",
@@ -1710,6 +1602,52 @@
         "Technical",
         "Flow",
         "Relative Strength"
+      ]
+    },
+    {
+      "symbol": "009540",
+      "name": "HD한국조선해양",
+      "sector": "조선",
+      "bucket": null,
+      "strategy": "Confluence · Trend Confirmation",
+      "score": 52.7,
+      "discoveryScore": 52.7,
+      "dataCoverage": 77,
+      "confidence": "Normal",
+      "independentConfirmations": 3,
+      "confirmationSources": [
+        "price",
+        "flow"
+      ],
+      "newSignalCount": 4,
+      "tier": 2,
+      "marketCapRank": 28,
+      "isLargeCap": true,
+      "whatChanged": [
+        "MA20이 MA60을 상향돌파 (2026-12-28, 2거래일 전)",
+        "종가가 MA20 위로 회복 (2026-12-18, 7거래일 전)",
+        "거래량 20일 평균 대비 2.6배로 급증 (2026-12-15, 10거래일 전)",
+        "외국인 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 외국인 매수 전환을 5일 수익률 +2.6%가 확인)"
+      ],
+      "pricedInVerdict": "not_yet_priced",
+      "gateFails": [],
+      "risk": {
+        "decision": "PASS",
+        "reason": "특이 리스크 없음"
+      },
+      "topEvidence": "MA20이 MA60을 상향돌파 (2026-12-28, 2거래일 전)",
+      "scoreBreakdown": [
+        "Novelty 17.3/25",
+        "Catalyst 0/12",
+        "Technical 12/15",
+        "Flow 7/15",
+        "Relative Strength 4.3/10"
+      ],
+      "signalTypes": [
+        "Leader 후보",
+        "Novelty",
+        "Technical",
+        "Flow"
       ]
     },
     {
