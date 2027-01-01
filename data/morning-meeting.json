@@ -1,6 +1,6 @@
 {
   "date": "20270101",
-  "generated_at": "2026-12-31T22:04:47.870Z",
+  "generated_at": "2027-01-01T02:39:37.864Z",
   "engineVersion": "v0.2",
   "objective": "NEW INFORMATION + CHANGE + CATALYST + CONFIRMATION — 오늘 새롭게 연구할 가치가 생긴 종목을 조기 발견",
   "methodologyNote": "시장/섹터 상대강도는 공식 지수가 아니라 가격 데이터 보유 종목의 동일가중 평균(proxy)입니다. Earnings/Revision Factor는 컨센서스 Provider 미연결로 항상 제외(MISSING_DATA)됩니다. 시총 순위는 KIS 시세를 조회한 종목(관심종목 + Discovery 추가조회) 안에서의 순위입니다. 수급 전환의 발생 시점은 \"최근 3거래일 vs 직전 5거래일\" 창 비교라 일 단위 날짜가 아닌 창 단위입니다. 종목 단위로 연결되지 않은 Catalyst: Investor Relations 일정, Large Contract(단일판매·공급계약), Index Rebalancing (정기변경 월 주기만 수집, 종목별 편입·편출 예고 없음), Major Customer Event, Policy Event, Share Cancellation(소각).",
@@ -10,7 +10,7 @@
       "VIX +5.17%",
       "S&P500 -0.9%",
       "NASDAQ -0.96%",
-      "USD/KRW +0.05%"
+      "USD/KRW +0.23%"
     ],
     "strategyPreference": [
       "EVENT_DRIVEN",
@@ -25,8 +25,8 @@
     "technicalCoverageCount": 109,
     "discoveryPreScreenCount": 422,
     "discoveryEnrichedCount": 60,
-    "signalCount": 108,
-    "passedRiskCount": 51,
+    "signalCount": 106,
+    "passedRiskCount": 52,
     "rejectedCount": 1
   },
   "dailyOutput": [
@@ -157,7 +157,7 @@
       "bucket": "DISCOVERY",
       "label": "Discovery",
       "requested": 2,
-      "qualifiedCount": 36,
+      "qualifiedCount": 37,
       "picks": [
         {
           "symbol": "247540",
@@ -427,21 +427,21 @@
       "bucket": "EVENT_DRIVEN",
       "label": "Event-Driven",
       "requested": 1,
-      "qualifiedCount": 1,
+      "qualifiedCount": 2,
       "picks": [
         {
-          "symbol": "059210",
-          "company": "메타바이오메드",
+          "symbol": "139130",
+          "company": "iM금융지주",
           "bucket": "EVENT_DRIVEN",
           "bucketLabel": "Event-Driven",
           "strategy": "Trend Confirmation",
-          "score": 20.6,
-          "noveltyScore": 1.5,
+          "score": 17.5,
+          "noveltyScore": 5.1,
           "catalystScore": 2.4,
           "technicalScore": 6,
           "flowScore": 0,
           "revisionScore": null,
-          "relativeStrengthScore": 6,
+          "relativeStrengthScore": 0,
           "dataCoverage": 77,
           "confidence": "Normal",
           "independentConfirmations": 2,
@@ -450,81 +450,92 @@
             "event"
           ],
           "whatChanged": [
-            "거래량 20일 평균 대비 15.1배로 급증 (2026-12-21, 6거래일 전)"
+            "종가가 MA20 위로 회복 (2026-12-23, 4거래일 전)",
+            "거래량 20일 평균 대비 2.0배로 급증 (2026-12-15, 10거래일 전)",
+            "새 정보: 자사주 취득 2027년 01월 04일 ~ 2027년 01월 29일 (유가증권시장을 통한 장내매수) (3거래일 전)"
           ],
-          "whyNow": "가장 최근 변화가 6거래일 전 발생 (Novelty low)",
-          "whyNotPriced": "변화 발생(2026-12-21) 이후 +3.1%, 20일 +29.3%, 60일 +21.0% — 이미 일부 반영됐을 가능성 (추격 주의)",
-          "confirmation": "Relative Strength[price]: 6/10 + Catalyst[event]: 자사주 취득 기간 진행 중",
-          "invalidation": "현재 Confirmation 근거 Factor 반전 시",
+          "whyNow": "가장 최근 변화가 4거래일 전 발생 (Novelty medium) · 1거래일 안에 확인 이벤트: 자사주 취득 2027년 01월 04일 ~ 2027년 01월 29일 (유가증권시장을 통한 장내매수)",
+          "whyNotPriced": "변화 발생(2026-12-15) 이후 +4.8%, 20일 +1.4%, 60일 -13.1% — 변화 대비 가격 반응이 아직 제한적",
+          "confirmation": "Novelty[price]: 주가 MA20 회복 + Catalyst[event]: 자사주 취득 기간 진행 중",
+          "invalidation": "종가가 MA20(15,829원) 하회 / Share Buyback 일정 정정·철회 공시",
           "risks": "특이 리스크 없음",
           "catalysts": [
-            "자사주 취득 2026년 12월 22일 ~ 2027년 01월 11일 (공개매수)"
+            "자사주 취득 2027년 01월 04일 ~ 2027년 01월 29일 (유가증권시장을 통한 장내매수)"
           ],
           "sources": [
             "KIS OHLCV",
+            "KRX 투자자별 매매동향",
             "DART"
           ],
           "pricedIn": {
-            "verdict": "partially_priced_in",
+            "verdict": "not_yet_priced",
             "facts": [
-              "변화 발생(2026-12-21) 이후 +3.1%",
-              "20일 +29.3%",
-              "60일 +21.0%",
-              "52주 고점 대비 -17.7%",
-              "거래량 20일 평균 0.2배"
+              "변화 발생(2026-12-15) 이후 +4.8%",
+              "20일 +1.4%",
+              "60일 -13.1%",
+              "52주 고점 대비 -26.4%",
+              "거래량 20일 평균 0.7배"
             ]
           },
           "crowdingPenalty": {
-            "total": 12,
-            "items": [
-              {
-                "reason": "최근 20일 급등",
-                "points": 8
-              },
-              {
-                "reason": "신호 노후화 (6거래일+ 경과)",
-                "points": 4
-              }
-            ]
+            "total": 0,
+            "items": []
           },
-          "marketCapRank": 106,
-          "flowEvents": [],
-          "flowInterpretation": "neutral",
+          "marketCapRank": 75,
+          "flowEvents": [
+            "EVENT: 기관합계 매수→매도 전환 (변화폭 시총 대비 -0.027%)",
+            "EVENT: 외국인 매도→매수 전환 (변화폭 시총 대비 0.057%)"
+          ],
+          "flowInterpretation": "conflicting",
           "noveltyEvents": [
+            {
+              "id": "priceCrossAboveMa20",
+              "label": "주가 MA20 회복",
+              "previousState": "below",
+              "currentState": "above",
+              "changeDate": "2026-12-23",
+              "daysSinceChange": 4,
+              "band": "medium",
+              "points": 3.6
+            },
             {
               "id": "volumeSpike",
               "label": "거래량 20일 평균 대비 급증",
               "previousState": "normal",
-              "currentState": "15.1x",
-              "changeDate": "2026-12-21",
-              "daysSinceChange": 6,
-              "ratio": 15.064617329531249,
+              "currentState": "2.0x",
+              "changeDate": "2026-12-15",
+              "daysSinceChange": 10,
+              "ratio": 2.0482199966620156,
               "band": "low",
               "points": 1.5
             }
           ],
           "setup": "Event-Driven · Trend Confirmation",
-          "reason": "거래량 20일 평균 대비 15.1배로 급증 (2026-12-21, 6거래일 전)",
+          "reason": "종가가 MA20 위로 회복 (2026-12-23, 4거래일 전)",
           "evidence": [
-            "WHY NOW: 가장 최근 변화가 6거래일 전 발생 (Novelty low)",
-            "WHY NOT PRICED: 변화 발생(2026-12-21) 이후 +3.1%, 20일 +29.3%, 60일 +21.0% — 이미 일부 반영됐을 가능성 (추격 주의)",
-            "CONFIRMS: Relative Strength[price]: 6/10 + Catalyst[event]: 자사주 취득 기간 진행 중",
-            "CATALYST: 자사주 취득 2026년 12월 22일 ~ 2027년 01월 11일 (공개매수)"
+            "WHY NOW: 가장 최근 변화가 4거래일 전 발생 (Novelty medium) · 1거래일 안에 확인 이벤트: 자사주 취득 2027년 01월 04일 ~ 2027년 01월 29일 (유가증권시장을 통한 장내매수)",
+            "WHY NOT PRICED: 변화 발생(2026-12-15) 이후 +4.8%, 20일 +1.4%, 60일 -13.1% — 변화 대비 가격 반응이 아직 제한적",
+            "CHANGED: 거래량 20일 평균 대비 2.0배로 급증 (2026-12-15, 10거래일 전)",
+            "CHANGED: 새 정보: 자사주 취득 2027년 01월 04일 ~ 2027년 01월 29일 (유가증권시장을 통한 장내매수) (3거래일 전)",
+            "CONFIRMS: Novelty[price]: 주가 MA20 회복 + Catalyst[event]: 자사주 취득 기간 진행 중",
+            "EVENT: 기관합계 매수→매도 전환 (변화폭 시총 대비 -0.027%)",
+            "EVENT: 외국인 매도→매수 전환 (변화폭 시총 대비 0.057%)",
+            "INTERPRETATION: 모순 — 외국인/기관 방향이 서로 반대, 점수 미반영"
           ],
           "counterEvidence": [
-            "Priced-in: 변화 발생(2026-12-21) 이후 +3.1%, 20일 +29.3%, 60일 +21.0% — 이미 일부 반영됐을 가능성 (추격 주의)",
+            "외국인/기관 수급 방향이 서로 반대 — Flow 점수 미반영",
             "DATA GAP: 자사주 취득 — 수집 필드에 금액이 없어 시총 대비 비율 계산 불가, Corporate 점수 미반영"
           ],
-          "watch": "급증한 거래량이 20일 평균 이상으로 유지되는지",
+          "watch": "자사주 취득 2027년 01월 04일 ~ 2027년 01월 29일 (유가증권시장을 통한 장내매수) (1거래일 후)",
           "riskDecision": "PASS",
           "scoreBreakdown": [
-            "Novelty 1.5/25",
+            "Novelty 5.1/25",
             "Catalyst 2.4/12",
             "Technical 6/15",
             "Flow 0/15",
-            "Relative Strength 6/10"
+            "Relative Strength 0/10"
           ],
-          "priority": 20.6
+          "priority": 17.5
         }
       ],
       "emptyReason": null
@@ -533,7 +544,7 @@
       "bucket": "INFLECTION",
       "label": "Inflection",
       "requested": 1,
-      "qualifiedCount": 35,
+      "qualifiedCount": 36,
       "picks": [
         {
           "symbol": "103590",
@@ -1045,18 +1056,18 @@
       "priority": 68.8
     },
     {
-      "symbol": "059210",
-      "company": "메타바이오메드",
+      "symbol": "139130",
+      "company": "iM금융지주",
       "bucket": "EVENT_DRIVEN",
       "bucketLabel": "Event-Driven",
       "strategy": "Trend Confirmation",
-      "score": 20.6,
-      "noveltyScore": 1.5,
+      "score": 17.5,
+      "noveltyScore": 5.1,
       "catalystScore": 2.4,
       "technicalScore": 6,
       "flowScore": 0,
       "revisionScore": null,
-      "relativeStrengthScore": 6,
+      "relativeStrengthScore": 0,
       "dataCoverage": 77,
       "confidence": "Normal",
       "independentConfirmations": 2,
@@ -1065,81 +1076,92 @@
         "event"
       ],
       "whatChanged": [
-        "거래량 20일 평균 대비 15.1배로 급증 (2026-12-21, 6거래일 전)"
+        "종가가 MA20 위로 회복 (2026-12-23, 4거래일 전)",
+        "거래량 20일 평균 대비 2.0배로 급증 (2026-12-15, 10거래일 전)",
+        "새 정보: 자사주 취득 2027년 01월 04일 ~ 2027년 01월 29일 (유가증권시장을 통한 장내매수) (3거래일 전)"
       ],
-      "whyNow": "가장 최근 변화가 6거래일 전 발생 (Novelty low)",
-      "whyNotPriced": "변화 발생(2026-12-21) 이후 +3.1%, 20일 +29.3%, 60일 +21.0% — 이미 일부 반영됐을 가능성 (추격 주의)",
-      "confirmation": "Relative Strength[price]: 6/10 + Catalyst[event]: 자사주 취득 기간 진행 중",
-      "invalidation": "현재 Confirmation 근거 Factor 반전 시",
+      "whyNow": "가장 최근 변화가 4거래일 전 발생 (Novelty medium) · 1거래일 안에 확인 이벤트: 자사주 취득 2027년 01월 04일 ~ 2027년 01월 29일 (유가증권시장을 통한 장내매수)",
+      "whyNotPriced": "변화 발생(2026-12-15) 이후 +4.8%, 20일 +1.4%, 60일 -13.1% — 변화 대비 가격 반응이 아직 제한적",
+      "confirmation": "Novelty[price]: 주가 MA20 회복 + Catalyst[event]: 자사주 취득 기간 진행 중",
+      "invalidation": "종가가 MA20(15,829원) 하회 / Share Buyback 일정 정정·철회 공시",
       "risks": "특이 리스크 없음",
       "catalysts": [
-        "자사주 취득 2026년 12월 22일 ~ 2027년 01월 11일 (공개매수)"
+        "자사주 취득 2027년 01월 04일 ~ 2027년 01월 29일 (유가증권시장을 통한 장내매수)"
       ],
       "sources": [
         "KIS OHLCV",
+        "KRX 투자자별 매매동향",
         "DART"
       ],
       "pricedIn": {
-        "verdict": "partially_priced_in",
+        "verdict": "not_yet_priced",
         "facts": [
-          "변화 발생(2026-12-21) 이후 +3.1%",
-          "20일 +29.3%",
-          "60일 +21.0%",
-          "52주 고점 대비 -17.7%",
-          "거래량 20일 평균 0.2배"
+          "변화 발생(2026-12-15) 이후 +4.8%",
+          "20일 +1.4%",
+          "60일 -13.1%",
+          "52주 고점 대비 -26.4%",
+          "거래량 20일 평균 0.7배"
         ]
       },
       "crowdingPenalty": {
-        "total": 12,
-        "items": [
-          {
-            "reason": "최근 20일 급등",
-            "points": 8
-          },
-          {
-            "reason": "신호 노후화 (6거래일+ 경과)",
-            "points": 4
-          }
-        ]
+        "total": 0,
+        "items": []
       },
-      "marketCapRank": 106,
-      "flowEvents": [],
-      "flowInterpretation": "neutral",
+      "marketCapRank": 75,
+      "flowEvents": [
+        "EVENT: 기관합계 매수→매도 전환 (변화폭 시총 대비 -0.027%)",
+        "EVENT: 외국인 매도→매수 전환 (변화폭 시총 대비 0.057%)"
+      ],
+      "flowInterpretation": "conflicting",
       "noveltyEvents": [
+        {
+          "id": "priceCrossAboveMa20",
+          "label": "주가 MA20 회복",
+          "previousState": "below",
+          "currentState": "above",
+          "changeDate": "2026-12-23",
+          "daysSinceChange": 4,
+          "band": "medium",
+          "points": 3.6
+        },
         {
           "id": "volumeSpike",
           "label": "거래량 20일 평균 대비 급증",
           "previousState": "normal",
-          "currentState": "15.1x",
-          "changeDate": "2026-12-21",
-          "daysSinceChange": 6,
-          "ratio": 15.064617329531249,
+          "currentState": "2.0x",
+          "changeDate": "2026-12-15",
+          "daysSinceChange": 10,
+          "ratio": 2.0482199966620156,
           "band": "low",
           "points": 1.5
         }
       ],
       "setup": "Event-Driven · Trend Confirmation",
-      "reason": "거래량 20일 평균 대비 15.1배로 급증 (2026-12-21, 6거래일 전)",
+      "reason": "종가가 MA20 위로 회복 (2026-12-23, 4거래일 전)",
       "evidence": [
-        "WHY NOW: 가장 최근 변화가 6거래일 전 발생 (Novelty low)",
-        "WHY NOT PRICED: 변화 발생(2026-12-21) 이후 +3.1%, 20일 +29.3%, 60일 +21.0% — 이미 일부 반영됐을 가능성 (추격 주의)",
-        "CONFIRMS: Relative Strength[price]: 6/10 + Catalyst[event]: 자사주 취득 기간 진행 중",
-        "CATALYST: 자사주 취득 2026년 12월 22일 ~ 2027년 01월 11일 (공개매수)"
+        "WHY NOW: 가장 최근 변화가 4거래일 전 발생 (Novelty medium) · 1거래일 안에 확인 이벤트: 자사주 취득 2027년 01월 04일 ~ 2027년 01월 29일 (유가증권시장을 통한 장내매수)",
+        "WHY NOT PRICED: 변화 발생(2026-12-15) 이후 +4.8%, 20일 +1.4%, 60일 -13.1% — 변화 대비 가격 반응이 아직 제한적",
+        "CHANGED: 거래량 20일 평균 대비 2.0배로 급증 (2026-12-15, 10거래일 전)",
+        "CHANGED: 새 정보: 자사주 취득 2027년 01월 04일 ~ 2027년 01월 29일 (유가증권시장을 통한 장내매수) (3거래일 전)",
+        "CONFIRMS: Novelty[price]: 주가 MA20 회복 + Catalyst[event]: 자사주 취득 기간 진행 중",
+        "EVENT: 기관합계 매수→매도 전환 (변화폭 시총 대비 -0.027%)",
+        "EVENT: 외국인 매도→매수 전환 (변화폭 시총 대비 0.057%)",
+        "INTERPRETATION: 모순 — 외국인/기관 방향이 서로 반대, 점수 미반영"
       ],
       "counterEvidence": [
-        "Priced-in: 변화 발생(2026-12-21) 이후 +3.1%, 20일 +29.3%, 60일 +21.0% — 이미 일부 반영됐을 가능성 (추격 주의)",
+        "외국인/기관 수급 방향이 서로 반대 — Flow 점수 미반영",
         "DATA GAP: 자사주 취득 — 수집 필드에 금액이 없어 시총 대비 비율 계산 불가, Corporate 점수 미반영"
       ],
-      "watch": "급증한 거래량이 20일 평균 이상으로 유지되는지",
+      "watch": "자사주 취득 2027년 01월 04일 ~ 2027년 01월 29일 (유가증권시장을 통한 장내매수) (1거래일 후)",
       "riskDecision": "PASS",
       "scoreBreakdown": [
-        "Novelty 1.5/25",
+        "Novelty 5.1/25",
         "Catalyst 2.4/12",
         "Technical 6/15",
         "Flow 0/15",
-        "Relative Strength 6/10"
+        "Relative Strength 0/10"
       ],
-      "priority": 20.6
+      "priority": 17.5
     },
     {
       "symbol": "103590",
@@ -1279,6 +1301,50 @@
     }
   ],
   "candidateQueue": [
+    {
+      "symbol": "139130",
+      "name": "iM금융지주",
+      "sector": "금융",
+      "bucket": "EVENT_DRIVEN",
+      "strategy": "Trend Confirmation",
+      "score": 17.5,
+      "discoveryScore": 17.5,
+      "dataCoverage": 77,
+      "confidence": "Normal",
+      "independentConfirmations": 2,
+      "confirmationSources": [
+        "price",
+        "event"
+      ],
+      "newSignalCount": 3,
+      "tier": 1,
+      "marketCapRank": 75,
+      "isLargeCap": false,
+      "whatChanged": [
+        "종가가 MA20 위로 회복 (2026-12-23, 4거래일 전)",
+        "거래량 20일 평균 대비 2.0배로 급증 (2026-12-15, 10거래일 전)",
+        "새 정보: 자사주 취득 2027년 01월 04일 ~ 2027년 01월 29일 (유가증권시장을 통한 장내매수) (3거래일 전)"
+      ],
+      "pricedInVerdict": "not_yet_priced",
+      "gateFails": [],
+      "risk": {
+        "decision": "PASS",
+        "reason": "특이 리스크 없음"
+      },
+      "topEvidence": "종가가 MA20 위로 회복 (2026-12-23, 4거래일 전)",
+      "scoreBreakdown": [
+        "Novelty 5.1/25",
+        "Catalyst 2.4/12",
+        "Technical 6/15",
+        "Flow 0/15",
+        "Relative Strength 0/10"
+      ],
+      "signalTypes": [
+        "Event-Driven",
+        "Novelty",
+        "Catalyst"
+      ]
+    },
     {
       "symbol": "247540",
       "name": "에코프로비엠",
@@ -2140,51 +2206,6 @@
       ],
       "signalTypes": [
         "Leader 후보",
-        "Novelty",
-        "Technical",
-        "Flow",
-        "Relative Strength"
-      ]
-    },
-    {
-      "symbol": "139480",
-      "name": "이마트",
-      "sector": "유통",
-      "bucket": null,
-      "strategy": "Confluence · Trend Confirmation",
-      "score": 49.4,
-      "discoveryScore": 41.4,
-      "dataCoverage": 77,
-      "confidence": "Normal",
-      "independentConfirmations": 4,
-      "confirmationSources": [
-        "price",
-        "flow"
-      ],
-      "newSignalCount": 2,
-      "tier": 2,
-      "marketCapRank": 81,
-      "isLargeCap": false,
-      "whatChanged": [
-        "MA20이 MA60을 상향돌파 (2026-12-24, 3거래일 전)",
-        "연기금 등 순매도 → 순매수 전환 (최근 3거래일 vs 직전 5거래일, 연기금 등 매수 전환을 5일 수익률 +8.9%, 거래량 1.5배가 확인)"
-      ],
-      "pricedInVerdict": "partially_priced_in",
-      "gateFails": [],
-      "risk": {
-        "decision": "PASS",
-        "reason": "특이 리스크 없음"
-      },
-      "topEvidence": "MA20이 MA60을 상향돌파 (2026-12-24, 3거래일 전)",
-      "scoreBreakdown": [
-        "Novelty 10/25",
-        "Catalyst 0/12",
-        "Technical 15/15",
-        "Flow 7/15",
-        "Relative Strength 6/10"
-      ],
-      "signalTypes": [
-        "Discovery 후보",
         "Novelty",
         "Technical",
         "Flow",
